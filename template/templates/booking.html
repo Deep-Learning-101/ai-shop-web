@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={{analytics.ga4Id}}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  // 同時設定 GA4 與 Google Ads
+  gtag('config', '{{analytics.ga4Id}}');
+  gtag('config', 'AW-16814603179');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>線上訂位 — {{shop.name}}｜信義安和餐酒館</title>
+    <meta name="description" content="{{shop.name}} 線上訂位：信義安和餐酒館，訂位專線 {{shop.phoneDisplay}}。週日至週四營業至凌晨2點，週五六至3點，約會聚會包場歡迎預約。">
+    <link rel="canonical" href="https://{{shop.domain}}/booking.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="線上訂位 — {{shop.name}}｜信義安和餐酒館" />
+    <meta property="og:description" content="{{shop.name}} 線上訂位：信義安和餐酒館，訂位專線 {{shop.phoneDisplay}}。約會聚會包場歡迎預約。" />
+    <meta property="og:url" content="https://{{shop.domain}}/booking.html" />
+    <meta property="og:image" content="https://{{shop.domain}}/{{shop.ogImage}}" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Noto Sans TC', 'sans-serif'], mont: ['Montserrat', 'sans-serif'] },
+                    colors: {
+                        gold: { 400: '#e5c158', 500: '#d4af37', 600: '#c5a028' },
+                        dark: { 900: '#0F0F0F', 800: '#1a1a1a', 700: '#262626' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)), url('assets/hero_background.jpg');
+            background-size: cover; background-attachment: fixed; background-position: center; background-color: #111; color: #fff;
+        }
+        .slim-header { background: rgba(0, 0, 0, 0.9); border-bottom: 1px solid #333; backdrop-filter: blur(10px); }
+        .hidden-view { display: none !important; }
+        .fade-in { animation: fadeIn 0.4s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["BarOrPub", "Restaurant"],
+      "@id": "https://{{shop.domain}}/#{{shop.slug}}",
+      "name": "{{shop.name}}",
+      "url": "https://{{shop.domain}}",
+      "telephone": "+886-2-1234-5678",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "{{shop.addressShort}}",
+        "addressLocality": "大安區",
+        "addressRegion": "臺北市",
+        "postalCode": "106",
+        "addressCountry": "TW"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://{{shop.domain}}/booking.html",
+      "url": "https://{{shop.domain}}/booking.html",
+      "name": "線上訂位 | {{shop.name}}",
+      "description": "立即預約 {{shop.name}} 台北信義安和餐酒館。提供高質感調酒與義式餐飲，適合約會、聚餐與包場。",
+      "potentialAction": {
+        "@type": "ReserveAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://{{shop.domain}}/booking.html",
+          "inLanguage": "zh-TW",
+          "actionPlatform": [
+            "http://schema.org/DesktopWebPlatform",
+            "http://schema.org/MobileWebPlatform"
+          ]
+        },
+        "result": {
+          "@type": "FoodEstablishmentReservation",
+          "name": "{{shop.name}} 訂位"
+        }
+      }
+    }
+  ]
+}
+</script>
+<link rel="canonical" href="https://{{shop.domain}}/booking.html" />
+
+</head>
+<body class="flex flex-col min-h-screen">
+
+    <header class="slim-header sticky top-0 z-50 px-5 py-2">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
+            <a href="./index.html" class="flex items-center gap-3 decoration-0">
+                <img src="{{shop.logo}}" alt="Logo" class="w-10 h-10 rounded-full border-2 border-gold-500 bg-dark-800 object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="hidden w-10 h-10 rounded-full border-2 border-gold-500 bg-dark-800 items-center justify-center text-gold-500 font-bold text-xs">CIE</div>
+                <h1 class="text-gold-500 font-mont font-bold text-lg tracking-wider m-0">{{shop.name}} 線上訂位</h1>
+            </a>
+        </div>
+    </header>
+
+    <main class="flex-1 w-full max-w-2xl mx-auto my-6 px-4 pb-32">
+        <div class="bg-dark-900/90 border border-dark-700 rounded-2xl shadow-2xl overflow-hidden min-h-[600px] relative">
+
+            <div id="liffStatus" class="bg-dark-800 text-xs text-gray-500 text-center py-1 border-b border-dark-700">LINE 狀態檢測中...</div>
+
+            <div id="navBar" class="p-4 border-b border-dark-700 hidden-view flex items-center bg-dark-800">
+                <button onclick="goBack()" class="text-gold-500 flex items-center gap-1 hover:opacity-70 transition-opacity">
+                    <i data-lucide="chevron-left" class="w-5 h-5"></i> 返回
+                </button>
+                <span id="navTitle" class="mx-auto font-bold text-white pr-8">填寫訂位資訊</span>
+            </div>
+
+            <div id="confirmationView" class="p-6 md:p-10 flex flex-col items-center justify-center fade-in hidden-view min-h-[500px] text-center">
+                <div id="confirmLoading">
+                    <i data-lucide="loader-2" class="w-16 h-16 animate-spin text-gold-500 mx-auto mb-4"></i>
+                    <h2 class="text-2xl font-bold text-white mb-2">處理中...</h2>
+                    <p class="text-gray-400">正在與伺服器同步您的資料</p>
+                </div>
+                <div id="confirmSuccess" class="hidden-view">
+                    <i id="confirmIcon" data-lucide="check-circle" class="w-20 h-20 text-green-500 mx-auto mb-4"></i>
+                    <h2 id="confirmTitle" class="text-3xl font-bold text-gold-500 mb-2">已成功確認！</h2>
+                    <p id="confirmDesc" class="text-gray-400">感謝您的回覆，期待為您服務。</p>
+                    <button onclick="window.location.href='./index.html'" class="mt-8 px-8 py-3 bg-dark-800 border border-gold-500 text-gold-500 rounded-full hover:bg-gold-500 hover:text-black transition">返回首頁</button>
+                </div>
+            </div>
+
+<section style="max-width:960px;margin:24px auto 0;padding:0 15px;color:#ccc;text-align:center;line-height:1.8;">
+        <p>{{shop.name}}｜{{shop.address}}（捷運信義安和站 4 號出口，步行約 3 分鐘）<br>
+        營業時間：週日至週四 18:30–02:00；週五、週六 18:30–03:00<br>
+        電話訂位：<a href="tel:{{shop.phoneIntl}}" style="color:#ffc107;">{{shop.phoneDisplay}}</a>（5 位以上請電話訂位）<br>
+        <a href="./foods.html" style="color:#ffc107;">查看餐點菜單</a>・<a href="./drinks.html" style="color:#ffc107;">查看飲品酒單</a></p>
+    </section>
+            <!-- 暫停訂位公告（由 booking-config.json 控制） -->
+            <div id="pausedView" class="p-6 md:p-10 flex flex-col items-center justify-center fade-in hidden-view min-h-[400px] text-center">
+                <h2 class="text-3xl font-bold text-gold-500 mb-4">暫停接受線上訂位</h2>
+                <p id="pausedMessage" class="text-gray-400 mb-6">目前暫停接受線上訂位，敬請見諒。</p>
+                <a href="tel:{{shop.phoneIntl}}" class="px-8 py-3 bg-gold-500 text-black font-bold rounded-full hover:bg-gold-400 transition">電話訂位 {{shop.phoneDisplay}}</a>
+                <button onclick="window.location.href='./index.html'" class="mt-4 px-8 py-3 bg-dark-800 border border-gold-500 text-gold-500 rounded-full hover:bg-gold-500 hover:text-black transition">返回首頁</button>
+            </div>
+
+            <!-- View 1: 選擇服務 -->
+            <div id="view1" class="p-6 md:p-10 flex flex-col gap-6 fade-in h-full justify-center mt-8">
+                <div class="text-center mb-6">
+                    <h2 class="text-3xl font-mont font-bold text-gold-500 mb-2">{{shop.name}}</h2>
+                    <p class="text-gray-400 text-sm">歡迎您 線上訂位</p>
+                </div>
+                <button onclick="selectService('dine-in')" class="bg-dark-800 border border-dark-700 rounded-2xl p-6 flex flex-col items-center gap-4 hover:border-gold-500 transition-all active:scale-95 group">
+                    <div class="bg-dark-900 p-4 rounded-full group-hover:text-gold-500 transition-colors"><i data-lucide="utensils-crossed" class="w-10 h-10"></i></div>
+                    <div class="text-center"><h3 class="text-xl font-bold text-white mb-1">內用訂位</h3><p class="text-gray-500 text-xs">Reservation</p></div>
+                </button>
+                <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+                    <a href="drinks.html" style="background-color: #ffc107; color: #000; padding: 10px 25px; border-radius: 50px; font-weight: bold; font-size: 1rem; text-decoration: none; display: inline-block; box-shadow: 0 4px 6px rgba(0,0,0,0.3);"> 微醺酒單</a>
+                    <a href="./foods.html" style="background-color: #ffc107; color: #000; padding: 10px 25px; border-radius: 50px; font-weight: bold; font-size: 1rem; text-decoration: none; display: inline-block; box-shadow: 0 4px 6px rgba(0,0,0,0.3);"> 精緻餐點</a>
+                    <a href="./environment.html" style="background-color: #ffc107; color: #000; padding: 10px 25px; border-radius: 50px; font-weight: bold; font-size: 1rem; text-decoration: none; display: inline-block; box-shadow: 0 4px 6px rgba(0,0,0,0.3);"> 環境介紹</a>
+                </div>
+                <div class="text-center">
+                    <a href="{{social.facebook}}" target="_blank" onclick="gtag('event', 'click_social', {'event_category': 'Outbound', 'event_label': 'Facebook'});"><i class="fab fa-facebook-f"></i></a>
+                    <a href="{{social.line}}" target="_blank" onclick="gtag('event', 'click_social', {'event_category': 'Outbound', 'event_label': 'Line'});"><i class="fab fa-line"></i></a>
+                    <a href="{{social.instagram}}" target="_blank" onclick="gtag('event', 'click_social', {'event_category': 'Outbound', 'event_label': 'Instagram'});"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <!-- =====================================================
+                 View 3: 預點餐（停用中 — 保留供未來使用）
+                 =====================================================
+            <div id="view3" class="p-6 md:p-8 flex flex-col gap-5 fade-in hidden-view no-scrollbar overflow-y-auto max-h-[70vh]">
+                <div id="menuContainer" class="space-y-4"></div>
+                <div id="cartSection" class="hidden-view border-t border-dark-700 pt-4">
+                    <h3 class="text-gold-500 font-bold mb-3">購物清單</h3>
+                    <div id="cartList" class="space-y-2 mb-4"></div>
+                </div>
+            </div>
+            -->
+
+            <!-- View 2: 填寫訂位資訊 -->
+            <div id="view2" class="p-6 md:p-8 flex flex-col gap-5 fade-in hidden-view no-scrollbar overflow-y-auto max-h-[70vh]">
+                <div class="grid grid-cols-2 gap-4">
+                    <div><label class="block text-sm text-gray-400 mb-2">📅 日期 Date</label><select id="dateSelect" onchange="updateTimeSlots(); updateBottomBar();" class="w-full bg-dark-800 border border-dark-700 text-white rounded-lg p-3 focus:outline-none focus:border-gold-500 appearance-none"></select></div>
+                    <div><label class="block text-sm text-gray-400 mb-2">⏰ 時間 Time</label><select id="timeSelect" onchange="updateBottomBar();" class="w-full bg-dark-800 border border-dark-700 text-white rounded-lg p-3 focus:outline-none focus:border-gold-500 appearance-none"></select></div>
+                </div>
+                <div id="paxSection">
+                    <label class="block text-sm text-gray-400 mb-2">👥 人數 Guest Count</label>
+                    <div class="flex items-center justify-between bg-dark-800 border border-dark-700 rounded-lg p-2">
+                        <button onclick="adjustPax(-1)" class="w-10 h-10 bg-dark-700 rounded-md text-white hover:bg-dark-600 flex justify-center items-center"><i data-lucide="minus" class="w-5 h-5"></i></button>
+                        <span id="paxDisplay" class="text-xl font-bold text-gold-500 w-12 text-center">2</span>
+                        <button id="paxPlusBtn" onclick="adjustPax(1)" class="w-10 h-10 bg-dark-700 rounded-md text-white hover:bg-dark-600 flex justify-center items-center transition-opacity"><i data-lucide="plus" class="w-5 h-5"></i></button>
+                    </div>
+                    <p id="paxWarning" class="text-xs text-rose-400 mt-2 hidden-view">⚠️ 5位(含)以上請撥電話訂位，謝謝！</p>
+                </div>
+                <div class="space-y-4 mt-2 border-t border-dark-700 pt-4">
+                    <div><label class="block text-sm text-gray-400 mb-1">聯絡姓名 Name *</label><input type="text" id="custName" class="w-full bg-dark-800 border border-dark-700 text-white rounded-lg p-3 focus:outline-none focus:border-gold-500" placeholder="ex. 王小明"></div>
+                    <div><label class="block text-sm text-gray-400 mb-1">手機號碼 Phone *</label><input type="tel" id="custTel" class="w-full bg-dark-800 border border-dark-700 text-white rounded-lg p-3 focus:outline-none focus:border-gold-500" placeholder="ex. 0912345678"></div>
+                    <div><label class="block text-sm text-gray-400 mb-1">電子信箱 E-mail *</label><input type="email" id="custEmail" class="w-full bg-dark-800 border border-dark-700 text-white rounded-lg p-3 focus:outline-none focus:border-gold-500" placeholder="example@gmail.com"></div>
+                    <div><label class="block text-sm text-gray-400 mb-1">備註 Remarks</label><textarea id="custRemarks" class="w-full bg-dark-800 border border-dark-700 text-white rounded-lg p-3 focus:outline-none focus:border-gold-500" rows="2" placeholder="過敏/特殊需求"></textarea></div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <div id="bottomBar" class="fixed bottom-0 w-full bg-dark-800 border-t border-dark-700 p-4 shadow-[0_-10px_40px_rgba(0,0,0,0.8)] hidden-view z-50">
+        <div class="max-w-2xl mx-auto flex justify-between items-center mb-3 px-2">
+            <div class="text-white font-medium">線上訂位 | {{shop.name}}</div>
+            <div id="summaryInfo" class="text-gold-500 text-sm font-medium text-right"></div>
+        </div>
+        <div class="max-w-2xl mx-auto">
+            <button id="mainActionBtn" onclick="handleMainAction()" class="w-full bg-gold-500 hover:bg-gold-400 text-black font-bold text-lg rounded-xl py-3.5 transition-colors shadow-lg active:scale-[0.98]">確認訂位</button>
+        </div>
+    </div>
+
+<script charset="utf-8" src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
+<script>
+    lucide.createIcons();
+
+    // ==========================================
+    // 1. 全域常數與狀態
+    // ==========================================
+    const MY_LIFF_ID = "{{booking.liffId}}";
+    const API_BASE_URL = "{{booking.apiUrl}}";
+
+    const DINE_IN_HOURS = { start: 18.5, end_weekday: 25.5, end_weekend: 26.5 };
+
+    let state = { view: 1, service: null, pax: 2, lineId: "" };
+
+    // 訂位開關設定（booking-config.json，店家改該檔即可，不需改程式）
+    // paused: 全站暫停；closedDates: 公休/包場日；fullDates: 整日額滿；
+    // fullSlots: 指定日期已額滿時段，格式 {"2026-12-31": ["20:00","20:30"]}
+    let bookingConfig = { paused: false, pausedMessage: "", closedDates: [], fullDates: [], fullSlots: {} };
+
+    async function loadBookingConfig() {
+        try {
+            const r = await fetch('./booking-config.json?t=' + Date.now(), { cache: 'no-store' });
+            if (r.ok) bookingConfig = Object.assign(bookingConfig, await r.json());
+        } catch (e) { /* 設定檔讀不到時維持開放，不擋訂位 */ }
+        if (bookingConfig.paused) {
+            document.getElementById('view1').classList.add('hidden-view');
+            document.getElementById('view2').classList.add('hidden-view');
+            document.getElementById('bottomBar').classList.add('hidden-view');
+            if (bookingConfig.pausedMessage) {
+                document.getElementById('pausedMessage').innerText = bookingConfig.pausedMessage;
+            }
+            document.getElementById('pausedView').classList.remove('hidden-view');
+            return false;
+        }
+        return true;
+    }
+
+    function dateStatus(dateStr) {
+        if ((bookingConfig.closedDates || []).includes(dateStr)) return 'closed';
+        if ((bookingConfig.fullDates || []).includes(dateStr)) return 'full';
+        return 'open';
+    }
+
+    // ==========================================
+    // 2. 系統初始化與 Webhook 攔截
+    // ==========================================
+    document.addEventListener("DOMContentLoaded", async () => {
+        const urlParams = new URLSearchParams(window.location.search);
+        const action = urlParams.get('action');
+        if (action) { handleUrlWebhook(urlParams); return; }
+        initLiff();
+        const open = await loadBookingConfig();
+        if (!open) return;
+        initDateSelect();
+        // 從首頁「立即預訂」懸浮鈕 / 底部導覽「訂位」進來（?book=1）：直接跳到填寫表單，跳過選擇服務頁
+        if (urlParams.get('book') === '1') { selectService('dine-in'); }
+    });
+
+    function handleUrlWebhook(urlParams) {
+        const action = urlParams.get('action');
+        document.getElementById('view1').classList.add('hidden-view');
+        document.getElementById('confirmationView').classList.remove('hidden-view');
+
+        setTimeout(() => {
+            document.getElementById('confirmLoading').classList.add('hidden-view');
+            document.getElementById('confirmSuccess').classList.remove('hidden-view');
+
+            if (action === 'confirm') {
+                document.getElementById('confirmTitle').innerText = '已成功確認出席！';
+                document.getElementById('confirmDesc').innerText = '感謝您的回覆，我們已記錄您的確認，期待為您服務。';
+            } else if (action === 'cancel') {
+                document.getElementById('confirmTitle').innerText = '訂位已取消';
+                document.getElementById('confirmTitle').classList.replace('text-gold-500', 'text-red-500');
+                document.getElementById('confirmDesc').innerText = '已為您取消本次預約，期待下次能為您服務。';
+                document.getElementById('confirmIcon').setAttribute('data-lucide', 'x-circle');
+                document.getElementById('confirmIcon').classList.replace('text-green-500', 'text-red-500');
+            }
+            lucide.createIcons();
+        }, 1000);
+    }
+
+    async function initLiff() {
+        const statusDiv = document.getElementById('liffStatus');
+        try {
+            await liff.init({ liffId: MY_LIFF_ID });
+            if (liff.isLoggedIn()) {
+                const profile = await liff.getProfile();
+                state.lineId = profile.userId;
+                statusDiv.innerText = `✅ LINE 綁定成功`;
+                statusDiv.classList.add('text-green-500');
+            } else {
+                statusDiv.innerText = `ℹ️ 訪客模式 (未登入 LINE)`;
+            }
+        } catch (err) {
+            statusDiv.innerText = `⚠️ 訪客模式`;
+        }
+    }
+
+    function initDateSelect() {
+        const dateSelect = document.getElementById('dateSelect');
+        const today = new Date();
+        const weekdays = ["(日)", "(一)", "(二)", "(三)", "(四)", "(五)", "(六)"];
+        let html = '';
+        for (let i = 0; i < 30; i++) {
+            let d = new Date(today);
+            d.setDate(today.getDate() + i);
+            let y = d.getFullYear();
+            let m = String(d.getMonth() + 1).padStart(2, '0');
+            let day = String(d.getDate()).padStart(2, '0');
+            const ds = `${y}-${m}-${day}`;
+            const st = dateStatus(ds);
+            const label = st === 'closed' ? '（公休/包場）' : (st === 'full' ? '（已額滿）' : '');
+            html += `<option value="${ds}"${st !== 'open' ? ' disabled' : ''}>${ds} ${weekdays[d.getDay()]}${label}</option>`;
+        }
+        dateSelect.innerHTML = html;
+        const firstOpen = [...dateSelect.options].find(o => !o.disabled);
+        if (firstOpen) dateSelect.value = firstOpen.value;
+        updateTimeSlots();
+    }
+
+    // 時段清單與後端「設定」分頁一致 (18:30 起每半小時至 23:30)，不再呼叫庫存 API
+    const BOOKING_SLOTS = ['18:30', '19:00', '19:30', '20:00', '20:30', '21:00',
+                           '21:30', '22:00', '22:30', '23:00', '23:30'];
+
+    function updateTimeSlots() {
+        const dateSelect = document.getElementById('dateSelect');
+        const timeSelect = document.getElementById('timeSelect');
+        if (!dateSelect.value) return;
+
+        const now = new Date();
+        const isToday = (dateSelect.value === `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`);
+
+        let slots = BOOKING_SLOTS.slice();
+        if (isToday) {
+            // 今天只保留至少 30 分鐘後的時段
+            const currentVal = now.getHours() + (now.getMinutes() / 60);
+            slots = slots.filter(s => {
+                const parts = s.split(':');
+                return (+parts[0]) + (+parts[1]) / 60 > currentVal + 0.5;
+            });
+        }
+
+        const fullToday = (bookingConfig.fullSlots || {})[dateSelect.value] || [];
+        const openSlots = slots.filter(s => !fullToday.includes(s));
+        if (slots.length === 0 || openSlots.length === 0) {
+            timeSelect.innerHTML = `<option value="">-- 該日已額滿 --</option>`;
+            timeSelect.disabled = true;
+        } else {
+            timeSelect.innerHTML = slots.map(s =>
+                fullToday.includes(s)
+                    ? `<option value="${s}" disabled>${s}（已額滿）</option>`
+                    : `<option value="${s}">${s}</option>`
+            ).join('');
+            timeSelect.value = openSlots[0];
+            timeSelect.disabled = false;
+        }
+        updateBottomBar();
+    }
+
+    function selectService(type) {
+        state.service = type;
+        state.pax = 2;
+        state.view = 2;
+        updatePaxDisplay();
+        updateTimeSlots();
+        updateView();
+    }
+
+    function goBack() {
+        state.view = 1;
+        state.service = null;
+        updateView();
+    }
+
+    function updateView() {
+        document.getElementById('view1').classList.toggle('hidden-view', state.view !== 1);
+        document.getElementById('view2').classList.toggle('hidden-view', state.view !== 2);
+        const navBar = document.getElementById('navBar');
+        if (state.view === 1) {
+            navBar.classList.add('hidden-view');
+        } else {
+            navBar.classList.remove('hidden-view');
+            document.getElementById('navTitle').innerText = '填寫訂位資訊';
+        }
+        updateBottomBar();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    const MAX_ONLINE_PAX = 4;
+
+    function adjustPax(delta) {
+        const newPax = state.pax + delta;
+        if (newPax >= 1 && newPax <= MAX_ONLINE_PAX) {
+            state.pax = newPax;
+            updatePaxDisplay();
+            updateBottomBar();
+        }
+    }
+
+    function updatePaxDisplay() {
+        document.getElementById('paxDisplay').innerText = state.pax;
+        const atMax = state.pax >= MAX_ONLINE_PAX;
+        const plusBtn = document.getElementById('paxPlusBtn');
+        plusBtn.disabled = atMax;
+        plusBtn.classList.toggle('opacity-30', atMax);
+        plusBtn.classList.toggle('cursor-not-allowed', atMax);
+        document.getElementById('paxWarning').classList.toggle('hidden-view', !atMax);
+    }
+
+    function updateBottomBar() {
+        const bar = document.getElementById('bottomBar');
+        if (state.view === 1) { bar.classList.add('hidden-view'); return; }
+        bar.classList.remove('hidden-view');
+
+        const dateEl = document.getElementById('dateSelect');
+        const timeEl = document.getElementById('timeSelect');
+        const date = dateEl ? dateEl.value : '';
+        const time = timeEl ? timeEl.value : '';
+        const summaryInfo = document.getElementById('summaryInfo');
+        summaryInfo.innerText = date && time ? `${date} ${time}｜${state.pax} 位` : `${state.pax} 位`;
+    }
+
+    function validateForm() {
+        const name = document.getElementById('custName').value.trim();
+        const tel = document.getElementById('custTel').value.trim();
+        const email = document.getElementById('custEmail').value.trim();
+        const timeEl = document.getElementById('timeSelect');
+        const time = timeEl ? timeEl.value : '';
+        if (!name || !tel || !email || !time) {
+            alert("⚠️ 請完整填寫姓名、電話與 Email，並確保已選擇時段。");
+            return false;
+        }
+        if ((tel.match(/\d/g) || []).length < 6) {
+            alert("⚠️ 電話號碼格式錯誤。");
+            return false;
+        }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            alert("⚠️ Email 格式錯誤。");
+            return false;
+        }
+        return true;
+    }
+
+    /* =====================================================
+     * 停用功能保留區 — 未來若需重新啟用可解除註解
+     * =====================================================
+
+    // ── LINE Pay URL Webhook handlers ──
+    // 當 ?action=payment_confirm / payment_cancel / repay 時觸發
+    // 需搭配 API-{{shop.slug}} main.py 的 LINE Pay 端點一起重新啟用
+
+    function handlePaymentConfirm(urlParams) {
+        const orderId = urlParams.get('orderId');
+        const amount  = urlParams.get('amount');
+        if (!orderId || !amount) { showError('付款參數錯誤'); return; }
+        fetch(`${API_BASE_URL}/api/linepay/confirm`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ transaction_id: '', order_id: orderId, amount: parseInt(amount) })
+        }).then(r => r.json()).then(data => {
+            if (data.status === 'success') showConfirmSuccess('付款成功！訂位已確認。');
+            else showError('付款確認失敗：' + (data.detail || '未知錯誤'));
+        }).catch(e => showError('連線失敗：' + e.message));
+    }
+
+    async function handleRepay(urlParams) {
+        const orderId = urlParams.get('order_id');
+        if (!orderId) { showError('訂單號碼錯誤'); return; }
+        try {
+            const r = await fetch(`${API_BASE_URL}/api/linepay/repay`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ order_id: orderId })
+            });
+            const data = await r.json();
+            if (data.payment_url) window.location.href = data.payment_url;
+            else showError('無法取得付款連結：' + (data.detail || '未知錯誤'));
+        } catch(e) { showError('連線失敗：' + e.message); }
+    }
+
+    // ── 預點餐 / 菜單相關（view3）──
+    // 需搭配 API-{{shop.slug}} main.py 的 /api/inventory 端點一起重新啟用
+
+    let cart = {};
+    let menuData = [];
+
+    async function fetchMenuData(date) {
+        try {
+            const [menuRes, invRes] = await Promise.all([
+                fetch(`${API_BASE_URL}/api/menu`),
+                fetch(`${API_BASE_URL}/api/inventory/${date}`)
+            ]);
+            menuData = (await menuRes.json()) || [];
+            const inv  = (await invRes.json()) || {};
+            menuData = menuData.map(item => ({
+                ...item,
+                remaining: item.daily_limit
+                    ? Math.max(0, item.daily_limit - (inv[item.id] || 0))
+                    : 999
+            }));
+        } catch(e) { console.error('fetchMenuData failed:', e); menuData = []; }
+    }
+
+    function getMealPeriod() {
+        const h = new Date().getHours();
+        if (h >= 11 && h < 18.5) return '白天 (11:00-18:30)';
+        if (h >= 18.5 && h < 21.5) return '晚餐 (18:30-21:30)';
+        return '宵夜 (21:30後)';
+    }
+
+    function renderMenu() {
+        const period = getMealPeriod();
+        const container = document.getElementById('menuContainer');
+        if (!container) return;
+        const filtered = menuData.filter(i => i.is_active && (!i.available_times || i.available_times.includes(period)));
+        if (!filtered.length) { container.innerHTML = '<p class="text-gray-500 text-center">目前時段無可供預點的餐點</p>'; return; }
+        container.innerHTML = filtered.map(item => `
+            <div class="bg-dark-800 border border-dark-700 rounded-xl p-4 flex items-center gap-4">
+                ${item.image_url ? `<img src="${item.image_url}" class="w-16 h-16 rounded-lg object-cover flex-shrink-0" onerror="this.style.display='none'">` : ''}
+                <div class="flex-1 min-w-0">
+                    <div class="font-bold text-white truncate">${item.name}</div>
+                    <div class="text-xs text-gray-500 truncate">${item.description || ''}</div>
+                    <div class="text-gold-500 font-bold mt-1">$${item.price}</div>
+                    ${item.remaining < 999 ? `<div class="text-xs text-rose-400">剩 ${item.remaining} 份</div>` : ''}
+                </div>
+                <div class="flex items-center gap-2 flex-shrink-0">
+                    <button onclick="addToCart('${item.id}', -1)" class="w-8 h-8 bg-dark-700 rounded-md text-white flex items-center justify-center">-</button>
+                    <span class="w-6 text-center font-bold text-white" id="qty_${item.id}">${cart[item.id] || 0}</span>
+                    <button onclick="addToCart('${item.id}', 1, ${item.remaining})" class="w-8 h-8 bg-dark-700 rounded-md text-white flex items-center justify-center">+</button>
+                </div>
+            </div>`).join('');
+    }
+
+    function addToCart(itemId, delta, maxQty = 999) {
+        const cur = cart[itemId] || 0;
+        const next = Math.max(0, Math.min(cur + delta, maxQty));
+        if (next === 0) delete cart[itemId]; else cart[itemId] = next;
+        const el = document.getElementById('qty_' + itemId);
+        if (el) el.innerText = next;
+        renderCartList();
+        updateBottomBar();
+    }
+
+    function renderCartList() {
+        const section = document.getElementById('cartSection');
+        const list    = document.getElementById('cartList');
+        if (!section || !list) return;
+        const items = Object.entries(cart).filter(([,q]) => q > 0);
+        section.classList.toggle('hidden-view', items.length === 0);
+        list.innerHTML = items.map(([id, qty]) => {
+            const item = menuData.find(m => m.id === id);
+            if (!item) return '';
+            return `<div class="flex justify-between items-center text-sm">
+                <span class="text-white">${item.name} × ${qty}</span>
+                <span class="text-gold-500">$${item.price * qty}</span>
+            </div>`;
+        }).join('');
+    }
+
+    function togglePreorder(show) {
+        document.getElementById('view3').classList.toggle('hidden-view', !show);
+    }
+
+    */
+
+
+    // GA4 訂位漏斗埋點：form_start（首次互動）/ order_submit（按送出）
+    (function () {
+        var started = false;
+        document.addEventListener('focusin', function (e) {
+            if (started) return;
+            if (e.target && ['custName','custTel','custEmail','custRemarks','dateSelect','timeSelect'].indexOf(e.target.id) >= 0) {
+                started = true;
+                if (typeof gtag === 'function') gtag('event', 'form_start', {'event_category': 'Booking', 'event_label': 'booking_form'});
+            }
+        });
+    })();
+
+    async function handleMainAction() {
+        if (typeof gtag === 'function') gtag('event', 'order_submit', {'event_category': 'Booking', 'event_label': 'booking_submit_attempt'});
+        if (!validateForm()) return;
+        // 送出前再查一次設定，避免填表期間店家剛關閉/額滿
+        const stillOpen = await loadBookingConfig();
+        const d = document.getElementById('dateSelect').value;
+        const t = document.getElementById('timeSelect').value;
+        const fullToday = (bookingConfig.fullSlots || {})[d] || [];
+        if (!stillOpen || dateStatus(d) !== 'open' || fullToday.includes(t)) {
+            alert('⚠️ 很抱歉，該日期/時段剛額滿或暫停訂位，請改選其他時段或電話訂位 {{shop.phoneDisplay}}。');
+            initDateSelect();
+            return;
+        }
+
+        const btn = document.getElementById('mainActionBtn');
+        const originalText = btn.innerText;
+        btn.innerHTML = `<i data-lucide="loader-2" class="w-6 h-6 animate-spin mx-auto text-black"></i>`;
+        lucide.createIcons();
+        btn.disabled = true;
+
+        const payload = {
+            source: 'web',
+            name: document.getElementById('custName').value.trim(),
+            phone: document.getElementById('custTel').value.trim(),
+            email: document.getElementById('custEmail').value.trim(),
+            remarks: document.getElementById('custRemarks').value.trim(),
+            date: document.getElementById('dateSelect').value,
+            time: document.getElementById('timeSelect').value,
+            pax: state.pax
+        };
+
+        try {
+            // 送 Apps Script Web App：用 text/plain 避免 CORS 預檢 (比照健康餐點餐頁)
+            const response = await fetch(API_BASE_URL, {
+                method: 'POST',
+                headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                body: JSON.stringify(payload)
+            });
+
+            const result = await response.json();
+
+            if (result.ok) {
+                // 預訂轉換追蹤：訂位送出成功時觸發 GA4 關鍵事件 click_booking
+                if (typeof gtag === 'function') {
+                    gtag('event', 'click_booking', {
+                        'event_category': 'Booking',
+                        'event_label': 'booking_widget_submit'
+                    });
+                    // Google Ads 轉換直埋（2026-10-08）：訂位成功時與 click_booking 同步觸發
+                    gtag('event', 'conversion', {
+                        'send_to': '{{analytics.adsConversion}}'
+                    });
+
+                }
+                document.getElementById('view2').classList.add('hidden-view');
+                document.getElementById('navBar').classList.add('hidden-view');
+                document.getElementById('bottomBar').classList.add('hidden-view');
+                document.getElementById('confirmationView').classList.remove('hidden-view');
+                document.getElementById('confirmLoading').classList.add('hidden-view');
+                document.getElementById('confirmSuccess').classList.remove('hidden-view');
+                document.getElementById('confirmTitle').innerText = '訂位完成！';
+                document.getElementById('confirmDesc').innerText = `訂位已成立，編號 ${result.bookingId}。完成通知已寄到您的 Email，信中附有取消連結，期待您的光臨。`;
+                lucide.createIcons();
+            } else {
+                throw new Error(result.message || '發生未知錯誤');
+            }
+        } catch (error) {
+            alert(`❌ 送出失敗：${error.message}`);
+            btn.innerHTML = originalText;
+            btn.disabled = false;
+            lucide.createIcons();
+        }
+    }
+</script>
+
+<script>
+// ----------------------------------------------------
+// 全站來電追蹤（2026-11-01 新增）：點電話連結時送 GA4 事件 click_call
+// ----------------------------------------------------
+document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="tel:"]');
+    if (!a) return;
+    if (typeof gtag === 'function') {
+        gtag('event', 'click_call', {
+            event_category: 'Contact',
+            event_label: a.getAttribute('href'),
+            page_path: window.location.pathname
+        });
+    }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={{analytics.ga4Id}}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  // 同時設定 GA4 與 Google Ads
+  gtag('config', '{{analytics.ga4Id}}');
+  gtag('config', 'AW-16814603179');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://{{shop.domain}}/{{shop.ogImage}}" />
+<meta property="og:title" content="微醺酒單 — {{shop.name}}｜信義安和餐酒館" />
+<meta property="og:description" content="提供多款特色調酒、單一麥芽威士忌與經典酒飲。在獨特的復古氛圍中享受美好的夜晚，歡迎預訂。" />
+<meta property="og:url" content="https://{{shop.domain}}/drinks.html" />
+
+<title>{{shop.name}} 酒單與調酒菜單｜信義安和酒吧</title>
+<meta name="description" content="{{shop.name}} 微醺酒單：茶香調酒、水果調酒、單一麥芽威士忌。台北大安區信義安和質感酒吧，調酒師親切推薦新手入門酒款。">
+<link rel="canonical" href="https://{{shop.domain}}/drinks.html" />
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-EXAMPLE"
+     crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["BarOrPub", "Restaurant", "LocalBusiness"],
+      "@id": "https://{{shop.domain}}/#{{shop.slug}}",
+      "name": "{{shop.name}}",
+      "alternateName": ["{{shop.name}} 台北", "範例餐酒館", "範例別名", "範例酒吧", "範例酒吧"],
+      "url": "https://{{shop.domain}}",
+      "image": [
+        "https://{{shop.domain}}/{{shop.ogImage}}"
+      ],
+      "description": "{{shop.name}} 是一間位於台北市大安區、鄰近信義區與信義安和捷運站的質感酒吧與餐酒館。提供特色調酒、單一麥芽威士忌與經典酒飲。",
+      "priceRange": "$$",
+      "telephone": "+886-2-1234-5678",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "{{shop.addressShort}}",
+        "addressLocality": "大安區",
+        "addressRegion": "臺北市",
+        "postalCode": "106",
+        "addressCountry": "TW"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 25.03292,
+        "longitude": 121.55612
+      },
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "臺北市" },
+        { "@type": "AdministrativeArea", "name": "大安區" },
+        { "@type": "AdministrativeArea", "name": "信義區" }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+          "opens": "18:30",
+          "closes": "02:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Friday", "Saturday"],
+          "opens": "18:30",
+          "closes": "03:00"
+        }
+      ],
+      "servesCuisine": ["調酒", "餐酒館"],
+      "acceptsReservations": "True",
+      "sameAs": [
+        "{{social.instagram}}/",
+        "{{social.facebook}}"
+      ],
+      "hasMenuSection": [
+        {
+          "@type": "MenuSection",
+          "name": "Original Cocktails",
+          "hasMenuItem": [
+            { "@type": "MenuItem", "name": "烏桂蘭情", "description": "蘭姆酒/烏龍茶/桂花/檸檬", "offers": { "@type": "Offer", "price": "400", "priceCurrency": "TWD" } },
+            { "@type": "MenuItem", "name": "田野餘燼", "description": "地瓜威士忌/烏龍黑糖/奶蓋", "offers": { "@type": "Offer", "price": "400", "priceCurrency": "TWD" } },
+            { "@type": "MenuItem", "name": "晨曦之吻", "description": "琴酒/薰衣草/血櫻桃/氣泡", "offers": { "@type": "Offer", "price": "400", "priceCurrency": "TWD" } },
+            { "@type": "MenuItem", "name": "島嶼風情", "description": "蘭姆酒/斑蘭/冬瓜露/椰香", "offers": { "@type": "Offer", "price": "400", "priceCurrency": "TWD" } },
+            { "@type": "MenuItem", "name": "月影夜曲", "description": "黑胡椒威士忌/台灣檜木/可可", "offers": { "@type": "Offer", "price": "400", "priceCurrency": "TWD" } }
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "經典調酒",
+          "hasMenuItem": [
+            { "@type": "MenuItem", "name": "Negroni", "offers": { "@type": "Offer", "price": "350", "priceCurrency": "TWD" } },
+            { "@type": "MenuItem", "name": "Long Island Iced Tea", "offers": { "@type": "Offer", "price": "400", "priceCurrency": "TWD" } }
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "精品威士忌",
+          "hasMenuItem": [
+            { "@type": "MenuItem", "name": "百富 Balvenie 12Y", "offers": { "@type": "Offer", "price": "350", "priceCurrency": "TWD" } },
+            { "@type": "MenuItem", "name": "慕赫 Mortlach 16Y", "offers": { "@type": "Offer", "price": "550", "priceCurrency": "TWD" } }
+          ]
+        }
+      ]    
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "如果不喜歡糖漿感過重或過甜的調酒，有什麼推薦嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "{{shop.name}} 主打 12 款原創特色調酒，包含揉合烏龍茶與桂花的「烏桂蘭情」、帶有木質香氣與黑胡椒辛香的「月影夜曲」，口感回甘且層次豐富，絕無人工水感與過甜死甜感。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <a href="index.html" class="logo-trigger">
+                <img loading="lazy" src="{{shop.logo}}" alt="{{shop.name}} Logo" class="hero-logo">
+            </a>
+
+<div class="quick-anchors" style="display: flex; flex-direction: column; align-items: center; gap: 15px; width: 100%; max-width: 700px;">
+
+    <!-- <a href="./booking.html"
+       class="btn btn-warning shadow pulse-effect"
+       target="_top"
+       style="background-color: #ffc107; color: #000; padding: 12px 35px; border-radius: 50px; font-weight: 700; font-size: 1.1rem; text-decoration: none; box-shadow: 0 4px 15px rgba(255, 193, 7, 0.4); letter-spacing: 1px; margin-bottom: 5px;">
+       📅 立即線上訂位
+    </a> -->
+
+    <style>
+        .nav-pill {
+            display: inline-flex;
+            align-items: center;
+            color: #eee; /* 稍微偏灰白，不搶眼 */
+            border: 1px solid rgba(255,255,255,0.25); /* 淡淡的邊框 */
+            padding: 8px 18px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            background: rgba(255,255,255,0.05); /* 極淡的背景 */
+            backdrop-filter: blur(4px); /* 磨砂質感 */
+        }
+        .nav-pill:hover {
+            background: #fff;
+            color: #000;
+            border-color: #fff;
+            transform: translateY(-2px); /* 懸停時微微上浮 */
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+        .nav-pill i {
+            margin-right: 6px; /* 圖示與文字的距離 */
+        }
+    </style>
+
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+        <a href="./FAQ.html" target="_top" class="nav-pill"><i class="fas fa-question-circle"></i> FAQ</a>
+        <a href="./cocktails.html" style="background-color: #ffc107; color: #000; padding: 10px 25px; border-radius: 50px; font-weight: bold; font-size: 1rem; text-decoration: none; display: inline-block; box-shadow: 0 4px 6px rgba(0,0,0,0.3);"> 12 款特色調酒</a>
+        <a href="./foods.html" style="background-color: #ffc107; color: #000; padding: 10px 25px; border-radius: 50px; font-weight: bold; font-size: 1rem; text-decoration: none; display: inline-block; box-shadow: 0 4px 6px rgba(0,0,0,0.3);"> 精緻餐點</a>
+        <a href="./environment.html" style="background-color: #ffc107; color: #000; padding: 10px 25px; border-radius: 50px; font-weight: bold; font-size: 1rem; text-decoration: none; display: inline-block; box-shadow: 0 4px 6px rgba(0,0,0,0.3);"> 環境介紹</a>
+        <a href="https://drive.google.com/drive/folders/EXAMPLE" target="_blank" class="nav-pill"><i class="fas fa-file-pdf"></i> 完整菜單</a>
+    </div>
+
+<div style="display: flex; justify-content: center; gap: 20px; margin-top: 12px;">
+        <a href="./AppsScripts-Booking.html" style="color: #e0e0e0; font-size: 0.85rem; text-decoration: none; border-bottom: 1px solid #888; padding-bottom: 2px; transition: all 0.3s;">
+            <i class="fas fa-code"></i> AppsScripts 轉型案例
+        </a>
+        <a href="./HuggingFace-Booking.html" style="color: #e0e0e0; font-size: 0.85rem; text-decoration: none; border-bottom: 1px solid #888; padding-bottom: 2px; transition: all 0.3s;">
+            <i class="fas fa-robot"></i> HuggingFace 轉型案例
+        </a>
+    </div>
+
+</div>
+
+            <div class="hero-social-links">
+                <a href="{{social.facebook}}" target="_blank" onclick="gtag('event', 'click_social', {'event_category': 'Outbound', 'event_label': 'Facebook'});"><i class="fab fa-facebook-f"></i></a>
+                <a href="{{social.line}}" target="_blank" onclick="gtag('event', 'click_social', {'event_category': 'Outbound', 'event_label': 'Line'});"><i class="fab fa-line"></i></a>
+                <a href="{{social.instagram}}" target="_blank" onclick="gtag('event', 'click_social', {'event_category': 'Outbound', 'event_label': 'Instagram'});"><i class="fab fa-instagram"></i></a>
+            </div>
+            <h1>
+                <a href="index.html" target="_top">{{shop.name}} 飲品與調酒菜單</a>
+            </h1>
+                <p class="tagline">✦ 預訂今晚推薦特調酒款的微醺時光 ✦</p>
+<a href="https://maps.app.goo.gl/EXAMPLE" class="cta-button pulse-effect" target="_blank"><i class="fas fa-map-marker-alt"></i> {{shop.address}}</a>
+<a href="tel:{{shop.phoneIntl}}" class="cta-button pulse-effect"><i class="fas fa-phone"></i> {{shop.phoneDisplay}} 打電話訂位</a>
+                <h3>
+                <p>週日至週四:18:30–02:00；每位低消為一份餐點或飲品；本店均酌收10%服務費</p>
+                <p>週五至週六:18:30–03:00；每位低消為 NT$800；本店禁帶外⻝(生日蛋糕除外)</p>
+                </h3>
+    </header>
+<section style="max-width:960px;margin:40px auto;padding:20px 15px;color:#fff;">
+<h2 style="color:#d4af37;text-align:center;">{{shop.name}} 飲品與調酒菜單（文字版）</h2>
+<p style="color:#ccc;line-height:1.7;">以下為 {{shop.name}} 飲品分類、品項與價格文字清單，包含原創特色調酒、經典調酒、威士忌、香檳與葡萄酒。未滿十八歲請勿飲酒，喝酒不開車。</p>
+<h3 style="color:#ffc107;">COCKTAILS</h3><ul style="color:#ccc;line-height:1.9;"><li>桃梨白漾（$400）</li><li>烏桂蘭情（$400）</li><li>島嶼風情（$400）</li><li>晨曦之吻（$400）</li></ul>
+<h3 style="color:#ffc107;">Classic Cocktails</h3><ul style="color:#ccc;line-height:1.9;"><li>Cosmopolitan（$350）</li><li>Daiquiri（$350）</li><li>Gin Fizz（$350）</li><li>Gimlet（$350）</li><li>Hennessy V.S.O.P. Sunset（$350）</li><li>Mojito（$350）</li><li>Manhattan（$350）</li><li>Margarita（$350）</li><li>Martini（$350）</li><li>Negroni（$350）</li><li>Old Fashioned（$350）</li><li>Pina Colada（$350）</li><li>Sangria（$350）</li><li>Sidecar（$350）</li><li>Around the World（$400）</li><li>Long Island Iced Tea（$400）</li><li>Sex on the Beach（$400）</li></ul>
+<h3 style="color:#ffc107;">SINGLE MALT</h3><ul style="color:#ccc;line-height:1.9;"><li>Balvenie 12Y（$350 杯 / $4500 瓶）</li><li>Balvenie 14Y（$450 杯 / $6000 瓶）</li><li>Balvenie 21Y（$17000）</li><li>Mortlach 12Y（$350 杯 / $4500 瓶）</li><li>Mortlach 16Y（$550 杯 / $7500 瓶）</li><li>Macallan 12Y Double Cask（$480 杯 / $6500 瓶）</li><li>Macallan 18Y Sherry Cask（$25000）</li></ul>
+<h3 style="color:#ffc107;">ISLAY & BOURBON</h3><ul style="color:#ccc;line-height:1.9;"><li>Caol Ila 12Y（$350 杯 / $4500 瓶）</li><li>Lagavulin 16Y（$500 杯 / $7000 瓶）</li><li>Jack Daniel's（$300 杯 / $3500 瓶）</li><li>Old Forester 86（$300 杯 / $3500 瓶）</li><li>Woodford Reserve（$4500）</li></ul>
+<h3 style="color:#ffc107;">Blended、Japan、Rum & Gin</h3><ul style="color:#ccc;line-height:1.9;"><li>Johnnie Walker XR 21Y（$8000）</li><li>Hibiki（$7000）</li><li>Yamazaki（$7000）</li><li>Yamazaki 12Y（$12000）</li><li>Zacapa 23（$350 杯 / $4500 瓶）</li><li>Hendrick's（$350 杯 / $4500 瓶）</li><li>Monkey 47（$4500）</li></ul>
+<h3 style="color:#ffc107;">Tequila、Champagne & Sparkling</h3><ul style="color:#ccc;line-height:1.9;"><li>Don Julio Blanco（$400 杯 / $5000 瓶）</li><li>Don Julio Reposado（$5500）</li><li>Don Julio Anejo（$6000）</li><li>Don Julio 1942（$16000）</li><li>Clase Azul Reposado（$17000）</li><li>Veuve Clicquot Yellow Label（$5500）</li><li>Veuve Clicquot Rosé NV（$7000）</li><li>Dom Pérignon（$17000）</li><li>Ace of Spades Brut Gold（$25000）</li><li>Amour（$1500）</li><li>Louis Eschenauer 24K Carat Gold Muscat（$2200）</li></ul>
+<h3 style="color:#ffc107;">Brandy、Vodka、Liqueur & Shot</h3><ul style="color:#ccc;line-height:1.9;"><li>Hennessy VSOP（$350 杯 / $4500 瓶）</li><li>Hennessy XO（$16000）</li><li>Belvedere（$350 杯 / $4500 瓶）</li><li>杜之藏 紫蘇梅酒（$280 杯 / $3000 瓶）</li><li>山崎 焙煎梅酒（$280 杯 / $3000 瓶）</li><li>梅乃宿 柚子酒（$280 杯 / $3000 瓶）</li><li>梅乃宿 白桃酒（$280 杯 / $3000 瓶）</li><li>Jägermeister（$280 杯 / $3000 瓶）</li><li>Whisky/Gin/Rum/Tequila/Vodka/Jägermeister（$200）</li><li>Mixed Flavor（$200）</li><li>6 Shot（$1000）</li></ul>
+<h3 style="color:#ffc107;">White Wine</h3><ul style="color:#ccc;line-height:1.9;"><li>Lillypilly Winery Tramillon（$350 杯 / $1500 瓶）</li><li>Robinvale Winery Kerner（$2000）</li><li>Louis Jadot Chablis（$2400）</li><li>Domaine Viticole de La Ville de Colmar Grand Cru Pfersigberg Gewurztraminer（$2600）</li><li>Cloudy Bay Sauvignon Blanc（$2800）</li></ul>
+<h3 style="color:#ffc107;">Red Wine</h3><ul style="color:#ccc;line-height:1.9;"><li>Mc William's MV Shiraz（$350 杯 / $1500 瓶）</li><li>Sileni Estate Cellar Selection The Triangle Merlot（$2000）</li><li>San Pedro 1865 Single Vineyard Cabernet Sauvignon（$2600）</li><li>Nipozzano Riserva（$2800）</li><li>Cloudy Bay Pinot Noir（$3600）</li></ul>
+<h3 style="color:#ffc107;">90+Point Wines</h3><ul style="color:#ccc;line-height:1.9;"><li>Crossbarn Paul Hobbs Chardonnay Sonoma Coast（$2600）</li><li>Crossbarn Paul Hobbs Pinot Noir Sonoma Coast（$3500）</li><li>Yalumba The Signature Cabernet Sauvignon Shizaz（$3800）</li><li>Crossbarn Paul Hobbs Cabernet Sauvignon Sonoma Coast（$4800）</li></ul>
+<p style="color:#ccc;">價格與供應品項以店內現場公告為準，均酌收 10% 服務費。<a href="./booking.html" style="color:#ffc107;">線上訂位</a></p></section>
+
+<section style="max-width: 800px; margin: 30px auto; padding: 15px; background: #181818; border-radius: 8px; border: 1px solid #333;">
+    <h3 style="color: #d4af37; font-size: 1.1rem; margin-bottom: 12px; font-weight: bold;">🍸 調酒風味與點酒引導</h3>
+    <div style="margin-bottom: 12px;">
+        <strong style="color: #ffc107; display: block; font-size: 0.95rem; margin-bottom: 3px;">Q: 如果不喜歡糖漿感過重或過甜的調酒，有什麼推薦嗎？</strong>
+        <p style="color: #bbb; font-size: 0.88rem; line-height: 1.5; margin: 0;">{{shop.name}} 主打 12 款原創特色調酒，包含揉合烏龍茶與桂花的「烏桂蘭情」、帶有木質香氣與黑胡椒辛香的「月影夜曲」，口感回甘且層次豐富，絕無人工水感與過甜死甜感。</p>
+    </div>
+</section>
+
+    {{menu:drinks:0}}
+
+    {{menu:drinks:1}}
+
+    {{menu:drinks:2}}
+
+    {{menu:drinks:3}}
+
+    {{menu:drinks:4}}
+
+{{menu:drinks:5}}
+
+{{menu:drinks:6}}
+
+{{menu:drinks:7}}
+
+{{menu:drinks:8}}
+
+{{menu:drinks:9}}
+
+        <section class="section contact" id="contact">
+            <h2>✦ 相關資訊 ✦</h2>
+            <div class="contact-info-grid">
+                <div class="info-block">
+                    <p class="small-text">若不慎造成器皿破損，將酌收費用 NT$300，如損壞店內物品將依店家價格賠償</p>
+                    <p class="small-text">為維護環境整潔，若非指定區域嘔吐，每次將酌收清潔費用 NT$2000</p>
+                    <p class="small-text">本店禁帶外⻝(生日蛋糕除外)，室外吸菸請輕聲細語，禁止酒駕，未滿18歲禁止飲酒，請理性飲酒</p>
+                    <br>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<!-- <div id="video-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+
+        <video id="popup-video" controls autoplay>
+            <source src="assets/20251009.mp4" type="video/mp4">
+            您的瀏覽器不支援此影片格式。
+        </video>
+    </div>
+</div> -->
+
+    <footer>
+
+        <a href="https://blog.twman.org/p/{{shop.slug}}.html" target="_blank"><p>&copy; 2026 {{shop.name}}. All Rights Reserved.</p></a>
+        <p class="footer-note">未滿十八歲請勿飲酒。喝酒不開車，開車不喝酒。(以上圖片為概念示意，僅供參考)</p>
+        <p class="footer-note">📍店家地址：大安區{{shop.addressShort}} 📍訂位專線：{{shop.phoneDisplay}}</p>
+        <p class="footer-note">身為評價最高的信義安和餐酒館，範例餐酒館 不只有高質感調酒，我們的義式料理更是一絕，是許多人尋找台北信義酒吧推薦時的深夜食堂首選。</p>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+    <script>
+        // 如果 script.js 裡面沒有其他功能，可以保留空的或刪除此腳本區塊。
+        // 原本這裡有一行 JavaScript 設定背景圖的程式碼，我們將改用 CSS 來設定。
+        // document.querySelector('.hero').style.backgroundImage = 'url("assets/hero_background.jpg")';
+    </script>
+
+<!-- 新增這段到 index.html 的 </body> 標籤之前 -->
+<div id="post-modal" class="modal">
+  <div class="modal-content">
+    <span id="close-post" class="close-btn">&times;</span>
+    <div id="random-post-container"></div>
+  </div>
+</div>
+<script async src="https://www.instagram.com/embed.js"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={{analytics.ga4Id}}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '{{analytics.ga4Id}}');
+</script>
+
+<!-- 新增：雞尾酒影片彈出視窗 -->
+<div id="cocktail-video-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <video id="cocktail-popup-video" controls>
+            <source src="" type="video/mp4">
+            您的瀏覽器不支援此影片格式。
+        </video>
+    </div>
+</div>
+
+
+
+<style>
+    /* 桌機版預設尺寸 */
+    #ai-chat-btn {
+        position: fixed;
+        bottom: 100px; /* 電腦版稍微往上提一點 */
+        right: 20px;
+        width: 60px; height: 60px;
+        background-color: #1A1A1A; color: #D4AF37; border-radius: 50%;
+        display: flex; justify-content: center; align-items: center; cursor: pointer;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.6); 
+        z-index: 10000; /* 🚀 關鍵 1：層級設為 10000，比黃色按鈕的 9999 更高 */
+        font-size: 28px; 
+        transition: transform 0.2s; border: 2px solid #D4AF37;
+    }
+    #ai-chat-window {
+        display: none; position: fixed;
+        bottom: 170px; /* 聊天視窗跟著往上長 */
+        right: 20px; 
+        width: 400px; height: 600px;
+        max-width: calc(100vw - 40px); 
+        max-height: calc(100vh - 200px); 
+        background-color: #ffffff; border-radius: 12px; box-shadow: 0 5px 30px rgba(0,0,0,0.5); 
+        z-index: 10001; /* 🚀 關鍵 2：視窗層級最高，絕對不會被蓋住 */
+        overflow: hidden; border: 1px solid #D4AF37;
+    }
+
+    /* 🚀 手機版/平板版專屬微調 (螢幕小於 1023px 時，配合黃色按鈕閃躲) */
+    @media (max-width: 1023px) {
+        #ai-chat-btn {
+            bottom: 160px; /* 黃色按鈕在 90px，客服按鈕提昇到 160px，剛好完美坐在它上面 */
+            right: 15px; width: 50px; height: 50px; font-size: 24px;
+        }
+        #ai-chat-window {
+            bottom: 220px; /* 手機版聊天視窗也跟著提高 */
+            right: 15px;
+            width: calc(100vw - 30px);
+            max-height: calc(100vh - 240px); /* 確保手機打字時視窗不會爆出螢幕 */
+        }
+    }
+</style>
+
+<div id="ai-chat-btn" onclick="toggleChat()">🍸</div>
+
+<div id="ai-chat-window">
+    <div style="background-color: #1A1A1A; color: #D4AF37; padding: 10px 15px; display: flex; justify-content: space-between; align-items: center; font-family: 'Montserrat', sans-serif; font-weight: bold; border-bottom: 2px solid #D4AF37;">
+        <span style="font-size: 15px;">{{shop.name}} 客服</span>
+        <span onclick="toggleChat()" style="cursor: pointer; font-size: 20px; padding: 0 5px;">✖</span>
+    </div>
+
+    <iframe
+        src="https://deeplearning101-{{shop.slug}}-chatbot.hf.space"
+        style="width: 100%; height: calc(100% - 44px); border: none; display: block; background-color: #ffffff;">
+    </iframe>
+</div>
+
+<script>
+    function toggleChat() {
+        var chatWindow = document.getElementById("ai-chat-window");
+        var chatBtn = document.getElementById("ai-chat-btn");
+
+        if (chatWindow.style.display === "none") {
+            chatWindow.style.display = "block";
+            chatBtn.innerHTML = "✖";
+            chatBtn.style.transform = "scale(0.9)";
+        } else {
+            chatWindow.style.display = "none";
+            chatBtn.innerHTML = "🍸";
+            chatBtn.style.transform = "scale(1)";
+        }
+    }
+</script>
+
+
+
+<!-- 圖片放大彈出視窗 -->
+<div id="image-modal" class="modal">
+    <span class="close-btn" id="close-image-modal">&times;</span>
+    <div class="modal-content image-modal-content">
+        <img loading="lazy" id="modal-image" src="" alt="">
+    </div>
+</div>
+
+<div class="mobile-sticky-bar">
+    <a href="environment.html" target="_TOP" class="sticky-btn menu-btn">
+        <i class="fas fa-store"></i> 環境
+    </a>
+    <a href="foods.html" target="_TOP" class="sticky-btn menu-btn">
+        <i class="fas fa-utensils"></i> ✦餐✦
+    </a>
+    <a href="https://{{shop.domain}}/booking.html" class="sticky-btn booking-btn">
+        <i class="far fa-calendar-check"></i> 訂位
+    </a>
+    <a href="drinks.html" target="_TOP" class="sticky-btn menu-btn">
+        <i class="fas fa-wine-glass-alt"></i> ✦酒✦
+    </a>
+    <a href="FAQ.html" target="_TOP" class="sticky-btn menu-btn">
+        <i class="fas fa-question-circle"></i> FAQ
+    </a>
+</div>
+
+<div class="alcohol-warning-banner">
+    喝酒不開車，開車不喝酒 🚫 飲酒過量，有害健康 🚫 未滿十八歲禁止飲酒；理性飲酒
+</div>
+
+<div class="floating-booking-btn" style="position: fixed; left: 50%; transform: translateX(-50%); z-index: 9999; width: 100%; max-width: 380px; padding: 0 15px;">
+    <a href="./booking.html"
+       class="btn btn-warning shadow pulse-effect"
+       onclick="gtag('event', 'click_floating_booking', {'event_category': 'Engagement', 'event_label': 'Floating Booking Button'});"
+       style="background-color: #ffc107; color: #000; padding: 12px 20px; border-radius: 50px; font-weight: 700; text-decoration: none; box-shadow: 0 10px 25px rgba(0,0,0,0.8), 0 0 15px rgba(255,193,7,0.5); display: flex; align-items: center; justify-content: center; gap: 8px; white-space: nowrap;">
+       <span style="font-size: 1.2rem;">📅</span>
+       <span style="font-size: 1.05rem; letter-spacing: 1px;">立即預訂 {{shop.name}}</span>
+    </a>
+</div>
+
+    <div style="height: 100px;"></div>
+
+</body>
+</html>

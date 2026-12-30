@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={{analytics.ga4Id}}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  // 同時設定 GA4 與 Google Ads
+  gtag('config', '{{analytics.ga4Id}}');
+  gtag('config', 'AW-16814603179');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://{{shop.domain}}/{{shop.ogImage}}" />
+<meta property="og:title" content="精緻餐點 — {{shop.name}}｜信義安和餐酒館" />
+<meta property="og:description" content="信義安和站步行可達餐酒館，特色調酒＋義式餐點，深夜營業至凌晨2點（週五六至3點）。約會、聚會、慶生包場首選，線上訂位免排隊。" />
+<meta property="og:url" content="https://{{shop.domain}}/foods.html" />
+
+<title>{{shop.name}} 餐點菜單｜信義安和餐酒館</title>
+<meta name="description" content="大安區餐酒館 {{shop.name}} 精緻餐點：義式培根蛋黃麵、黑松露燉飯、深夜牛肉麵。信義安和站旁，營業至凌晨，立即訂位。">
+<link rel="canonical" href="https://{{shop.domain}}/foods.html" />
+
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-EXAMPLE"
+     crossorigin="anonymous"></script>
+
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["BarOrPub", "Restaurant", "LocalBusiness"],
+      "@id": "https://{{shop.domain}}/#{{shop.slug}}",
+      "name": "{{shop.name}}",
+      "alternateName": ["{{shop.name}} 台北", "範例餐酒館", "範例別名", "範例酒吧", "範例酒吧"],
+      "url": "https://{{shop.domain}}",
+      "image": [
+        "https://{{shop.domain}}/{{shop.ogImage}}"
+      ],
+      "description": "{{shop.name}} 是一間位於台北市大安區、鄰近信義區與信義安和捷運站的質感酒吧與餐酒館。提供高質感義式料理、排餐與特色下酒菜，為深夜食堂首選。",
+      "priceRange": "$$",
+      "telephone": "+886-2-1234-5678",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "{{shop.addressShort}}",
+        "addressLocality": "大安區",
+        "addressRegion": "臺北市",
+        "postalCode": "106",
+        "addressCountry": "TW"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 25.03292,
+        "longitude": 121.55612
+      },
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "臺北市" },
+        { "@type": "AdministrativeArea", "name": "大安區" },
+        { "@type": "AdministrativeArea", "name": "信義區" }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+          "opens": "18:30",
+          "closes": "02:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Friday", "Saturday"],
+          "opens": "18:30",
+          "closes": "03:00"
+        }
+      ],
+      "servesCuisine": ["調酒", "餐酒館", "義式料理"],
+      "keywords": [
+        "台北酒吧", "大安區酒吧", "信義區酒吧", "台北餐酒館", "大安區餐酒館", "信義安和酒吧", "情侶約會酒吧", "跨年酒吧", "台北夜生活"
+      ],
+      "acceptsReservations": "True",
+      "sameAs": [
+        "{{social.instagram}}/",
+        "{{social.facebook}}"
+      ],
+      "hasMenuSection": [
+        {
+          "@type": "MenuSection",
+          "name": "義式與特色餐飲",
+          "hasMenuItem": [
+            { "@type": "MenuItem", "name": "酪梨鮮蝦蘆筍普切塔", "description": "金黃酥脆麵包搭配綿密酪梨泥與鮮甜蝦仁", "offers": { "@type": "Offer", "price": "420", "priceCurrency": "TWD" } },
+            { "@type": "MenuItem", "name": "黑松露牛肝菌燉飯", "description": "頂級黑松露醬與牛肝菌菇燉煮", "offers": { "@type": "Offer", "price": "450", "priceCurrency": "TWD" } },
+            { "@type": "MenuItem", "name": "煙花女蝦醬海鮮義大利麵", "description": "煙花女醬汁搭配濃郁蝦醬與海鮮", "offers": { "@type": "Offer", "price": "420", "priceCurrency": "TWD" } }
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "中式暖胃宵夜",
+          "hasMenuItem": [
+            { "@type": "MenuItem", "name": "金牌紅燒牛肉麵", "description": "牛骨蔬菜慢火熬製，軟嫩牛腱肉", "offers": { "@type": "Offer", "price": "380", "priceCurrency": "TWD" } },
+            { "@type": "MenuItem", "name": "手工高麗菜鮮肉水餃", "description": "每日手工包製，肉汁飽滿", "offers": { "@type": "Offer", "price": "220", "priceCurrency": "TWD" } }
+          ]
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "深夜時段（如凌晨 12 點後）還有供應主食與熱食宵夜嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "有的！{{shop.name}} 深夜持續供應金牌紅燒牛肉麵、手工高麗菜水餃、義大利麵與炸物拼盤，是台北大安區與信義安和捷運站周邊熱門的深夜食堂首選。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <a href="./index.html" class="logo-trigger">
+                <img loading="lazy" src="{{shop.logo}}" alt="{{shop.name}} Logo" class="hero-logo">
+            </a>
+
+<div class="quick-anchors" style="display: flex; flex-direction: column; align-items: center; gap: 15px; width: 100%; max-width: 700px;">
+
+    <!-- <a href="./booking.html"
+       class="btn btn-warning shadow pulse-effect"
+       target="_top"
+       onclick="gtag('event', 'click_booking', {'event_category': 'Engagement', 'event_label': 'Booking Button Click'});"
+       style="background-color: #ffc107; color: #000; padding: 12px 35px; border-radius: 50px; font-weight: 700; font-size: 1.1rem; text-decoration: none; box-shadow: 0 4px 15px rgba(255, 193, 7, 0.4); letter-spacing: 1px; margin-bottom: 5px;">
+       📅 立即線上訂位 {{shop.name}}
+    </a> -->
+
+    <style>
+        .nav-pill {
+            display: inline-flex;
+            align-items: center;
+            color: #eee; /* 稍微偏灰白，不搶眼 */
+            border: 1px solid rgba(255,255,255,0.25); /* 淡淡的邊框 */
+            padding: 8px 18px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            background: rgba(255,255,255,0.05); /* 極淡的背景 */
+            backdrop-filter: blur(4px); /* 磨砂質感 */
+        }
+        .nav-pill:hover {
+            background: #fff;
+            color: #000;
+            border-color: #fff;
+            transform: translateY(-2px); /* 懸停時微微上浮 */
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+        .nav-pill i {
+            margin-right: 6px; /* 圖示與文字的距離 */
+        }
+    </style>
+
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+        <a href="./FAQ.html" target="_top" class="nav-pill"><i class="fas fa-question-circle"></i> FAQ</a>
+        <a href="./drinks.html" style="background-color: #ffc107; color: #000; padding: 10px 25px; border-radius: 50px; font-weight: bold; font-size: 1rem; text-decoration: none; display: inline-block; box-shadow: 0 4px 6px rgba(0,0,0,0.3);"> 微醺酒單</a>
+        <a href="./foods.html" style="background-color: #ffc107; color: #000; padding: 10px 25px; border-radius: 50px; font-weight: bold; font-size: 1rem; text-decoration: none; display: inline-block; box-shadow: 0 4px 6px rgba(0,0,0,0.3);"> 精緻餐點</a>
+        <a href="./environment.html" style="background-color: #ffc107; color: #000; padding: 10px 25px; border-radius: 50px; font-weight: bold; font-size: 1rem; text-decoration: none; display: inline-block; box-shadow: 0 4px 6px rgba(0,0,0,0.3);"> 環境介紹</a>
+        <a href="https://drive.google.com/drive/folders/EXAMPLE" target="_blank" class="nav-pill"><i class="fas fa-file-pdf"></i> 完整菜單</a>
+    </div>
+
+<div style="display: flex; justify-content: center; gap: 20px; margin-top: 12px;">
+        <a href="./AppsScripts-Booking.html" style="color: #e0e0e0; font-size: 0.85rem; text-decoration: none; border-bottom: 1px solid #888; padding-bottom: 2px; transition: all 0.3s;">
+            <i class="fas fa-code"></i> AppsScripts 轉型案例
+        </a>
+        <a href="./HuggingFace-Booking.html" style="color: #e0e0e0; font-size: 0.85rem; text-decoration: none; border-bottom: 1px solid #888; padding-bottom: 2px; transition: all 0.3s;">
+            <i class="fas fa-robot"></i> HuggingFace 轉型案例
+        </a>
+    </div>
+
+</div>
+
+
+            <div class="hero-social-links">
+                <a href="{{social.facebook}}" target="_blank" onclick="gtag('event', 'click_social', {'event_category': 'Outbound', 'event_label': 'Facebook'});"><i class="fab fa-facebook-f"></i></a>
+                <a href="{{social.line}}" target="_blank" onclick="gtag('event', 'click_social', {'event_category': 'Outbound', 'event_label': 'Line'});"><i class="fab fa-line"></i></a>
+                <a href="{{social.instagram}}" target="_blank" onclick="gtag('event', 'click_social', {'event_category': 'Outbound', 'event_label': 'Instagram'});"><i class="fab fa-instagram"></i></a>
+            </div>
+            <h1>
+                <a href="index.html" target="_top">{{shop.name}} 餐點菜單</a>
+            </h1>
+                <p class="tagline">✦ 推薦精緻餐點 ✦</p>
+<a href="https://maps.app.goo.gl/EXAMPLE" class="cta-button pulse-effect" target="_blank"><i class="fas fa-map-marker-alt"></i> {{shop.address}}</a>
+<a href="tel:{{shop.phoneIntl}}" class="cta-button pulse-effect"><i class="fas fa-phone"></i> {{shop.phoneDisplay}} 打電話訂位</a>
+                <h3>
+                <p>週日至週四:18:30–02:00；每位低消為一份餐點或飲品；本店均酌收10%服務費</p>
+                <p>週五至週六:18:30–03:00；每位低消為 NT$800；本店禁帶外⻝(生日蛋糕除外)</p>
+                </h3>
+    </header>
+<section style="max-width:960px;margin:40px auto;padding:20px 15px;color:#fff;">
+<h2 style="color:#d4af37;text-align:center;">{{shop.name}} 餐點菜單（文字版）</h2>
+<p style="color:#ccc;line-height:1.7;">以下為 {{shop.name}} 餐點分類與品項文字清單，方便快速查詢。義大利麵、燉飯、開胃菜與深夜主餐皆為現做供應；餐點價格請以店內菜單與現場公告為準。</p>
+<h3 style="color:#ffc107;">元氣輕養餐</h3><ul style="color:#ccc;line-height:1.9;"><li>輕享鮭魚</li><li>fit牛五花</li><li>豬你健康</li><li>日嚐舒雞</li></ul>
+<h3 style="color:#ffc107;">APPETIZERS (開胃菜)</h3><ul style="color:#ccc;line-height:1.9;"><li>義式起司冷肉拼盤</li><li>酪梨鮮蝦蘆筍普切塔</li><li>墨西哥牛肉捲餅</li><li>墨西哥微醺玉米筍</li><li>原萃時蔬拼盤</li></ul>
+<h3 style="color:#ffc107;">PASTA (義大利麵)</h3><ul style="color:#ccc;line-height:1.9;"><li>煙花女蝦醬海鮮義大利麵</li><li>墨西哥肉醬義大利麵</li><li>培根蛋黃義大利麵</li></ul>
+<h3 style="color:#ffc107;">RISOTTO (燉飯)</h3><ul style="color:#ccc;line-height:1.9;"><li>黑松露牛肝菌燉飯</li><li>煙燻鴨胸青醬奶油燉飯</li></ul>
+<h3 style="color:#ffc107;">Meal (中式主餐)</h3><ul style="color:#ccc;line-height:1.9;"><li>金牌紅燒牛肉麵</li><li>手工高麗菜鮮肉水餃</li></ul>
+<h3 style="color:#ffc107;">SOUP (湯品)</h3><ul style="color:#ccc;line-height:1.9;"><li>香蒜黃金蜆精力湯</li></ul>
+<h3 style="color:#ffc107;">LIGHT MEAL (輕食/炸物)</h3><ul style="color:#ccc;line-height:1.9;"><li>經典脆薯</li><li>松露薯條</li><li>就是鹽酥雞</li><li>綜合滷味拼盤</li><li>奶油爆米花</li><li>松露沾醬</li></ul>
+<p style="color:#ccc;">價格與供應品項以店內現場公告為準，均酌收 10% 服務費。<a href="./booking.html" style="color:#ffc107;">線上訂位</a></p></section>
+
+<section class="section menu" id="menu">
+
+<section style="max-width: 800px; margin: 30px auto; padding: 15px; background: #181818; border-radius: 8px; border: 1px solid #333;">
+    <h3 style="color: #d4af37; font-size: 1.1rem; margin-bottom: 12px; font-weight: bold;">🍽️ 常見餐飲與宵夜解答</h3>
+    <div style="margin-bottom: 12px;">
+        <strong style="color: #ffc107; display: block; font-size: 0.95rem; margin-bottom: 3px;">Q: 深夜時段（如凌晨 12 點後）還有供應主食與熱食宵夜嗎？</strong>
+        <p style="color: #bbb; font-size: 0.88rem; line-height: 1.5; margin: 0;">有的！{{shop.name}} 深夜持續供應金牌紅燒牛肉麵、手工高麗菜水餃、義大利麵與炸物拼盤，是台北大安區與信義安和捷運站周邊熱門的深夜食堂首選。</p>
+    </div>
+</section>
+
+            <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 40px; margin-bottom: 40px; padding: 0 15px;">
+
+                <div style="flex: 1 1 300px; max-width: 550px;">
+                    <p class="ambiance-text" style="text-align: justify; margin-bottom: 0; line-height: 1.5;">
+
+                        培根蛋黃義大利麵：劃破金黃蛋黃。讓絲滑濃郁的蛋液，緩緩包覆熱騰騰的麵條與酥脆培根。極致的奢華享受。<br>
+                        墨西哥肉醬義大利麵：霸氣捲起辛辣的肉醬麵，看著那濃郁起司無限拉絲。你深夜的罪惡渴望，一次滿足。。<br>
+                        煙燻鴨胸青醬奶油燉飯：完美軟嫩的煙燻鴨胸，將鮮美的肉汁，滴落於翠綠濃郁的青醬燉飯之上。<br>
+                        墨西哥微醺玉米筍：裹滿辛香料的鮮脆玉米筍，酸辣過癮。你深夜微醺時光，最讓人上癮的佐酒良伴。<br>
+                        酪梨鮮蝦蘆筍普切塔：飽滿鮮蝦與綿密酪梨鋪滿酥脆烤麵包，最後淋上深邃甜美的巴薩米克醋膏。<br>
+                        煙花女蝦醬海鮮義大利麵：熱氣騰騰的麵條，裹滿濃郁辛香的紅亮蝦醬。讓你瞬間沉浸在來自海洋的強烈風味。<br>
+                        義式起司冷肉拼盤：細緻的帕瑪火腿搭配滑順布里起司。配上一杯紅酒，與對的人共享完美夜晚。<br>
+                        墨西哥牛肉捲餅：撕開酥脆餅皮，讓牽絲的熱融起司與辛香牛肉末，徹底佔領你的感官。<br>
+                        原萃時蔬拼盤：散發誘人光澤的鮮甜烤時蔬，完美拌入濃郁油醋醬中。清爽、鮮豔，卻又極度引人食慾。<br>
+                   </p>
+                </div>
+
+                <div style="flex: 0 0 100%; max-width: 320px;">
+                    <div style="position: relative; width: 100%; aspect-ratio: 9 / 16; border-radius: 15px; overflow: hidden; box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);">
+                        <iframe
+                          src="https://www.youtube.com/embed/A8NdOlOEJYw"
+                          style="position: absolute; width: 100%; height: 100%; left: 0; top: 0;"
+                          frameborder="0"
+                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                          allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+
+<div class="menu-highlights">
+
+            <div class="menu-card" style="flex: 0 0 280px;">
+            <img loading="lazy"
+                 src="foods/20260406-03.png"
+                 alt="晚餐時段 - 信義安和餐酒館晚餐菜單 - 義大利麵與燉飯 - 菜單"
+                 class="card-img-zoom menu-modal-trigger"
+                 style="cursor: pointer; width: 100%; height: auto;">
+            </div>
+
+        <div class="menu-card" style="flex: 0 0 280px;">
+            <img loading="lazy"
+                 src="foods/20260406-02.png"
+                 alt="晚餐時段 - 信義安和餐酒館晚餐菜單 - 義大利麵與燉飯 - 菜單"
+                 class="card-img-zoom menu-modal-trigger"
+                 style="cursor: pointer; width: 100%; height: auto;">
+        </div>
+
+        <div class="menu-card" style="flex: 0 0 280px;">
+            <img loading="lazy"
+                 src="foods/20260406-01.png"
+                 alt="大安區宵夜菜單 - 全時段供應紅燒牛肉麵與炸物小點 - 全時段菜單"
+                 class="card-img-zoom menu-modal-trigger"
+                 style="cursor: pointer; width: 100%; height: auto;">
+        </div>
+
+    </div>
+
+{{menu:foods:0}}
+
+    <h2>✦ APPETIZERS (開胃菜) ✦</h2>
+    <p class="ambiance-text"><a href="index.html" target="_TOP" class="full-menu-link">回首頁</a><br></p>
+    <div class="menu-highlights">
+        <div class="menu-card">
+            <h3>義式起司冷肉拼盤</h3>
+            (Italian Cheese and Cured Meat Platter)<br>
+            精選風味，佐酒時光的經典開場<br>
+            <img loading="lazy" src="foods/Italian-Cheese-Cured-Meat-Platter.png" alt="大安區酒吧約會下酒菜首選 - 義式起司冷肉拼盤 (Italian Cheese and Cured Meat Platter)">
+            精選多款進口風味起司（如布里、藍紋）與義式醃製肉品（如帕瑪火腿、沙拉米），搭配酸黃瓜、堅果與果乾，風味層次豐富，是佐酒聊天的最佳首選。
+        </div>
+        <div class="menu-card">
+            <h3>酪梨鮮蝦蘆筍普切塔</h3>
+            (Avocado, Shrimp & Asparagus Bruschetta)<br>
+            清爽開胃，柔滑酪梨與鮮甜蝦仁的完美交響<br>
+            <img loading="lazy" src="foods/Avocado-Shrimp-Asparagus-Bruschetta.jpg" alt="信義安和質感餐酒館開胃前菜 - 酪梨鮮蝦蘆筍普切塔 (Avocado, Shrimp & Asparagus Bruschetta)">
+            將烤得金黃酥脆的切片麵包，搭配綿密柔滑的特製酪梨泥。上層鋪滿鮮甜彈牙的蝦仁、清脆蘆筍丁與繽紛的酸甜小番茄，最後淋上巴薩米克醋膏並綴以現刨起司。一口咬下，酥脆與滑順在舌尖交織，層次豐富且清爽解膩，是開啟美好夜晚的最佳前菜。
+        </div>
+        <div class="menu-card">
+            <h3>墨西哥牛肉捲餅</h3>
+            (Beef Quesadilla)<br>
+            香濃起司滿溢，酥脆餅皮的完美包覆<br>
+            <img loading="lazy" src="foods/Beef-Quesadilla.png" alt="台北大安區人氣餐酒館必點 - 香濃墨西哥牛肉捲餅 (Beef Quesadilla)">
+            將特製香料炒香的牛肉末鋪在墨西哥薄餅上，撒上大量馬茲瑞拉起司，烘烤至餅皮酥脆、內餡融化。沾上特製莎莎醬，微辣鹹香。
+        </div>
+        <div class="menu-card">
+            <h3>墨西哥微醺玉米筍</h3>
+            (Tajin Boozy Baby Corn)<br>
+            酸辣唰嘴，爽脆多汁的下酒絕配<br>
+            <img loading="lazy" src="foods/Tajin-Boozy-Baby-Corn.jpg" alt="信義安和酒吧特色下酒菜 - 墨西哥微醺玉米筍 (Tajin Boozy Baby Corn)">
+            嚴選鮮脆的玉米筍，裹滿經典的墨西哥 Tajin 塔辛香料，帶來迷人的檸檬酸香與微辣層次。頂端點綴著細緻的紅辣椒絲與翠綠蔥花，一口咬下，玉米筍的清甜多汁與奔放的異國辛香在口中迸發。這道絕對是讓您一口接一口、捨不得停下來的完美下酒小菜！
+        </div>
+        <div class="menu-card">
+            <h3>原萃時蔬拼盤</h3>
+            (Pure Harvest Warm Bowl)<br>
+            原汁原味，感受大地四季的彩色溫度<br>
+            <img loading="lazy" src="foods/Pure-Harvest-Warm-Bowl.png" alt="大安區健康蔬食下酒小點 - 原萃時蔬拼盤 (Pure Harvest Warm Bowl)">
+            精選當季五彩斑斕的鮮甜時蔬，包含清脆的玉米筍、飽滿的彩椒、爽口的抱子甘藍、健康的青白花菜以及酸甜的小番茄。透過輕度烘烤（Warm Bowl），保留食材最純粹的天然營養與清甜口感。搭配中間特製調配的深色油醋醬汁，酸香點綴，讓每一口蔬食都層次豐富、清爽無負擔。
+        </div>
+    </div>
+    <p class="ambiance-text">開胃菜是夜晚的序曲。義式起司冷肉拼盤以多重風味拉開序幕，適合分享；墨西哥牛肉餅帶來香濃的起司與飽足感；鮮蝦蘑菇的酸甜喚醒味蕾；而魔方骰子牛的鍋氣與蒜香，則是佐酒的絕配。四款開胃菜各自精彩，無論是搭配雞尾酒或紅白酒，都為這場在大安區信義安和餐酒館的聚會，奠定完美的味覺基礎。​</p>
+</section>
+
+{{menu:foods:1}}
+
+{{menu:foods:2}}
+
+{{menu:foods:3}}
+
+{{menu:foods:4}}
+
+{{menu:foods:5}}
+
+        <section class="section contact" id="contact">
+            <h2>✦ 相關資訊 ✦</h2>
+            <div class="contact-info-grid">
+                <div class="info-block">
+                    <p class="small-text">若不慎造成器皿破損，將酌收費用 NT$300，如損壞店內物品將依店家價格賠償</p>
+                    <p class="small-text">為維護環境整潔，若非指定區域嘔吐，每次將酌收清潔費用 NT$2000</p>
+                    <p class="small-text">本店禁帶外⻝，室外吸菸請輕聲細語，禁止酒駕，未滿18歲禁止飲酒，請理性飲酒</p>
+                    <br>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<!-- <div id="video-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+
+        <video id="popup-video" controls autoplay>
+            <source src="assets/20251009.mp4" type="video/mp4">
+            您的瀏覽器不支援此影片格式。
+        </video>
+    </div>
+</div> -->
+
+    <footer>
+
+        <a href="https://blog.twman.org/p/{{shop.slug}}.html" target="_blank"><p>&copy; 2026 {{shop.name}}. All Rights Reserved.</p></a>
+        <p class="footer-note">未滿十八歲請勿飲酒。喝酒不開車，開車不喝酒。(以上圖片為概念示意，僅供參考)</p>
+        <p class="footer-note">📍店家地址：大安區{{shop.addressShort}} 📍訂位專線：{{shop.phoneDisplay}}</p>
+        <p class="footer-note">身為評價最高的信義安和餐酒館，範例餐酒館 不只有高質感調酒，我們的義式料理更是一絕，是許多人尋找台北信義酒吧推薦時的深夜食堂首選。</p>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+    <script>
+        // 如果 script.js 裡面沒有其他功能，可以保留空的或刪除此腳本區塊。
+        // 原本這裡有一行 JavaScript 設定背景圖的程式碼，我們將改用 CSS 來設定。
+        // document.querySelector('.hero').style.backgroundImage = 'url("assets/hero_background.jpg")';
+    </script>
+
+<!-- 新增這段到 index.html 的 </body> 標籤之前 -->
+<div id="post-modal" class="modal">
+  <div class="modal-content">
+    <span id="close-post" class="close-btn">&times;</span>
+    <div id="random-post-container"></div>
+  </div>
+</div>
+<script async src="https://www.instagram.com/embed.js"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={{analytics.ga4Id}}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '{{analytics.ga4Id}}');
+</script>
+
+<!-- 新增：雞尾酒影片彈出視窗 -->
+<div id="cocktail-video-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <video id="cocktail-popup-video" controls>
+            <source src="" type="video/mp4">
+            您的瀏覽器不支援此影片格式。
+        </video>
+    </div>
+</div>
+
+
+
+
+
+<style>
+    /* 桌機版預設尺寸 */
+    #ai-chat-btn {
+        position: fixed;
+        bottom: 100px; /* 電腦版稍微往上提一點 */
+        right: 20px;
+        width: 60px; height: 60px;
+        background-color: #1A1A1A; color: #D4AF37; border-radius: 50%;
+        display: flex; justify-content: center; align-items: center; cursor: pointer;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.6); 
+        z-index: 10000; /* 🚀 關鍵 1：層級設為 10000，比黃色按鈕的 9999 更高 */
+        font-size: 28px; 
+        transition: transform 0.2s; border: 2px solid #D4AF37;
+    }
+    #ai-chat-window {
+        display: none; position: fixed;
+        bottom: 170px; /* 聊天視窗跟著往上長 */
+        right: 20px; 
+        width: 400px; height: 600px;
+        max-width: calc(100vw - 40px); 
+        max-height: calc(100vh - 200px); 
+        background-color: #ffffff; border-radius: 12px; box-shadow: 0 5px 30px rgba(0,0,0,0.5); 
+        z-index: 10001; /* 🚀 關鍵 2：視窗層級最高，絕對不會被蓋住 */
+        overflow: hidden; border: 1px solid #D4AF37;
+    }
+
+    /* 🚀 手機版/平板版專屬微調 (螢幕小於 1023px 時，配合黃色按鈕閃躲) */
+    @media (max-width: 1023px) {
+        #ai-chat-btn {
+            bottom: 160px; /* 黃色按鈕在 90px，客服按鈕提昇到 160px，剛好完美坐在它上面 */
+            right: 15px; width: 50px; height: 50px; font-size: 24px;
+        }
+        #ai-chat-window {
+            bottom: 220px; /* 手機版聊天視窗也跟著提高 */
+            right: 15px;
+            width: calc(100vw - 30px);
+            max-height: calc(100vh - 240px); /* 確保手機打字時視窗不會爆出螢幕 */
+        }
+    }
+</style>
+
+<div id="ai-chat-btn" onclick="toggleChat()">🍸</div>
+
+<div id="ai-chat-window">
+    <div style="background-color: #1A1A1A; color: #D4AF37; padding: 10px 15px; display: flex; justify-content: space-between; align-items: center; font-family: 'Montserrat', sans-serif; font-weight: bold; border-bottom: 2px solid #D4AF37;">
+        <span style="font-size: 15px;">{{shop.name}} 客服</span>
+        <span onclick="toggleChat()" style="cursor: pointer; font-size: 20px; padding: 0 5px;">✖</span>
+    </div>
+
+    <iframe
+        src="https://deeplearning101-{{shop.slug}}-chatbot.hf.space"
+        style="width: 100%; height: calc(100% - 44px); border: none; display: block; background-color: #ffffff;">
+    </iframe>
+</div>
+
+<script>
+    function toggleChat() {
+        var chatWindow = document.getElementById("ai-chat-window");
+        var chatBtn = document.getElementById("ai-chat-btn");
+
+        if (chatWindow.style.display === "none") {
+            chatWindow.style.display = "block";
+            chatBtn.innerHTML = "✖";
+            chatBtn.style.transform = "scale(0.9)";
+        } else {
+            chatWindow.style.display = "none";
+            chatBtn.innerHTML = "🍸";
+            chatBtn.style.transform = "scale(1)";
+        }
+    }
+</script>
+
+
+
+
+<!-- 圖片放大彈出視窗 -->
+<div id="image-modal" class="modal">
+    <span class="close-btn" id="close-image-modal">&times;</span>
+    <div class="modal-content image-modal-content">
+        <img loading="lazy" id="modal-image" src="" alt="">
+    </div>
+</div>
+
+<div class="mobile-sticky-bar">
+    <a href="environment.html" target="_TOP" class="sticky-btn menu-btn">
+        <i class="fas fa-store"></i> 環境
+    </a>
+    <a href="foods.html" target="_TOP" class="sticky-btn menu-btn">
+        <i class="fas fa-utensils"></i> ✦餐✦
+    </a>
+    <a href="https://{{shop.domain}}/booking.html" class="sticky-btn booking-btn">
+        <i class="far fa-calendar-check"></i> 訂位
+    </a>
+    <a href="drinks.html" target="_TOP" class="sticky-btn menu-btn">
+        <i class="fas fa-wine-glass-alt"></i> ✦酒✦
+    </a>
+    <a href="FAQ.html" target="_TOP" class="sticky-btn menu-btn">
+        <i class="fas fa-question-circle"></i> FAQ
+    </a>
+</div>
+
+<div class="floating-booking-btn" style="position: fixed; left: 50%; transform: translateX(-50%); z-index: 9999; width: 100%; max-width: 380px; padding: 0 15px;">
+    <a href="./booking.html"
+       class="btn btn-warning shadow pulse-effect"
+       onclick="gtag('event', 'click_floating_booking', {'event_category': 'Engagement', 'event_label': 'Floating Booking Button'});"
+       style="background-color: #ffc107; color: #000; padding: 12px 20px; border-radius: 50px; font-weight: 700; text-decoration: none; box-shadow: 0 10px 25px rgba(0,0,0,0.8), 0 0 15px rgba(255,193,7,0.5); display: flex; align-items: center; justify-content: center; gap: 8px; white-space: nowrap;">
+       <span style="font-size: 1.2rem;">📅</span>
+       <span style="font-size: 1.05rem; letter-spacing: 1px;">立即預訂 {{shop.name}}</span>
+    </a>
+</div>
+
+    <div style="height: 100px;"></div>
+
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"fc0f4e2f76d3450bbcf5ca8c7c562e9b","r":1}' crossorigin="anonymous"></script>
+</body>
+</html>

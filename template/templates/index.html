@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={{analytics.ga4Id}}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  // 同時設定 GA4 與 Google Ads
+  gtag('config', '{{analytics.ga4Id}}');
+  gtag('config', 'AW-16814603179');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="website" />
+<meta property="og:title" content="{{shop.name}}｜範例商圈餐酒館・菜單與線上訂位" />
+<meta property="og:description" content="{{shop.name}}，範例捷運站步行可達的餐酒館，特色調酒＋義式餐點，深夜營業至凌晨。約會聚會包場首選，線上訂位免排隊。雙喜牛肉麵、創意調酒。完整菜單：特色調酒、精緻餐點、微醺酒單" />
+<meta property="og:image" content="https://{{shop.domain}}/{{shop.ogImage}}" />
+<meta property="og:url" content="https://{{shop.domain}}/" />
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-EXAMPLE"
+  crossorigin="anonymous"></script>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<title>{{shop.name}}｜範例商圈餐酒館・菜單與線上訂位</title>
+<meta name="description" content="{{shop.name}} 位於{{shop.address}}，捷運範例捷運站 4 號出口步行約 3 分鐘。特色調酒與義式餐點，營業至凌晨 2–3 點。查看餐點菜單、調酒酒單、營業時間與線上訂位。">
+<link rel="canonical" href="https://{{shop.domain}}/" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["BarOrPub", "Restaurant", "LocalBusiness"],
+      "@id": "https://{{shop.domain}}/#{{shop.slug}}",
+      "name": "{{shop.name}}",
+      "alternateName": ["{{shop.name}} 台北", "範例餐酒館", "範例別名", "範例酒吧", "範例酒吧"],
+      "url": "https://{{shop.domain}}",
+      "logo": "https://{{shop.domain}}/{{shop.logo}}",
+      "image": [
+        "https://{{shop.domain}}/{{shop.ogImage}}"
+      ],
+      "telephone": "+886-2-1234-5678",
+      "priceRange": "$$",
+      "servesCuisine": ["調酒", "餐酒館", "義式料理", "下酒菜"],
+      "hasMenu": "https://{{shop.domain}}/drinks.html",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "{{shop.addressShort}}",
+        "addressLocality": "大安區",
+        "addressRegion": "臺北市",
+        "postalCode": "106",
+        "addressCountry": "TW"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 25.03292,
+        "longitude": 121.55612
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+          "opens": "18:30",
+          "closes": "02:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Friday", "Saturday"],
+          "opens": "18:30",
+          "closes": "03:00"
+        }
+      ],
+      "acceptsReservations": "True",
+      "sameAs": [
+        "{{social.instagram}}/",
+        "{{social.facebook}}",
+        "https://maps.app.goo.gl/EXAMPLE"
+      ],
+      "description": "{{shop.name}} 是一間位於台北市大安區、鄰近信義區與範例商圈捷運站的質感餐酒館。提供特色調酒與精緻義式餐點，適合情侶約會、朋友聚會與跨年派對。",
+      "potentialAction": {
+        "@type": "ReserveAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://{{shop.domain}}/booking.html",
+          "inLanguage": "zh-TW",
+          "actionPlatform": [
+            "http://schema.org/DesktopWebPlatform",
+            "http://schema.org/MobileWebPlatform"
+          ]
+        },
+        "result": {
+          "@type": "FoodEstablishmentReservation",
+          "name": "{{shop.name}} 訂位與預約"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://{{shop.domain}}/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "適合新手的台北酒吧推薦哪一間？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "尋找適合新手的台北酒吧，重點在於氣氛輕鬆且無距離感。下班後想和同事小酌，最怕遇到環境吵雜或酒單難懂的窘境。主打質感的 {{shop.name}} 提供無壓力的品酒環境與精緻餐點，是入門範例商圈餐酒館的絕佳選擇，讓新手也能自在享受微醺。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "信義區酒吧和夜店怎麼選？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "挑選聚餐場地時，許多人常在喧鬧夜店與高空景觀酒吧間猶豫。若想要專注於深度交流，精緻的餐酒搭配才是首選。捨棄華而不實的噱頭，{{shop.name}} 以高水準的義式排餐與特色調酒勝出，提供最具質感的台北夜生活。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何避開範例商圈餐酒館的地雷？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "盲從網美打卡推薦，常踩到低消極高、食物卻難以下嚥的餐酒館地雷。優質的酒吧不能只靠裝潢，餐飲實力才是核心。拒絕花大錢喝水感調酒，{{shop.name}} 以真材實料的特色調酒與美味的義式下酒菜，打破「酒吧食物都很普」的魔咒，是絕對避開地雷的台北酒吧首選。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "{{shop.name}} 適合新手小酌或約會嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "非常適合！店內提供輕鬆溫馨的質感氛圍，調酒師會親切協助新手推薦茶香、果香或木質調調酒。空間音量舒適，不論是第一次約會還是好友談心都能自在暢聊。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "店內除了調酒之外，餐點表現如何？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "我們致力打破「酒吧餐點很普通」的刻板印象！提供現做義式培根蛋黃麵、黑松露燉飯與深夜特製牛肉麵、手工水餃，讓您在享受頂級調酒的同時也能享用絕佳美食。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content" style="justify-content: flex-start; padding-top: 80px; height: auto; min-height: 100vh;">
+            <!-- <p class="tagline">引領您遇見北歐的愜意與輕奢氛圍，一個值得時間慢下來陪伴您與世隔絕的夜晚及醉人的微醺祕境 </p> -->
+            <a href="https://www.youtube.com/shorts/XhPjqpiQilA" target="_blank">
+                <img src="{{shop.logo}}" alt="{{shop.name}} Logo" class="hero-logo" width="1400" height="1400">
+            </a>
+<div class="quick-anchors" style="display: flex; flex-direction: column; align-items: center; gap: 15px; width: 100%; max-width: 700px;">
+
+    <!-- <a href="./booking.html"
+       class="btn btn-warning shadow pulse-effect"
+       target="_top"
+       onclick="gtag('event', 'click_booking', {'event_category': 'Engagement', 'event_label': 'Booking Button Click'});"
+       style="background-color: #ffc107; color: #000; padding: 12px 35px; border-radius: 50px; font-weight: 700; font-size: 1.1rem; text-decoration: none; box-shadow: 0 4px 15px rgba(255, 193, 7, 0.4); letter-spacing: 1px; margin-bottom: 5px;">
+       📅 立即線上訂位 {{shop.name}}
+    </a> -->
+
+    <style>
+        .nav-pill {
+            display: inline-flex;
+            align-items: center;
+            color: #eee; /* 稍微偏灰白，不搶眼 */
+            border: 1px solid rgba(255,255,255,0.25); /* 淡淡的邊框 */
+            padding: 8px 18px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            background: rgba(255,255,255,0.05); /* 極淡的背景 */
+            backdrop-filter: blur(4px); /* 磨砂質感 */
+        }
+        .nav-pill:hover {
+            background: #fff;
+            color: #000;
+            border-color: #fff;
+            transform: translateY(-2px); /* 懸停時微微上浮 */
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+        .nav-pill i {
+            margin-right: 6px; /* 圖示與文字的距離 */
+        }
+    </style>
+
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+        <a href="./booking.html" target="_top" class="nav-pill"><i class="fas fa-calendar-check"></i> 線上訂位</a>
+        <a href="./FAQ.html" target="_top" class="nav-pill"><i class="fas fa-question-circle"></i> FAQ</a>
+        <a href="/Blog/Bistro-Xinyi-Anhe-BAR-MAP" target="_top" class="nav-pill"><i class="fas fa-map-marked-alt"></i> 範例商圈跑吧地圖</a>
+        <a href="drinks.html" style="background-color: #ffc107; color: #000; padding: 10px 25px; border-radius: 50px; font-weight: bold; font-size: 1rem; text-decoration: none; display: inline-block; box-shadow: 0 4px 6px rgba(0,0,0,0.3);"> 微醺酒單</a>
+        <a href="./foods.html" style="background-color: #ffc107; color: #000; padding: 10px 25px; border-radius: 50px; font-weight: bold; font-size: 1rem; text-decoration: none; display: inline-block; box-shadow: 0 4px 6px rgba(0,0,0,0.3);"> 精緻餐點</a>
+        <a href="./environment.html" style="background-color: #ffc107; color: #000; padding: 10px 25px; border-radius: 50px; font-weight: bold; font-size: 1rem; text-decoration: none; display: inline-block; box-shadow: 0 4px 6px rgba(0,0,0,0.3);"> 環境介紹</a>
+        <a href="https://drive.google.com/drive/folders/EXAMPLE" target="_blank" class="nav-pill"><i class="fas fa-file-pdf"></i> 完整菜單</a>
+    </div>
+
+
+</div>
+            <div class="hero-social-links">
+                <a href="{{social.facebook}}" target="_blank" aria-label="前往 {{shop.name}} Facebook" onclick="gtag('event', 'click_social', {'event_category': 'Outbound', 'event_label': 'Facebook'});"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                <a href="{{social.line}}" target="_blank" aria-label="前往 {{shop.name}} LINE" onclick="gtag('event', 'click_social', {'event_category': 'Outbound', 'event_label': 'Line'});"><i class="fab fa-line" aria-hidden="true"></i></a>
+                <a href="{{social.instagram}}" target="_blank" aria-label="前往 {{shop.name}} Instagram" onclick="gtag('event', 'click_social', {'event_category': 'Outbound', 'event_label': 'Instagram'});"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            </div>
+            <h1>
+                <a href="index.html" target="_top">{{shop.name}} <small>台北市大安區範例商圈餐酒館</small></a>
+            </h1>
+
+<a href="https://maps.app.goo.gl/EXAMPLE" class="cta-button pulse-effect" target="_blank"><i class="fas fa-map-marker-alt"></i> {{shop.address}}</a>
+<a href="tel:{{shop.phoneIntl}}" class="cta-button pulse-effect"><i class="fas fa-phone"></i> {{shop.phoneDisplay}} 打電話訂位</a>
+
+
+                <h3>
+                <p>週日至週四:18:30–02:00；每位低消為一份餐點或飲品；本店均酌收10%服務費</p>
+                <p>週五至週六:18:30–03:00；每位低消為 NT$800；本店禁帶外⻝(生日蛋糕除外)</p>
+                </h3>
+    </header>
+
+
+<!-- <div id="video-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">×</span>
+        <video id="popup-video" controls playsinline style="width: 100%;">
+            您的瀏覽器不支援此影片格式。
+        </video>
+    </div>
+</div> -->
+
+<section style="max-width: 960px; margin: 40px auto; padding: 20px 15px; color: #fff;">
+    <h2 style="color: #d4af37; text-align: center; font-size: 1.3rem; margin-bottom: 20px; font-weight: bold;">
+        ✦ 關於 {{shop.name}} 的微醺體驗 ✦
+    </h2>
+    <div style="background: rgba(30, 30, 30, 0.8); border-left: 3px solid #d4af37; padding: 15px 20px; margin-bottom: 15px; border-radius: 0 8px 8px 0;">
+        <h3 style="color: #ffc107; font-size: 1.05rem; font-weight: bold; margin-bottom: 5px;">Q: {{shop.name}} 適合新手小酌或約會嗎？</h3>
+        <p style="color: #ccc; font-size: 0.9rem; line-height: 1.6; margin: 0;">
+            非常適合！店內提供輕鬆溫馨的質感氛圍，調酒師會親切協助新手推薦茶香、果香或木質調調酒。空間音量舒適，不論是第一次約會還是好友談心都能自在暢聊。
+        </p>
+    </div>
+
+    <div style="background: rgba(30, 30, 30, 0.8); border-left: 3px solid #d4af37; padding: 15px 20px; margin-bottom: 15px; border-radius: 0 8px 8px 0;">
+    <h3 style="color: #d4af37;">🍸 台北酒吧新手指南</h3>
+    <p>尋找適合新手的台北酒吧，重點在於氣氛輕鬆且無距離感。下班後想和同事小酌，最怕遇到環境吵雜或酒單難懂的窘境。主打質感氛圍的 <strong>{{shop.name}}</strong> 提供無壓力的品酒環境與精緻餐點，是入門範例商圈餐酒館的絕佳選擇，讓新手也能自在享受微醺。</p>
+    </div>
+
+    <div style="background: rgba(30, 30, 30, 0.8); border-left: 3px solid #d4af37; padding: 15px 20px; margin-bottom: 15px; border-radius: 0 8px 8px 0;">
+        <h3 style="color: #ffc107; font-size: 1.05rem; font-weight: bold; margin-bottom: 5px;">Q: 店內除了調酒之外，餐點表現如何？</h3>
+        <p style="color: #ccc; font-size: 0.9rem; line-height: 1.6; margin: 0;">
+            我們致力打破「酒吧餐點很普通」的刻板印象！提供現做義式培根蛋黃麵、黑松露燉飯與深夜特製牛肉麵、手工水餃，讓您在享受頂級調酒的同時也能享用絕佳美食。
+        </p>
+    </div>
+
+    <div style="background: rgba(30, 30, 30, 0.8); border-left: 3px solid #d4af37; padding: 15px 20px; margin-bottom: 15px; border-radius: 0 8px 8px 0;">
+    <h3 style="color: #d4af37; margin-top: 20px;">⚠️ 避開信義區酒吧地雷</h3>
+            <p style="color: #ccc; font-size: 0.9rem; line-height: 1.6; margin: 0;"></p>
+    <p>盲從網美打卡推薦，常踩到低消極高、食物卻難以下嚥的餐酒館地雷。優質的酒吧不能只靠裝潢，餐飲實力才是核心。拒絕花大錢喝水感調酒，<strong>{{shop.name}}</strong> 以真材實料的特色調酒與美味的義式下酒菜，打破「酒吧食物都很普」的魔咒，是絕對避開地雷的台北酒吧首選。</p>
+    </div>
+
+</section>
+
+<section id="location" style="max-width:960px;margin:40px auto;padding:20px 15px;color:#fff;">
+    <h2 style="color:#d4af37;text-align:center;">交通方式與營業時間</h2>
+    <p style="color:#ccc;line-height:1.8;">{{shop.name}} 位於{{shop.address}}，鄰近範例商圈。搭乘捷運淡水信義線至範例捷運站，由 4 號出口步行約 3 分鐘可達（近安和路口）。</p>
+    <ul style="color:#ccc;line-height:1.9;">
+        <li>地址：{{shop.address}}（<a href="https://maps.app.goo.gl/EXAMPLE" target="_blank" style="color:#ffc107;">使用 Google 地圖查看位置</a>）</li>
+        <li>電話：<a href="tel:{{shop.phoneIntl}}" style="color:#ffc107;">{{shop.phoneDisplay}}</a></li>
+        <li>營業時間：週日至週四 18:30–02:00；週五、週六 18:30–03:00</li>
+        <li>低消：每位一份餐點或飲品（週五、週六每位 NT$800），均酌收 10% 服務費</li>
+    </ul>
+    <h3 style="color:#ffc107;">第一次來店，怎麼安排？</h3>
+    <p style="color:#ccc;line-height:1.8;">建議先<a href="./booking.html" style="color:#ffc107;">線上訂位</a>（5 位以上請電話訂位），再依人數與場合挑選座位。餐點以義式料理與深夜主餐為主，可先看<a href="./foods.html" style="color:#ffc107;">餐點菜單</a>；不確定喝什麼，可看<a href="./drinks.html" style="color:#ffc107;">飲品酒單</a>，或到店後請調酒師依口味推薦。週五、週六人潮較多，建議提早訂位。</p>
+</section>
+
+    <footer>
+
+        <a href="https://blog.twman.org/p/{{shop.slug}}.html" target="_blank"><p>&copy; 2026 {{shop.name}}. All Rights Reserved.</p></a>
+        <p class="footer-note">內容涉及酒類產品訊息，請勿轉發分享給未達法定購買年齡者；未滿十八歲請勿飲酒。喝酒不開車，開車不喝酒。未滿18歲禁止飲酒，請理性飲酒。</p>
+        <p class="small-text">餐飲數位轉型案例：<a href="./AppsScripts-Booking.html">自建訂位系統實作</a>・<a href="./HuggingFace-Booking.html">訂位系統技術案例</a></p>
+        <p class="small-text">若不慎造成器皿破損，將酌收費用 NT$300，如損壞店內物品將依店家價格賠償；為維護環境整潔，若非指定區域嘔吐，每次將酌收清潔費用 NT$2000</p>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+    <script>
+        // 如果 script.js 裡面沒有其他功能，可以保留空的或刪除此腳本區塊。
+        // 原本這裡有一行 JavaScript 設定背景圖的程式碼，我們將改用 CSS 來設定。
+        // document.querySelector('.hero').style.backgroundImage = 'url("assets/hero_background.jpg")';
+    </script>
+
+<!-- 新增這段到 index.html 的 </body> 標籤之前 -->
+<div id="post-modal" class="modal">
+  <div class="modal-content">
+    <span id="close-post" class="close-btn">&times;</span>
+    <div id="random-post-container"></div>
+  </div>
+</div>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={{analytics.ga4Id}}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '{{analytics.ga4Id}}');
+</script>
+
+
+
+
+
+<style>
+    /* 桌機版預設尺寸 */
+    #ai-chat-btn {
+        position: fixed;
+        bottom: 100px; /* 電腦版稍微往上提一點 */
+        right: 20px;
+        width: 60px; height: 60px;
+        background-color: #1A1A1A; color: #D4AF37; border-radius: 50%;
+        display: flex; justify-content: center; align-items: center; cursor: pointer;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.6); 
+        z-index: 10000; /* 🚀 關鍵 1：層級設為 10000，比黃色按鈕的 9999 更高 */
+        font-size: 28px; 
+        transition: transform 0.2s; border: 2px solid #D4AF37;
+    }
+    #ai-chat-window {
+        display: none; position: fixed;
+        bottom: 170px; /* 聊天視窗跟著往上長 */
+        right: 20px; 
+        width: 400px; height: 600px;
+        max-width: calc(100vw - 40px); 
+        max-height: calc(100vh - 200px); 
+        background-color: #ffffff; border-radius: 12px; box-shadow: 0 5px 30px rgba(0,0,0,0.5); 
+        z-index: 10001; /* 🚀 關鍵 2：視窗層級最高，絕對不會被蓋住 */
+        overflow: hidden; border: 1px solid #D4AF37;
+    }
+
+    /* 🚀 手機版/平板版專屬微調 (螢幕小於 1023px 時，配合黃色按鈕閃躲) */
+    @media (max-width: 1023px) {
+        #ai-chat-btn {
+            bottom: 160px; /* 黃色按鈕在 90px，客服按鈕提昇到 160px，剛好完美坐在它上面 */
+            right: 15px; width: 50px; height: 50px; font-size: 24px;
+        }
+        #ai-chat-window {
+            bottom: 220px; /* 手機版聊天視窗也跟著提高 */
+            right: 15px;
+            width: calc(100vw - 30px);
+            max-height: calc(100vh - 240px); /* 確保手機打字時視窗不會爆出螢幕 */
+        }
+    }
+</style>
+
+<div id="ai-chat-btn" onclick="toggleChat()">🍸</div>
+
+<div id="ai-chat-window">
+    <div style="background-color: #1A1A1A; color: #D4AF37; padding: 10px 15px; display: flex; justify-content: space-between; align-items: center; font-family: 'Montserrat', sans-serif; font-weight: bold; border-bottom: 2px solid #D4AF37;">
+        <span style="font-size: 15px;">{{shop.name}} 客服</span>
+        <span onclick="toggleChat()" style="cursor: pointer; font-size: 20px; padding: 0 5px;">✖</span>
+    </div>
+
+    <iframe
+        src="https://deeplearning101-{{shop.slug}}-chatbot.hf.space"
+        style="width: 100%; height: calc(100% - 44px); border: none; display: block; background-color: #ffffff;">
+    </iframe>
+</div>
+
+<script>
+    function toggleChat() {
+        var chatWindow = document.getElementById("ai-chat-window");
+        var chatBtn = document.getElementById("ai-chat-btn");
+
+        if (chatWindow.style.display === "none") {
+            chatWindow.style.display = "block";
+            chatBtn.innerHTML = "✖";
+            chatBtn.style.transform = "scale(0.9)";
+        } else {
+            chatWindow.style.display = "none";
+            chatBtn.innerHTML = "🍸";
+            chatBtn.style.transform = "scale(1)";
+        }
+    }
+</script>
+
+
+<div class="floating-booking-btn" style="position: fixed; left: 50%; transform: translateX(-50%); z-index: 9999; width: 100%; max-width: 380px; padding: 0 15px;">
+    <a href="./booking.html?book=1"
+       class="btn btn-warning shadow pulse-effect"
+       onclick="gtag('event', 'click_floating_booking', {'event_category': 'Engagement', 'event_label': 'Floating Booking Button'});"
+       style="background-color: #ffc107; color: #000; padding: 12px 20px; border-radius: 50px; font-weight: 700; text-decoration: none; box-shadow: 0 10px 25px rgba(0,0,0,0.8), 0 0 15px rgba(255,193,7,0.5); display: flex; align-items: center; justify-content: center; gap: 8px; white-space: nowrap;">
+       <span style="font-size: 1.2rem;">📅</span>
+       <span style="font-size: 1.05rem; letter-spacing: 1px;">立即預訂 {{shop.name}}</span>
+    </a>
+</div>
+
+    <div style="height: 100px;"></div>
+
+<!-- 圖片放大彈出視窗 -->
+<div id="image-modal" class="modal">
+    <span class="close-btn" id="close-image-modal">&times;</span>
+    <div class="modal-content image-modal-content">
+        <img loading="lazy" id="modal-image" src="" alt="">
+    </div>
+</div>
+<div class="mobile-sticky-bar">
+    <a href="environment.html" target="_TOP" class="sticky-btn menu-btn">
+        <i class="fas fa-store"></i> 環境
+    </a>
+    <a href="foods.html" target="_TOP" class="sticky-btn menu-btn">
+        <i class="fas fa-utensils"></i> ✦餐✦
+    </a>
+    <a href="booking.html?book=1" class="sticky-btn booking-btn">
+        <i class="far fa-calendar-check"></i> 訂位
+    </a>
+    <a href="drinks.html" target="_TOP" class="sticky-btn menu-btn">
+        <i class="fas fa-wine-glass-alt"></i> ✦酒✦
+    </a>
+    <a href="FAQ.html" target="_TOP" class="sticky-btn menu-btn">
+        <i class="fas fa-question-circle"></i> FAQ
+    </a>
+</div>
+<script>
+    window.addEventListener('load', function() {
+        const urlParams = new URLSearchParams(window.location.search);
+        const status = urlParams.get('status');
+
+        if (status === 'confirmed') {
+            alert("🎉 訂位確認成功！\n\n我們期待您的光臨。");
+            // 清除網址參數，讓網址變乾淨
+            window.history.replaceState({}, document.title, window.location.pathname);
+        } else if (status === 'canceled') {
+            alert("👌 訂位已取消。\n\n期待您下次有機會再來訪。");
+            window.history.replaceState({}, document.title, window.location.pathname);
+        }
+    });
+</script>
+</body>
+</html>

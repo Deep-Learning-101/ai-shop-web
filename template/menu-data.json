@@ -1,0 +1,1322 @@
+{
+  "foods": [
+    {
+      "title": "✦ 元氣輕養餐 ✦",
+      "intro": [
+        "白天想吃清爽一點、又不想隨便解決一餐？{{shop.name}} 白天有健康餐。每份餐盒都附紫米飯、當季時蔬與半顆日式滷蛋，調味六選一：原味、玫瑰海鹽椒鹽、香蒜椒鹽、檸檬椒鹽、七味紅椒鹽、亞麻籽椒鹽。在信義安和一帶上班、運動完想補充蛋白質，這一區就是為你準備的。",
+        "回首頁 Uber EAT",
+        "以海味與創意為主軸的義大利麵，從蒜香番茄與橄欖酸度交織的海鮮義麵開場，鮮蝦的彈性在熱氣中釋放海風與果香。泰式義大利麵轉入香草與辛香料的南洋路徑，檸檬與香茅把海鮮甜度推到前排。眷村酸辣麵與墨西哥肉醬則以濃郁風味帶來飽足感。若你正搜尋大安區信義安和餐酒館想要一份好吃也好拍的主食，這一列義大利麵在燈光下自帶濾鏡感，無論約會或小聚都能兼顧儀式感與飽足感。"
+      ],
+      "items": [
+        {
+          "name": "輕享鮭魚",
+          "image": "foods/fish.png",
+          "alt": "信義安和必吃海鮮義大利麵 - 煙花女蝦醬風味 (Puttanesca-Style Prawn & Seafood Linguine)",
+          "lines": [
+            "(Puttanesca-Style Prawn & Seafood Linguine)",
+            "地中海風情，海鮮滋味一麵到底",
+            "經典煙花女醬汁的升級版，加入濃郁蝦醬，搭配鯷魚、酸豆與黑橄欖的鹹香，與海鮮的鮮甜完美融合，充滿地中海的奔放鮮味。",
+            "大安區健康餐 - 輕享鮭魚 老饕激推的頂級海鮮饗宴。嚴選富含高優質 Omega-3 的肥美鮭魚，煎烤至表面微微金黃，鎖住鮮甜的魚油精華與細緻肉質。口口鮮美回甘、清爽無負擔，是注重生活質感的您絕不能錯過的夢幻輕食。"
+          ]
+        },
+        {
+          "name": "fit牛五花",
+          "image": "foods/beef.png",
+          "alt": "大安區微醺晚餐推薦 - 濃郁墨西哥肉醬義大利麵 (Mexican Chili Beef Pasta)",
+          "lines": [
+            "(Mexican Chili Beef Pasta)",
+            "微辣肉醬與香濃起司的濃郁重擊",
+            "以墨西哥辣椒(Chili)燉煮的香濃牛肉醬，帶有微辣與孜然的特殊香氣，麵條吸附飽滿醬汁，最後撒上起司，風味濃郁。",
+            "大安區健康餐 - Fit 牛五花 想吃牛肉也能輕盈無負擔。嚴選帶有迷人油脂香氣的牛五花，透過獨門烹調技術去油、鎖住肉香，口感軟嫩不肥膩。搭配繽紛的新鮮時蔬，兼顧好身材與大口吃肉的爽快感。"
+          ]
+        },
+        {
+          "name": "豬你健康",
+          "image": "foods/pig.png",
+          "alt": "台北信義安和義式料理推薦 - 經典培根蛋黃義大利麵 (Bacon Carbonara Pasta)",
+          "lines": [
+            "(Bacon Carbonara Pasta)",
+            "濃郁滑順，厚切培根與金黃蛋液的極致療癒",
+            "經典義式風味的完美呈現。將豪邁的厚切培根慢火煸出迷人油脂與微焦香氣，完美融入由新鮮蛋黃與現刨起司交織而成的濃郁醬汁中。每一根麵條都緊密裹著滑順的金黃蛋液與鹹香，醇厚療癒，口口滿足。",
+            "大安區健康餐 - 豬你健康 兼顧健康與口腹之慾的完美首選。嚴選優質鮮嫩豬肉，以少油鹽方式烹調，保留肉質的 Q 彈與香氣，絲毫不油膩。搭配高纖豐富的當季原型蔬菜與營養紫米飯，祝您餐餐吃得健康又美麗。"
+          ]
+        },
+        {
+          "name": "日嚐舒雞",
+          "image": "foods/chicken.png",
+          "alt": "台北信義安和義式料理推薦 - 經典培根蛋黃義大利麵 (Bacon Carbonara Pasta)",
+          "lines": [
+            "(Bacon Carbonara Pasta)",
+            "濃郁滑順，厚切培根與金黃蛋液的極致療癒",
+            "經典義式風味的完美呈現。將豪邁的厚切培根慢火煸出迷人油脂與微焦香氣，完美融入由新鮮蛋黃與現刨起司交織而成的濃郁醬汁中。每一根麵條都緊密裹著滑順的金黃蛋液與鹹香，醇厚療癒，口口滿足。",
+            "大安區健康餐 - 日嚐舒雞 減脂王牌。精選厚實雞胸肉，用舒肥工法慢溫熟成，打破雞胸肉乾柴的印象，肉質細嫩多汁。天天吃也完全無負擔，為日常注入滿滿的優質蛋白質。"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✦ PASTA (義大利麵) ✦",
+      "intro": [
+        "回首頁",
+        "以海味與創意為主軸的義大利麵，從蒜香番茄與橄欖酸度交織的海鮮義麵開場，鮮蝦的彈性在熱氣中釋放海風與果香。泰式義大利麵轉入香草與辛香料的南洋路徑，檸檬與香茅把海鮮甜度推到前排。眷村酸辣麵與墨西哥肉醬則以濃郁風味帶來飽足感。若你正搜尋大安區信義安和餐酒館想要一份好吃也好拍的主食，這一列義大利麵在燈光下自帶濾鏡感，無論約會或小聚都能兼顧儀式感與飽足感。"
+      ],
+      "items": [
+        {
+          "name": "煙花女蝦醬海鮮義大利麵",
+          "image": "foods/Puttanesca-Style-Prawn-Seafood-Linguine.png",
+          "alt": "信義安和必吃海鮮義大利麵 - 煙花女蝦醬風味 (Puttanesca-Style Prawn & Seafood Linguine)",
+          "lines": [
+            "(Puttanesca-Style Prawn & Seafood Linguine)",
+            "地中海風情，海鮮滋味一麵到底",
+            "經典煙花女醬汁的升級版，加入濃郁蝦醬，搭配鯷魚、酸豆與黑橄欖的鹹香，與海鮮的鮮甜完美融合，充滿地中海的奔放鮮味。"
+          ]
+        },
+        {
+          "name": "墨西哥肉醬義大利麵",
+          "image": "foods/Mexican-Chili-Beef-Pasta.png",
+          "alt": "大安區微醺晚餐推薦 - 濃郁墨西哥肉醬義大利麵 (Mexican Chili Beef Pasta)",
+          "lines": [
+            "(Mexican Chili Beef Pasta)",
+            "微辣肉醬與香濃起司的濃郁重擊",
+            "以墨西哥辣椒(Chili)燉煮的香濃牛肉醬，帶有微辣與孜然的特殊香氣，麵條吸附飽滿醬汁，最後撒上起司，風味濃郁。"
+          ]
+        },
+        {
+          "name": "培根蛋黃義大利麵",
+          "image": "foods/Bacon-Carbonara-Pasta.png",
+          "alt": "台北信義安和義式料理推薦 - 經典培根蛋黃義大利麵 (Bacon Carbonara Pasta)",
+          "lines": [
+            "(Bacon Carbonara Pasta)",
+            "濃郁滑順，厚切培根與金黃蛋液的極致療癒",
+            "經典義式風味的完美呈現。將豪邁的厚切培根慢火煸出迷人油脂與微焦香氣，完美融入由新鮮蛋黃與現刨起司交織而成的濃郁醬汁中。每一根麵條都緊密裹著滑順的金黃蛋液與鹹香，醇厚療癒，口口滿足。"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✦ RISOTTO (燉飯) ✦",
+      "intro": [
+        "回首頁",
+        "黑松露牛肝菌燉飯以奶油的細膩包住松露與牛肝菌的松木氣息，米心保留彈性，香氣在口腔停留的時間很長。焗烤扇貝奶油燉飯則把海味與奶香疊成柔軟的波浪，金黃的焗烤表面下是滑順的燉飯與鮮甜扇貝。兩款燉飯一濃、一鮮，無論是酒前開場或深夜收尾都能找到對味的位置。想在大安區信義安和餐酒館找一份「從第一口到最後一口都保有細節」的主食，這個燉飯組合能把聚會的溫度慢慢堆高。"
+      ],
+      "items": [
+        {
+          "name": "黑松露牛肝菌燉飯",
+          "image": "foods/Black-Truffle-Porcini-Mushroom-Risotto.png",
+          "alt": "大安區約會餐廳推薦 - 奢華黑松露牛肝菌燉飯 (Black Truffle Porcini Mushroom Risotto)",
+          "lines": [
+            "(Black Truffle Porcini Mushroom Risotto)",
+            "松露醇香，入口盡是層次驚豔",
+            "頂級黑松露醬與牛肝菌菇一同燉煮，每一粒米飯都吸飽了濃郁菌菇香氣，最後拌入帕瑪森起司，口感香濃滑順。"
+          ]
+        },
+        {
+          "name": "煙燻鴨胸青醬奶油燉飯",
+          "image": "foods/Risotto-Smoked-Duck-Breast-Pesto-Cream.jpg",
+          "alt": "信義安和精緻燉飯 - 煙燻鴨胸青醬奶油燉飯 (Risotto with Smoked Duck Breast and Pesto Cream)",
+          "lines": [
+            "(Risotto with Smoked Duck Breast and Pesto Cream)",
+            "羅勒香氣濃郁，煙燻鴨胸軟嫩多汁的翠綠盛宴",
+            "嚴選厚實多汁的煙燻鴨胸，透著誘人的粉嫩色澤與獨特煙燻香氣，豪邁地鋪放在翠綠濃郁的青醬燉飯之上。每一粒米飯都完美吸附了羅勒的清新與奶油的醇厚，搭配一旁綿密的細緻薯泥與鮮甜的繽紛時蔬，在舌尖交織出清爽又飽滿的豐富層次。"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✦ Meal (中式主餐) ✦",
+      "intro": [
+        "回首頁",
+        "有時候，在餐酒館的微醺中會想念一份紮實的溫暖。金牌紅燒牛肉麵以濃郁湯頭安撫你的胃；手工水餃用皮Q餡滿的家常味療癒你的心。這兩道中式主食，是在大安區信義安和的夜晚中，最令人安心的選擇，無論是作為主餐或下酒後的收尾，都能帶來最踏實的滿足感。"
+      ],
+      "items": [
+        {
+          "name": "金牌紅燒牛肉麵",
+          "image": "foods/Braised-Beef-Noodle-Soup.png",
+          "alt": "大安區深夜食堂必點 - 暖胃金牌紅燒牛肉麵 (Braised Beef Noodle Soup)",
+          "lines": [
+            "(Braised Beef Noodle Soup)",
+            "濃郁湯頭，溫暖靈魂的深夜慰藉",
+            "以牛骨、蔬菜與秘製香料慢火熬製的紅燒湯頭，濃郁香醇，搭配燉煮至軟嫩入味的牛腱肉與Q彈麵條，是深夜裡最溫暖的飽足。"
+          ]
+        },
+        {
+          "name": "手工高麗菜鮮肉水餃",
+          "image": "foods/Cabbage-Dumplings-with-Pork.png",
+          "alt": "信義安和宵夜首選 - 手工高麗菜鮮肉水餃 (Cabbage Dumplings with Pork)",
+          "lines": [
+            "(Cabbage Dumplings with Pork)",
+            "皮Q餡滿，一口咬下的鮮甜肉汁",
+            "每日手工包製，水餃皮Q彈有勁。內餡選用新鮮豬後腿肉與清甜高麗菜，黃金比例調和，一口咬下滿是鮮甜肉汁，是簡單卻不凡的美味。"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✦ SOUP (湯品) ✦",
+      "intro": [
+        "回首頁",
+        "一碗好湯是餐點的靈魂。香蒜黃金蜆精力湯以純粹的鮮味與蒜香驅走疲憊；義式番茄牛肉湯則用蔬果的酸甜與牛肉精華溫暖你的味蕾。無論是餐前醒胃或酒後暖身，這兩款湯品都是大安區信義安和這間餐酒館裡，最貼心的存在。"
+      ],
+      "items": [
+        {
+          "name": "香蒜黃金蜆精力湯",
+          "image": "foods/Garlic-Clam-Broth.png",
+          "alt": "大安區酒吧暖胃湯品 - 香蒜黃金蜆精力湯 (Garlic Clam Broth)",
+          "lines": [
+            "(Garlic Clam Broth)",
+            "蒜香十足，湯頭鮮美的暖胃良品",
+            "以大量新鮮黃金蜆與飽滿蒜仁慢火熬煮，湯頭呈現金黃色澤。每一口都是蜆的精華與濃郁蒜香，暖胃又提神，是酒後或開餐的絕佳湯品。"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✦ LIGHT MEAL (輕食/炸物) ✦",
+      "intro": [
+        "回首頁",
+        "炸物與輕食是餐酒館的靈魂。從經典的脆薯、奢華的松露薯條，到台味十足的鹽酥雞與綜合滷味，每一道都是為了佐酒與聊天而生。無論你今晚的心情如何，總有一款點心能完美搭配你的酒杯。在信義安和這間餐酒館裡，點上一份炸物，讓酥脆的口感與香氣，為你們的對話增添更多樂趣。"
+      ],
+      "items": [
+        {
+          "name": "經典脆薯",
+          "image": "foods/Fried-Fries.png",
+          "alt": "信義安和經典炸物 - 酥脆金黃脆薯 (Fried Fries)",
+          "lines": [
+            "(Fried Fries)",
+            "金黃酥脆，永恆不敗的佐酒夥伴",
+            "選用高品質馬鈴薯條，炸至外皮金黃酥脆、內裡鬆軟。無論單吃或沾醬，都是佐酒、聊天時停不下來的經典美味。"
+          ]
+        },
+        {
+          "name": "松露薯條",
+          "image": "foods/Truffle-Fries.png",
+          "alt": "大安區餐酒館必點小食 - 奢華松露薯條 (Truffle Fries)",
+          "lines": [
+            "(Truffle Fries)",
+            "松露香氣逼人，薯條的奢華升級",
+            "在金黃酥脆的薯條上，淋上頂級黑松露醬，並撒上現刨帕瑪森起司。松露的獨特香氣在口中爆發，是薯條最奢華的變身。"
+          ]
+        },
+        {
+          "name": "就是鹽酥雞",
+          "image": "foods/Taiwanese-Popcorn-Chicken.png",
+          "alt": "台北大安區台式下酒菜推薦 - 經典就是鹽酥雞 (Taiwanese Popcorn Chicken)",
+          "lines": [
+            "(Taiwanese Popcorn Chicken)",
+            "經典台式風味，外酥內嫩的涮嘴代表",
+            "經典不敗的台式鹽酥雞，以獨家配方醃製，炸至外皮金黃酥脆，搭配九層塔的獨特香氣，肉質鮮嫩多汁，是下酒聊天的最佳良伴。"
+          ]
+        },
+        {
+          "name": "綜合滷味拼盤",
+          "image": "foods/Assorted-Lu-Wei-Platter.png",
+          "alt": "信義安和深夜下酒良伴 - 秘製綜合滷味拼盤 (Assorted Lu Wei Platter)",
+          "lines": [
+            "(Assorted Lu Wei Platter)",
+            "秘製滷汁，香氣入味的下酒良伴",
+            "以數十種中藥材與秘製醬油慢火滷製，包含豆干、海帶、米血、甜不辣等多種食材，香氣入味、口感豐富，是佐酒的最佳選擇。"
+          ]
+        },
+        {
+          "name": "奶油爆米花",
+          "image": "foods/Popcorn.png",
+          "alt": "大安區酒吧派對點心 - 香甜奶油爆米花 (Popcorn)",
+          "lines": [
+            "(Popcorn)",
+            "香甜奶油，聚會的歡樂點綴",
+            "香甜的奶油爆米花，口感酥脆，是看球賽、看電影、聊天時停不下來的涮嘴點心，為聚會增添歡樂氣氛。"
+          ]
+        },
+        {
+          "name": "松露沾醬",
+          "image": "foods/Truffle-Mayo.png",
+          "alt": "信義安和餐酒館特製 - 濃郁松露沾醬 (Truffle Mayo)",
+          "lines": [
+            "(Truffle Mayo)",
+            "風味升級的秘密武器",
+            "(額外加點) 以頂級黑松露調製的特製美乃滋，香氣濃郁，無論是搭配薯條、鹽酥雞或麵包，都能讓風味瞬間升級。"
+          ]
+        }
+      ]
+    }
+  ],
+  "drinks": [
+    {
+      "title": "✦ COCKTAILS ✦",
+      "intro": [
+        "深度介紹",
+        "🍑 桃梨白漾 $ 400：伏特加與白酒為基底，交織桃與梨的果香甜美，氣泡輕盈，尾韻微酸清爽。 🍃 烏桂蘭情 $ 400：蘭姆酒融合烏龍茶與桂花香，點綴檸檬微酸，中段溫暖滑順，茶香悠長。 🌴 島嶼風情 $ 400：蘭姆酒搭配斑蘭、冬瓜露與椰香，檸檬微酸提味，入口宛如吹拂南洋海風。 🌸 晨曦之吻 $ 400：琴酒基底，揉合薰衣草與血櫻桃，果香甜潤，散發猶如晨光花園般的氣息。 🍊 晨霧柚梅 $ 400：伏特加與紅茶交織，伴隨薰衣草梅酒與柚子香氣，酸甜層次豐富。 🌹 暮紅玫谷 $ 400：紅酒與伏特加，結合洛神花酒、接骨木花與玫瑰糖漿，花果香濃郁，浪漫。 ☕ 焦霧花園 $ 400：茉莉花琴酒搭配咖啡酒與卡魯哇，茶香與咖啡的醇厚微苦完美平衡，慢飲。 🪵 月影夜曲 $ 400：黑胡椒威士忌帶出獨特檜木香，接骨木花與可可點綴，層次深邃充滿神祕。 🍠 田野餘燼 $ 400：地瓜威士忌結合烏龍黑糖，獨特的焙烤香氣與茶韻交織，溫潤且厚實。 🌼 花玄之詩 $ 400：茉莉菊花綠茶琴酒，點綴玄米香氣，草本清新，充滿東方禪意的明亮茶酒。 🍓 莓戀花語 $ 400：琴酒與香波黑莓酒，揉合紫羅蘭與覆盆莓，酸甜莓果與迷幻花香浪漫交織。 🎐 風鈴果語 $ 400：伏特加與白酒為基，麝香葡萄與百香果帶來飽滿的熱帶果香，輕盈明亮。"
+      ],
+      "items": [
+        {
+          "name": "桃梨白漾 $ 400",
+          "image": "drinks/Peach-Pear-Fizz.png",
+          "alt": "信義安和特色水果調酒 - 桃梨白漾 (Peach Pear Fizz)",
+          "lines": [
+            "🍑 (Peach Pear Fizz)",
+            "細緻、柔亮、夏日氣息。如初戀般清新，又帶一點成年人的溫柔。",
+            "Vodka・White Wine・Peach Purée・Pear Purée・Sparkling Water",
+            "果香層次｜氣泡輕盈｜餘韻微甜",
+            "Light to Medium（約 8–10% ABV）",
+            "夏日午後的柔光，微風撩動杯沿。桃的蜜香與梨的清潤交疊，氣泡輕躍於唇間，一口之間，是果香的呢喃，也是白酒的清爽微酸。"
+          ]
+        },
+        {
+          "name": "烏桂蘭情 $ 400",
+          "image": "drinks/Oolong-Cassia-Rhapsody.png",
+          "alt": "大安區餐酒館茶酒推薦 - 烏桂蘭情 (Oolong Cassia Rhapsody)",
+          "lines": [
+            "🍃 (Oolong Cassia Rhapsody)",
+            "內斂而婉約。如午後微風拂過茶園的香氣，溫柔、綿長，帶一點不經意的醉意。",
+            "Rum・Oolong Tea・Osmanthus・Lemon",
+            "茶香幽遠｜花香細膩｜果甜清亮",
+            "Medium（約 10–12% ABV）",
+            "一口茶香，一縷花韻。烏龍的深沉與桂花的柔香交織，蘭姆的溫暖甜潤輕輕托起檸檬的微酸，在舌尖譜出一曲東方的慢板樂章。"
+          ]
+        },
+        {
+          "name": "島嶼風情 $ 400",
+          "image": "drinks/Island-Serenade.png",
+          "alt": "台北信義安和熱帶風情調酒 - 島嶼風情 (Island Serenade)",
+          "lines": [
+            "🌴 (Island Serenade)",
+            "清新、明亮、悠閒。如陽光下的海岸散步，帶著微甜笑意與熱帶風情。",
+            "Rum・Winter Melon・Pandan・Coconut・Lemon",
+            "椰香柔潤｜甘甜清爽｜酸韻平衡",
+            "Light to Medium（約 8–10% ABV）",
+            "椰香如海風拂面，斑蘭的綠意輕盈蔓延，冬瓜露的甜潤與檸檬的微酸交織，蘭姆酒的溫暖骨幹支撐這場熱帶奏鳴曲，一口飲下，彷彿置身南洋海岸，微風輕撫心間。"
+          ]
+        },
+        {
+          "name": "晨曦之吻 $ 400",
+          "image": "drinks/Aura-Bloom.png",
+          "alt": "大安區網美打卡調酒推薦 - 晨曦之吻 (Aura Bloom)",
+          "lines": [
+            "🌸 (Aura Bloom)",
+            "溫柔、清新、浪漫。如晨光灑落的花園，帶著微微甜意與舒心香氣，輕啜便能開啟一天美好。",
+            "Gin・Lavender・Blood Cherry Liqueur・Orange Blossom・Soda",
+            "花香馥郁｜果香甜潤｜氣泡輕盈",
+            "Light（約 7–9% ABV）",
+            "晨光初現，花香輕盈如夢，血櫻桃的果甜與薰衣草的芳香悄悄綻放，琴酒的清澈骨幹承載橙花氣泡水的輕盈氣息，杯面薰衣草花枝點綴，如晨曦中最柔和的一吻。"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✦ Classic Cocktails ✦",
+      "intro": [
+        "回首頁",
+        "🍸 Cosmopolitan $ 350：伏特加基底，蔓越莓橙酒果香，檸檬點亮層次，如都市夜光閃爍。 🍹 Daiquiri $ 350：蘭姆酒檸檬糖甜平衡，果酸清爽，入口如夏日海岸微風。 🍸 Gin Fizz $ 350：琴酒檸檬氣泡清爽，糖微甜中和尾韻，活潑怡人口感。 🍸 Gimlet $ 350：琴酒檸檬酸甜精準融合，尾韻明亮持久，如午後花園微風。 🥃 Hennessy V.S.O.P. Sunset $ 350：V.S.O.P.幽香，檸檬與迷迭香點綴，入口溫潤，尾韻悠長。 🌿 Mojito $ 350：蘭姆酒薄荷檸檬氣泡清爽，果香草本交織，活潑清新。 🥃 Manhattan $ 350：黑麥威士忌甜美思苦精調和，入口順滑，香氣豐富如夜晚燭光。 🍹 Margarita $ 350：龍舌蘭橙酒檸檬平衡，果香清爽，尾韻微酒感，陽光般明亮。 🍸 Martini $ 350：琴酒或伏特加乾味美思，入口乾淨俐落，高端酒吧經典之作。 🍊 Negroni $ 350：琴酒甘美美思金巴利交織，入口濃郁多層，慢品最宜。 🥃 Old Fashioned $ 350：波本威士忌糖苦精均衡，入口甘甜，尾韻微苦，深夜慢飲。 🌴 Pina Colada $ 350：蘭姆酒椰香鳳梨層次甜潤，入口柔滑，如海島度假輕鬆愉悅。 🍷 Sangria $ 350：紅酒白蘭地水果果香豐富，入口甜潤，如西班牙午后陽光。 🍹 Sidecar $ 350：白蘭地橙酒檸檬酸甜融合，果香清新，尾韻圓潤如巴黎黃昏。 🌎 Around the World $ 400：多種基酒混合，鳳梨藍柑果香，入口異國風情，尾韻悠長。 🍹 Long Island Iced Tea $ 400：多種烈酒檸檬糖甜可樂氣泡，入口派對感十足。 🍑 Sex on the Beach $ 400：伏特加水蜜桃橙蔓越莓果香，入口甜潤，尾韻清爽如海邊假期。"
+      ],
+      "items": [
+        {
+          "name": "Cosmopolitan $ 350",
+          "image": "drinks/Cosmopolitan.png",
+          "alt": "大安區經典調酒推薦 - 柯夢波丹 - Cosmopolitan",
+          "lines": [
+            "🍸 (Cosmopolitan)",
+            "細膩、果香清新，微酸與甜味交織，如夜晚曼哈頓街頭的霓虹閃爍。",
+            "Vodka・Cointreau・Cranberry Juice・Lime",
+            "酸甜平衡｜酒體順滑｜尾韻微酸",
+            "Light to Medium（約 8–10% ABV）",
+            "伏特加為骨，橙酒與蔓越莓果香交織，檸檬酸味點亮層次，入口果香躍動，如夜晚都市微光閃爍。"
+          ]
+        },
+        {
+          "name": "Daiquiri $ 350",
+          "image": "drinks/Daiquiri.png",
+          "alt": "信義安和清爽系調酒 - 黛綺麗 - Daiquiri",
+          "lines": [
+            "🍹 (Daiquiri)",
+            "清爽、明亮、夏日風情。酸甜平衡，如加勒比海岸微風輕拂舌尖。",
+            "Rum・Lime・Sugar",
+            "酸甜平衡｜果香清新｜酒感輕盈",
+            "Light（約 8–10% ABV）",
+            "蘭姆酒為骨，檸檬酸味與糖甜均衡融合，入口清爽，果酸與甘甜互相呼應，如夏日海岸微風般清新。"
+          ]
+        },
+        {
+          "name": "Gin Fizz $ 350",
+          "image": "drinks/Gin-Fizz.png",
+          "alt": "台北大安區琴酒調酒 - Gin Fizz 琴費茲",
+          "lines": [
+            "🍸 (Gin Fizz)",
+            "氣泡輕盈、酸度清爽，草本香氣層層展開，像晨光灑在花園的清新感。",
+            "Gin・Lime・Sugar・Soda Water",
+            "氣泡輕盈｜酸甜平衡｜草本清新",
+            "Light（約 7–9% ABV）",
+            "琴酒骨幹清晰，檸檬酸味帶出明亮層次，糖的微甜中和尾韻，氣泡水帶來活潑口感，入口清爽怡人。"
+          ]
+        },
+        {
+          "name": "Gimlet $ 350",
+          "image": "drinks/Gimlet.png",
+          "alt": "信義安和質感酒吧 - 經典 Gimlet 琴蕾",
+          "lines": [
+            "🍸 (Gimlet)",
+            "精準、清澈、帶有微微果香，入口酸甜平衡，如英倫花園裡的靜謐午後。",
+            "Gin・Lime・Sugar",
+            "酸甜平衡｜酒體乾淨｜果香清晰",
+            "Light to Medium（約 8–10% ABV）",
+            "琴酒為基底，檸檬酸味與糖甜精準融合，入口清爽，尾韻明亮持久，如午後花園清風。"
+          ]
+        },
+        {
+          "name": "Hennessy V.S.O.P. Sunset $ 350",
+          "image": "drinks/Hennessy-V.S.O.P-Sunset.png",
+          "alt": "大安區白蘭地特調 - 軒尼詩 V.S.O.P. Sunset",
+          "lines": [
+            "🥃 (Hennessy V.S.O.P. Sunset)",
+            "溫暖、柔順、帶有柑橘與香草氣息，如夕陽下的微醺片刻。",
+            "Hennessy V.S.O.P.・Lime・Fresh Rosemary",
+            "果香柔潤｜草本低語｜酒感圓潤",
+            "Medium（約 12% ABV）",
+            "V.S.O.P. 幽香為骨，檸檬帶來明亮感，迷迭香微微草本香氣點綴，入口溫潤，尾韻悠長，如夕陽落在城市天際的柔和光線。"
+          ]
+        },
+        {
+          "name": "Mojito $ 350",
+          "image": "drinks/Mojito.png",
+          "alt": "大安區酒吧必點經典 - 清爽 Mojito 莫西多",
+          "lines": [
+            "🌿 (Mojito)",
+            "清新、薄荷氣息明顯，酸甜平衡，像加勒比海岸的微風輕拂。",
+            "Rum・Mint Leaf・Lime・Sugar・Soda Water",
+            "薄荷清新｜酸甜平衡｜氣泡輕盈",
+            "Light（約 8–10% ABV）",
+            "蘭姆酒為骨，薄荷葉與檸檬酸味調和均衡，氣泡水帶來活潑口感，入口清爽，微甜果香與草本香氣交織。"
+          ]
+        },
+        {
+          "name": "Manhattan $ 350",
+          "image": "drinks/Manhattan.png",
+          "alt": "信義安和威士忌調酒 - 曼哈頓 Manhattan",
+          "lines": [
+            "🥃 (Manhattan)",
+            "深沉、溫潤、帶有香料與甜味尾韻，如夜晚酒館的靜謐氛圍。",
+            "Rye Whisky・Sweet Vermouth・Aromatic Bitters",
+            "酒體圓潤｜香料低語｜果甜平衡",
+            "Medium（約 12–14% ABV）",
+            "黑麥威士忌為骨，甜味美思與苦精點綴層次，入口順滑而香氣豐富，如夜晚燭光下的低語。"
+          ]
+        },
+        {
+          "name": "Margarita $ 350",
+          "image": "drinks/Margarita.png",
+          "alt": "台北大安區龍舌蘭調酒 - 瑪格麗特 Margarita",
+          "lines": [
+            "🍹 (Margarita)",
+            "酸甜明亮、清新果香，如墨西哥陽光灑落舌尖。",
+            "Tequila・Cointreau・Lime",
+            "酸甜平衡｜果香清爽｜酒感乾淨",
+            "Light to Medium（約 9–11% ABV）",
+            "龍舌蘭酒為骨，橙酒與檸檬酸味調和均衡，入口果香清爽，尾韻帶微微酒感，如陽光般明亮。"
+          ]
+        },
+        {
+          "name": "Martini $ 350",
+          "image": "drinks/Martini.png",
+          "alt": "大安區經典雞尾酒之王 - 馬丁尼 Martini",
+          "lines": [
+            "🍸 (Martini)",
+            "精準、乾淨、典雅，入口立即感受琴酒或伏特加的骨幹與苦味尾韻。",
+            "Gin (or Vodka)・Dry Vermouth",
+            "酒體乾淨｜草本微香｜尾韻明亮",
+            "Medium（約 10–12% ABV）",
+            "琴酒或伏特加作骨，乾味美思帶出尾韻層次，入口乾淨俐落，如高端酒吧經典之作。"
+          ]
+        },
+        {
+          "name": "Negroni $ 350",
+          "image": "drinks/Negroni.png",
+          "alt": "信義安和大人味調酒 - 內格羅尼 Negroni",
+          "lines": [
+            "🍊 (Negroni)",
+            "苦甜交織、層次鮮明，入口濃郁如晚間微醺的歐洲小巷。",
+            "Gin・Sweet Vermouth・Campari",
+            "酒體濃郁｜苦味明顯｜層次分明br> Medium（約 12–14% ABV）",
+            "琴酒為骨，甘美美思與金巴利的苦味交織，入口濃郁且層次鮮明，適合慢慢品味。"
+          ]
+        },
+        {
+          "name": "Old Fashioned $ 350",
+          "image": "drinks/Old-Fashioned.png",
+          "alt": "大安區老派經典調酒 - 古典雞尾酒 Old Fashioned",
+          "lines": [
+            "🥃 (Old Fashioned)",
+            "濃郁、甘甜帶苦，入口慢慢釋放威士忌的香氣，如沉浸夜晚經典時光。",
+            "Bourbon Whisky・Angostura Bitter・Sugar Cube",
+            "苦味低語｜甘甜層次｜尾韻悠長",
+            "Medium（約 12–14% ABV）",
+            "波本威士忌為骨，糖與苦精調和均衡，入口甘甜層次明顯，尾韻帶苦味，深夜慢飲之選。"
+          ]
+        },
+        {
+          "name": "Pina Colada $ 350",
+          "image": "drinks/Pina-Colada.png",
+          "alt": "台北大安區海島風調酒 - 鳳梨可樂達 Pina Colada",
+          "lines": [
+            "🌴 (Pina Colada)",
+            "椰香與鳳梨的甜潤果香如海島假期般輕盈，入口柔滑愉悅。",
+            "Rum・Coconut Milk・Pineapple Juice",
+            "果香甜潤｜酒感輕盈｜尾韻果香",
+            "Light（約 8–10% ABV）",
+            "蘭姆酒為骨，椰香與鳳梨果香層層展開，入口柔滑甜潤，如海島度假般輕鬆愉悅。"
+          ]
+        },
+        {
+          "name": "Sangria $ 350",
+          "image": "drinks/Sangria.png",
+          "alt": "台北大安區安和酒吧/餐酒館推薦 - Sangria",
+          "lines": [
+            "🍷 (Sangria)",
+            "果香豐富、甜潤宜人，如熱情西班牙陽光灑落舌尖。",
+            "Red Wine・Cognac・Orange・Apple・Fresh Fruit",
+            "甜味柔和｜酒感圓潤｜尾韻悠長",
+            "Light to Medium（約 9–11% ABV）",
+            "紅酒與白蘭地為骨，新鮮水果釋放香氣，入口甜潤且果香層次豐富，如西班牙午后陽光灑落。"
+          ]
+        },
+        {
+          "name": "Sidecar $ 350",
+          "image": "drinks/Sidecar.png",
+          "alt": "大安區白蘭地經典調酒 - 側車 Sidecar",
+          "lines": [
+            "🍹 (Sidecar)",
+            "酸甜清爽、層次明亮，如巴黎黃昏的微醺時光。",
+            "Cognac・Cointreau・Lime",
+            "酸甜平衡｜果香清新｜尾韻明亮",
+            "Medium（約 10–12% ABV）",
+            "白蘭地為骨，橙酒與檸檬酸味精準融合，入口果香清新，尾韻帶酒香圓潤，如巴黎黃昏微醺片刻。"
+          ]
+        },
+        {
+          "name": "Around the World $ 400",
+          "image": "drinks/Around-the-World.png",
+          "alt": "信義安和派對調酒 - 環遊世界 Around the World",
+          "lines": [
+            "🌎 (Around the World)",
+            "層次豐富、酒感多元，入口每一口都如環遊世界般驚喜。",
+            "Vodka・Gin・Rum・Whisky・Cointreau・Pineapple Juice・Blue Curacao",
+            "果香豐富｜層次分明｜尾韻悠長",
+            "Medium（約 12–14% ABV）",
+            "多種基酒混合，鳳梨與藍柑橘果香層層疊起，入口充滿異國風情，尾韻悠長且酒感多層次。"
+          ]
+        },
+        {
+          "name": "Long Island Iced Tea $ 400",
+          "image": "drinks/Long-Island-Iced-Tea.png",
+          "alt": "大安區重酒感調酒推薦 - 長島冰茶 Long Island Iced Tea",
+          "lines": [
+            "🍹 (Long Island Iced Tea)",
+            "強烈而清爽，入口酸甜帶微苦，如夏日晚間派對的節奏感。",
+            "Vodka・Gin・Rum・Tequila・Cointreau・Lime・Sugar・Coke",
+            "酒感強烈｜果香活潑｜尾韻微苦",
+            "Medium to Strong（約 12–15% ABV）",
+            "多種烈酒混合為骨，檸檬酸味與糖甜中和，可樂微苦與氣泡活潑，入口充滿派對感與層次。"
+          ]
+        },
+        {
+          "name": "Sex on the Beach $ 400",
+          "image": "drinks/Sex-on-the-Beach.png",
+          "alt": "台北大安區果香調酒 - 性感海灘 Sex on the Beach",
+          "lines": [
+            "🍑 (Sex on the Beach)",
+            "果香甜潤、酸度適中，如海邊假期的慵懶午後。",
+            "Vodka・Peach・Cranberry Juice・Orange Juice",
+            "酸甜平衡｜酒體輕盈｜尾韻果香",
+            "Light to Medium（約 8–10% ABV）",
+            "伏特加為骨，水蜜桃與橙蔓越莓果香層層交織，入口甜潤，尾韻清爽，如海邊假期慵懶午後。"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✦ SINGLE MALT ✦",
+      "intro": [
+        "回首頁",
+        "🥃 Balvenie 12Y，雙桶熟成，溫潤的蜂蜜香草甜感，尾韻帶雪莉果乾香。 🥃 Balvenie 14Y，蘭姆酒桶帶來熱帶水果風情，交織著太妃糖與香草的甜美。 🥃 Balvenie 21Y，高年份波特桶熟成，風味極致豐富，絲滑如蜜。 🥃 Mortlach 12Y，酒體紮實強勁，帶有黑巧克力、深色水果與獨特肉感。 🥃 Mortlach 16Y，100%雪莉桶熟成，展現馥郁的深色果乾與辛香料，酒體強勁深邃。 🥃 Macallan 12Y Double Cask，雙雪莉桶工藝，口感圓潤如奶油，充滿蜂蜜、柑橘與葡萄乾香。 🥃 Macallan 18Y Sherry Cask，經典中的經典，18年頂級雪莉桶的醇厚展現。"
+      ],
+      "items": [
+        {
+          "name": "Balvenie 12Y",
+          "image": "drinks/Balvenie-12Y.png",
+          "alt": "信義安和單一麥芽威士忌 - 百富 12 年雙桶 (Balvenie 12Y)",
+          "lines": [
+            "$350 杯 / $4500 瓶",
+            "🥃 (Balvenie 12Y DoubleWood)",
+            "雙桶熟成，口感溫潤滑順，充滿蜂蜜與香草的甜美。",
+            "蜂蜜甜香｜香草圓潤｜雪莉尾韻",
+            "Strong（40% ABV）",
+            "先於波本桶熟成，再換至雪莉桶。帶來豐富的蜂蜜、香草甜感，交織著溫和的堅果與肉桂香料，尾韻帶有雪莉桶的果乾甜。"
+          ]
+        },
+        {
+          "name": "Balvenie 14Y",
+          "image": "drinks/Balvenie-14Y.png",
+          "alt": "大安區威士忌酒吧推薦 - 百富 14 年加勒比海蘭姆桶",
+          "lines": [
+            "$450 杯 / $6000 瓶",
+            "🥃 (Balvenie 14Y Caribbean Cask)",
+            "蘭姆酒桶熟成，充滿熱帶水果的甜美風情。",
+            "熱帶水果｜太妃糖甜｜香草圓潤",
+            "Strong（43% ABV）",
+            "在傳統橡木桶熟成後，再過桶至加勒比海蘭姆酒桶。口感圓潤，充滿熱帶水果（百香果、芒果）香氣，交織著太妃糖與香草的甜美。"
+          ]
+        },
+        {
+          "name": "Balvenie 21Y",
+          "image": "drinks/Balvenie-21Y.png",
+          "alt": "台北頂級威士忌品酩 - 百富 21 年波特桶",
+          "lines": [
+            "$17000 瓶",
+            "🥃 (Balvenie 21Y PortWood)",
+            "高年份波特桶熟成，風味極致豐富，絲滑如蜜。",
+            "成熟果香｜絲滑口感｜波特酒韻",
+            "Strong（40% ABV）",
+            "在傳統橡木桶熟成後，再換入波特酒桶進行二次熟成。口感極為滑順，充滿成熟水果、葡萄乾與蜂蜜甜感，尾韻是優雅的堅果與波特酒香。"
+          ]
+        },
+        {
+          "name": "Mortlach 12Y",
+          "image": "drinks/Mortlach-12Y.png",
+          "alt": "信義安和達夫鎮野獸威士忌 - 慕赫 12 年 (Mortlach 12Y)",
+          "lines": [
+            "$350 杯 / $4500 瓶",
+            "🥃 (Mortlach 12Y)",
+            "達夫鎮的野獸，酒體紮實強勁，帶有獨特的肉質感。",
+            "酒體紮實｜肉感鮮明｜深色果香",
+            "Strong（43.4% ABV）",
+            "以獨特2.81蒸餾工藝聞名，酒體強勁。入口是黑巧克力與深色水果的香氣，伴隨獨特的肉感（Umami）與辛香料，層次複雜。"
+          ]
+        },
+        {
+          "name": "Mortlach 16Y",
+          "image": "drinks/Mortlach-16Y.png",
+          "alt": "大安區雪莉桶威士忌推薦 - 慕赫 16 年 (Mortlach 16Y)",
+          "lines": [
+            "$550 杯 / $7500 瓶",
+            "🥃 (Mortlach 16Y)",
+            "100%雪莉桶熟成，深邃、馥郁，層次豐富的野獸。",
+            "濃郁雪莉｜深色果乾｜辛香料",
+            "Strong（43.4% ABV）",
+            "完全在雪莉桶中熟成。香氣是馥郁的李子、葡萄乾等深色果乾，伴隨丁香、肉桂等辛香料，酒體依舊強勁，尾韻帶有黑巧克力風味。"
+          ]
+        },
+        {
+          "name": "Macallan 12Y Double Cask",
+          "image": "drinks/Macallan-12Y-Double-Cask.png",
+          "alt": "大安區麥卡倫威士忌酒吧 - 麥卡倫 12 年雙雪莉桶",
+          "lines": [
+            "$480 杯 / $6500 瓶",
+            "🥃 (Macallan 12Y Double Cask)",
+            "雙雪莉桶完美平衡，經典麥卡倫的圓潤與甜美。",
+            "蜂蜜甜香｜柑橘清新｜葡萄乾",
+            "Strong（40% ABV）",
+            "結合美國與歐洲雪莉桶的工藝。香氣是蜂蜜、柑橘與焦糖，口感圓潤如奶油，帶有葡萄乾的甜美與溫和的橡木、肉桂香料感。"
+          ]
+        },
+        {
+          "name": "Macallan 18Y Sherry Cask",
+          "image": "drinks/Macallan-18Y-Sherry-Cask.png",
+          "alt": "信義安和頂級麥卡倫威士忌 - 麥卡倫 18 年雪莉桶",
+          "lines": [
+            "$25000 瓶",
+            "🥃 (Macallan 18Y Sherry Oak Cask)",
+            "經典中的經典，18年頂級雪莉桶的醇厚展現。",
+            "頂級雪莉｜醇厚果乾｜黑巧克力",
+            "Strong（43% ABV）",
+            "完全熟成於西班牙赫雷斯(Jerez)的頂級Oloroso雪莉桶。口感醇厚，充滿濃郁的葡萄乾、黑棗等果乾香氣，交織著黑巧克力、木質辛香料與煙燻氣息，尾韻極長。"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✦ ISLAY & BOURBON ✦",
+      "intro": [
+        "回首頁",
+        "💨 Caol Ila 12Y，清新的泥煤煙燻，伴隨檸檬果香與海洋鹹感，口感平衡。 💨 Lagavulin 16Y，強烈的營火煙燻與泥煤，完美融合雪莉桶的果乾甜美，尾韻悠長。 🌳 Jack Daniel's，經典田納西柔順口感，香草焦糖甜感中帶有獨特炭燻香氣。 🌳 Old Forester 86，濃郁的香草與焦糖，伴隨黑麥辛香與溫暖的烤橡木尾韻。 🌳 Woodford Reserve，精緻工藝波本，口感馥郁平衡，充滿果乾、太妃糖與可可香氣。"
+      ],
+      "items": [
+        {
+          "name": "Caol Ila 12Y",
+          "image": "drinks/Caol-Ila-12Y.png",
+          "alt": "台北艾雷島威士忌推薦 - 卡爾里拉 12 年 (Caol Ila 12Y)",
+          "lines": [
+            "$350 杯 / $4500 瓶",
+            "💨 (Caol Ila 12Y)",
+            "艾雷島的清新煙燻，兼具泥煤與海洋的氣息。",
+            "清新泥煤｜海洋鹹感｜檸檬果香",
+            "Strong（43% ABV）",
+            "艾雷島的經典入門。清新的泥煤煙燻味為主調，伴隨著檸檬皮的果香、海風的鹹味與淡淡花香，口感油潤且平衡。"
+          ]
+        },
+        {
+          "name": "Lagavulin 16Y",
+          "image": "drinks/Lagavulin-16Y.png",
+          "alt": "大安區泥煤威士忌品酩 - 樂加維林 16 年 (Lagavulin 16Y)",
+          "lines": [
+            "$500 杯 / $7000 瓶",
+            "💨 (Lagavulin 16Y)",
+            "艾雷島的王者，強勁泥煤煙燻與雪莉甜美的完美結合。",
+            "強勁泥煤｜營火煙燻｜雪莉甜感",
+            "Strong（43% ABV）",
+            "艾雷島的標竿之作。香氣是強烈的營火煙燻、泥煤與海鹽碘味，入口後展現出雪莉桶帶來的豐富果乾甜美，尾韻極為悠長。"
+          ]
+        },
+        {
+          "name": "Jack Daniel's",
+          "image": "drinks/Jack-Daniels.png",
+          "alt": "信義安和波本威士忌 - 傑克丹尼田納西威士忌 (Jack Daniel's)",
+          "lines": [
+            "$300 杯 / $3500 瓶",
+            "🌳 (Jack Daniel's Old No. 7)",
+            "經典田納西風味，柔順甜美，帶有標誌性的炭燻香氣。",
+            "焦糖香甜｜香草氣息｜橡木燻香",
+            "Strong（40% ABV）",
+            "經獨特楓木炭過濾，口感格外柔順，入口帶有香草、焦糖甜感，伴隨淡淡的橡木與燻香尾韻。"
+          ]
+        },
+        {
+          "name": "Old Forester 86",
+          "image": "drinks/Old-Forester-86.png",
+          "alt": "大安區經典波本威士忌 - 老林守護者 (Old Forester 86)",
+          "lines": [
+            "$300 杯 / $3500 瓶",
+            "🌳 (Old Forester 86 Proof)",
+            "經典波本風味，口感辛香，層次豐富，適合純飲或調酒。",
+            "香草濃郁｜焦糖甜感｜黑麥辛香",
+            "Strong（43% ABV）",
+            "作為經典波本的代表，香氣濃郁，入口是香草與焦糖的主調，中段帶出黑麥的辛香料感，尾韻是溫暖的烤橡木香。"
+          ]
+        },
+        {
+          "name": "Woodford Reserve",
+          "image": "drinks/Woodford-Reserve.png",
+          "alt": "台北頂級波本威士忌推薦 - 伍德福 (Woodford Reserve)",
+          "lines": [
+            "$4500 瓶",
+            "🌳 (Woodford Reserve Distiller's Select)",
+            "精緻工藝波本，口感馥郁平衡，尾韻絲滑悠長。",
+            "果乾香氣｜太妃糖｜可可尾韻",
+            "Strong（43.2% ABV）",
+            "口感極為平衡且複雜。香氣帶有豐富的果乾、薄荷與可可，入口是太妃糖、焦糖與香料的甜美，尾韻絲滑悠長，帶有巧克力香。"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✦ Blended、Japan、Rum & Gin ✦",
+      "intro": [
+        "回首頁",
+        "🥃 Johnnie Walker XR 21Y，稀有珍貴的調和工藝，口感極致醇厚滑順。 🌸 Hibiki，日本調和威士忌的標竿，口感和諧，花果香氣優雅，尾韻帶水楢木香。 🌸 Yamazaki (DR)，經典山崎風味，展現草莓、櫻桃等紅色水果香氣與水楢木的交織。 🌸 Yamazaki 12Y，日本單一麥芽的起源，充滿鳳梨、水蜜桃等成熟果香與蜂蜜甜感。 🌴 Zacapa 23，高空熟成蘭姆酒，口感極致甜潤滑順，充滿焦糖、蜂蜜與葡萄乾的複雜層次。 🌿 Hendrick's，獨特的小黃瓜與玫瑰花香，口感清新脫俗，花香淡雅。 🌿 Monkey 47，德國黑森林47種原料製成，風味極致複雜，草本、花果與辛香料完美交織。"
+      ],
+      "items": [
+        {
+          "name": "Johnnie Walker XR 21Y",
+          "image": "drinks/Johnnie-Walker-XR-21Y.png",
+          "alt": "信義安和調和威士忌 - 約翰走路 XR 21 年",
+          "lines": [
+            "$8000 瓶",
+            "🥃 (Johnnie Walker XR 21Y)",
+            "稀有珍貴的調和工藝，口感極致醇厚滑順。",
+            "醇厚滑順｜陳年酒香｜蜂蜜甜感",
+            "Strong（40% ABV）",
+            "靈感來自 Alexander Walker 爵士的手稿。口感溫暖醇厚，帶有蜂蜜、香草與成熟水果的甜感，尾韻是淡淡的煙燻與橡木香，極為悠長。"
+          ]
+        },
+        {
+          "name": "Hibiki",
+          "image": "drinks/Hibiki-Harmony.png",
+          "alt": "大安區日本威士忌酒吧 - 響 Hibiki 調和威士忌",
+          "lines": [
+            "$7000 瓶",
+            "🌸 (Hibiki Japanese Harmony)",
+            "日本調和威士忌的標竿，口感和諧，花果香氣優雅。",
+            "花果香｜口感和諧｜水楢木香",
+            "Strong（43% ABV）",
+            "融合多種麥芽與穀物原酒，香氣是玫瑰、荔枝與迷迭香，口感圓潤，帶有蜂蜜甜感與柑橘皮的清新，尾韻是經典的水楢木（日本橡木）氣息。"
+          ]
+        },
+        {
+          "name": "Yamazaki",
+          "image": "drinks/Yamazaki-DR.png",
+          "alt": "台北山崎威士忌推薦 - 山崎 Yamazaki DR",
+          "lines": [
+            "$7000 瓶",
+            "🌸 (Yamazaki Distiller's Reserve)",
+            "經典山崎風味，果香與水楢木的完美交織。",
+            "草莓果香｜櫻桃｜水楢木",
+            "Strong（43% ABV）",
+            "（此為無年份版本）展現了山崎標誌性的紅色水果香氣，如草莓與櫻桃，並融合了水楢木桶帶來的獨特檀香與辛香料氣息，口感甜美。"
+          ]
+        },
+        {
+          "name": "Yamazaki 12Y",
+          "image": "drinks/Yamazaki-12Y.png",
+          "alt": "信義安和頂級日威 - 山崎 12 年 (Yamazaki 12Y)",
+          "lines": [
+            "$12000 瓶",
+            "🌸 (Yamazaki 12Y)",
+            "日本單一麥芽的起源，層次豐富的成熟果香。",
+            "成熟果香｜蜂蜜甜｜水楢木",
+            "Strong（43% ABV）",
+            "日本第一支單一麥芽威士忌。香氣是豐富的鳳梨、水蜜桃與葡萄柚，入口後是蜂蜜與香草的甜美，尾韻悠長，帶有水楢木的辛香與煙燻感。"
+          ]
+        },
+        {
+          "name": "Zacapa 23",
+          "image": "drinks/Zacapa-23.png",
+          "alt": "大安區頂級蘭姆酒 - 薩凱帕 23 年 (Zacapa 23)",
+          "lines": [
+            "$350 杯 / $4500 瓶",
+            "🌴 (Ron Zacapa Centenario 23)",
+            "高空熟成蘭姆酒，口感極致甜美，如絲綢般滑順。",
+            "焦糖蜜香｜葡萄乾｜絲滑口感",
+            "Strong（40% ABV）",
+            "使用索雷拉系統於高海拔熟成。香氣是濃郁的焦糖、蜂蜜與葡萄乾，入口極為甜潤滑順，帶有黑巧克力與太妃糖的複雜尾韻。"
+          ]
+        },
+        {
+          "name": "Hendrick's",
+          "image": "drinks/Hendricks.png",
+          "alt": "台北信義安和琴酒推薦 - 亨利爵士 (Hendrick's Gin)",
+          "lines": [
+            "$350 杯 / $4500 瓶",
+            "🌿 (Hendrick's Gin)",
+            "獨特小黃瓜與玫瑰花瓣，口感清新脫俗。",
+            "小黃瓜清新｜玫瑰花香｜杜松子",
+            "Strong（41.4% ABV）",
+            "除了傳統杜松子外，更灌注了小黃瓜與保加利亞玫瑰的精華。口感清新爽脆，花香淡雅，非常適合純飲或調製G&T。"
+          ]
+        },
+        {
+          "name": "Monkey 47",
+          "image": "drinks/Monkey-47.png",
+          "alt": "大安區工藝琴酒品酩 - 猴子 47 (Monkey 47)",
+          "lines": [
+            "$4500 瓶",
+            "🌿 (Monkey 47 Schwarzwald Dry Gin)",
+            "德國黑森林47種原料，風味極致複雜的工藝琴酒。",
+            "風味複雜｜草本植物｜莓果香",
+            "Strong（47% ABV）",
+            "來自德國黑森林，使用47種當地草本植物製成。風味極度複雜，杜松子、柑橘、花香與辛香料層層堆疊，尾韻帶有獨特的蔓越莓果香。"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✦ Tequila、Champagne & Sparkling ✦",
+      "intro": [
+        "回首頁",
+        "🌵 Don Julio Blanco，清新龍舌蘭，帶有柑橘與胡椒的爽脆口感。 🌵 Don Julio Reposado，橡木桶陳年，口感圓潤，帶有焦糖與香草氣息。 🌵 Don Julio Anejo，18個月陳年，風味深邃，充滿奶油糖與野蜂蜜。 🌵 Don Julio 1942，傳奇酒款，極致柔順，充滿焦糖與烤龍舌蘭的奢華。 🌵 Clase Azul Reposado，陶瓷瓶身藝術品，口感絲滑，帶有太妃糖與香料甜。 🍾 Veuve Clicquot Yellow Label，凱歌皇牌香檳，經典風味，充滿果香與烤麵包氣息。 🍾 Veuve Clicquot Rosé NV，凱歌粉紅香檳，充滿紅色莓果的馥郁香氣。 🍾 Dom Pérignon，香檳王，年份香檳的極致，口感和諧且充滿礦物感。 🍾 Ace of Spades Brut Gold，黑桃A金瓶，奢華派對首選，口感濃郁飽滿。 ✨ Amour，愛戀氣泡酒，口感清新，充滿花香與果香。 ✨ Louis Eschenauer 24K，24K金箔麝香氣泡酒，視覺與味覺的雙重享受。"
+      ],
+      "items": [
+        {
+          "name": "Don Julio Blanco",
+          "image": "drinks/Don-Julio-Blanco.png",
+          "alt": "信義安和龍舌蘭酒推薦 - 唐胡立歐 Don Julio Blanco",
+          "lines": [
+            "$400 杯 / $5000 瓶",
+            "🌵 (Don Julio Blanco)",
+            "清新龍舌蘭，帶有柑橘與胡椒的爽脆口感。",
+            "清新柑橘｜龍舌蘭甜｜清爽尾韻",
+            "Strong（40% ABV）",
+            "100%藍色龍舌蘭製成。香氣是清新的柑橘與龍舌蘭甜香，口感爽脆，帶有淡淡的黑胡椒辛香，尾韻乾淨。"
+          ]
+        },
+        {
+          "name": "Don Julio Reposado",
+          "image": "drinks/Don-Julio-Reposado.png",
+          "alt": "大安區頂級龍舌蘭 - 唐胡立歐 Don Julio Reposado",
+          "lines": [
+            "$5500 瓶",
+            "🌵 (Don Julio Reposado)",
+            "橡木桶陳年，口感圓潤，帶有焦糖與香草氣息。",
+            "圓潤口感｜焦糖香草｜橡木香",
+            "Strong（40% ABV）",
+            "在美國白橡木桶中陳年8個月。口感圓潤，帶有焦糖、香草與黑巧克力的甜美，龍舌蘭的風味與橡木桶完美平衡。"
+          ]
+        },
+        {
+          "name": "Don Julio Anejo",
+          "image": "drinks/Don-Julio-Anejo.png",
+          "alt": "台北龍舌蘭酒吧 - 唐胡立歐 Don Julio Anejo",
+          "lines": [
+            "$6000 瓶",
+            "🌵 (Don Julio Anejo)",
+            "18個月陳年，風味深邃，充滿奶油糖與野蜂蜜。",
+            "風味深邃｜奶油糖｜蜂蜜香",
+            "Strong（40% ABV）",
+            "在美國白橡木桶中陳年18個月。風味複雜深邃，充滿奶油糖、野蜂蜜與太妃糖的香氣，口感絲滑，尾韻是溫暖的橡木香。"
+          ]
+        },
+        {
+          "name": "Don Julio 1942",
+          "image": "drinks/Don-Julio-1942.png",
+          "alt": "信義安和奢華龍舌蘭 - 唐胡立歐 1942 (Don Julio 1942)",
+          "lines": [
+            "$16000 瓶",
+            "🌵 (Don Julio 1942)",
+            "傳奇酒款，極致柔順，充滿焦糖與烤龍舌蘭的奢華。",
+            "奢華柔順｜焦糖｜烤龍舌蘭",
+            "Strong（40% ABV）",
+            "為紀念創辦人而生。小批量陳年至少2.5年。香氣是濃郁的焦糖、香草與烤龍舌蘭，口感極致柔順，尾韻是溫暖的橡木與黑巧克力。"
+          ]
+        },
+        {
+          "name": "Clase Azul Reposado",
+          "image": "drinks/Clase-Azul-Reposado.png",
+          "alt": "大安區藝術陶瓷瓶龍舌蘭 - Clase Azul Reposado",
+          "lines": [
+            "$17000 瓶",
+            "🌵 (Clase Azul Reposado)",
+            "陶瓷瓶身藝術品，口感絲滑，帶有太妃糖與香料甜。",
+            "陶瓷瓶身｜絲滑甜美｜太妃糖",
+            "Strong（40% ABV）",
+            "標誌性的手繪陶瓷瓶身。在美國橡木桶中陳年8個月。口感極為絲滑，帶有太妃糖、香草、焦糖與肉桂的香甜，尾韻悠長。"
+          ]
+        },
+        {
+          "name": "Veuve Clicquot Yellow Label",
+          "image": "drinks/Veuve-Clicquot-Yellow.png",
+          "alt": "台北香檳酒吧推薦 - 凱歌皇牌香檳 (Veuve Clicquot Yellow)",
+          "lines": [
+            "$5500 瓶",
+            "🍾 (Veuve Clicquot Yellow Label)",
+            "凱歌皇牌香檳，經典風味，充滿果香與烤麵包氣息。",
+            "經典果香｜烤麵包｜氣泡細緻",
+            "Medium（12% ABV）",
+            "經典的凱歌黃標。以黑皮諾為主導，帶來結構感，伴隨豐富的黃色水果（水蜜桃、李子）香氣，尾韻是香草與烤麵包的氣息。"
+          ]
+        },
+        {
+          "name": "Veuve Clicquot Rosé NV",
+          "image": "drinks/Veuve-Clicquot-Rose.png",
+          "alt": "信義安和約會粉紅香檳 - 凱歌粉紅香檳 (Veuve Clicquot Rosé)",
+          "lines": [
+            "$7000 瓶",
+            "🍾 (Veuve Clicquot Rosé NV)",
+            "凱歌粉紅香檳，充滿紅色莓果的馥郁香氣。",
+            "紅色莓果｜口感馥郁｜果香迷人",
+            "Medium（12.5% ABV）",
+            "充滿紅色莓果（草莓、覆盆子、櫻桃）的馥郁香氣，口感飽滿，酸度活躍，尾韻是杏仁與果乾的香氣，層次豐富。"
+          ]
+        },
+        {
+          "name": "Dom Pérignon",
+          "image": "drinks/Dom-Perignon.png",
+          "alt": "大安區頂級香檳品酩 - 香檳王 Dom Pérignon",
+          "lines": [
+            "$17000 瓶",
+            "🍾 (Dom Pérignon Vintage)",
+            "香檳王，年份香檳的極致，口感和諧且充滿礦物感。",
+            "年份香檳｜礦物感｜口感和諧",
+            "Medium（12.5% ABV）",
+            "僅在最佳年份生產。香氣是細緻的白花、柑橘與礦石氣息，口感極為和諧，酸度精確，氣泡絲滑，尾韻帶有淡淡的煙燻與堅果香。"
+          ]
+        },
+        {
+          "name": "Ace of Spades Brut Gold",
+          "image": "drinks/Ace-of-Spades-Gold.png",
+          "alt": "信義安和派對奢華香檳 - 黑桃 A 金瓶 (Ace of Spades Gold)",
+          "lines": [
+            "$25000 瓶",
+            "🍾 (Armand de Brignac Brut Gold)",
+            "黑桃A金瓶，奢華派對首選，口感濃郁飽滿。",
+            "奢華金瓶｜濃郁飽滿｜杏桃香",
+            "Medium（12.5% ABV）",
+            "Armand de Brignac Brut Gold，奢華的代名詞。香氣是濃郁的杏桃、水蜜桃與烤麵包，口感飽滿，帶有奶油與香草風味，氣泡細緻。"
+          ]
+        },
+        {
+          "name": "Amour",
+          "image": "drinks/Amour-Sparkling.png",
+          "alt": "台北大安區氣泡酒推薦 - 愛戀氣泡酒 (Amour)",
+          "lines": [
+            "$1500 瓶",
+            "✨ (Amour Sparkling Wine)",
+            "愛戀氣泡酒，口感清新，充滿花香與果香。",
+            "花香｜清新果香｜氣泡活潑",
+            "Light to Medium（約 11–12% ABV）",
+            "充滿愛戀氣息的氣泡酒。香氣是淡雅的白花與青蘋果，口感清新，酸度宜人，氣泡活潑，適合慶祝或作為開胃酒。"
+          ]
+        },
+        {
+          "name": "Louis Eschenauer 24K Carat Gold Muscat",
+          "image": "drinks/Louis-Eschenauer-24K.png",
+          "alt": "大安區金箔氣泡酒 - Louis Eschenauer 24K Muscat",
+          "lines": [
+            "$2200 瓶",
+            "✨ (Louis Eschenauer 24K Gold Muscat)",
+            "24K金箔麝香氣泡酒，視覺與味覺的雙重享受。",
+            "24K金箔｜麝香葡萄｜口感偏甜",
+            "Light to Medium（11% ABV）",
+            "來自法國的麝香(Muscat)氣泡酒，酒液中漂浮著24K食用金箔。香氣是濃郁的麝香葡萄、荔枝與水蜜桃，口感偏甜，充滿熱帶水果風味。"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✦ Brandy、Vodka、Liqueur & Shot ✦",
+      "intro": [
+        "回首頁",
+        "🍇 Hennessy VSOP，經典干邑，口感均衡，充滿成熟果香與橡木桶風味。 🍇 Hennessy XO，傳奇X.O創始者，風味深邃，層次豐富，尾韻悠長。 ❄️ Belvedere，波蘭頂級伏特加，口感純淨，帶有香草的微甜。 🌸 杜之藏 紫蘇梅酒，紫蘇清香與梅子酸甜的完美結合，口感清爽獨特。 🌸 山崎 焙煎梅酒，威士忌桶熟成，帶有煙燻與黑糖的深邃梅香。 🍋 梅乃宿 柚子酒，奢侈使用新鮮柚汁，香氣奔放，酸甜可口如鮮榨。 🍑 梅乃宿 白桃酒，滿滿白桃果肉，口感濃郁，如喝新鮮桃子般香甜。 🌿 Jägermeister，56種草本植物釀製，風味獨特，適合冰鎮純飲 (Ice Cold Shot)。 💥 Single Shot，各式基酒 (威士忌/琴酒/蘭姆酒/龍舌蘭/伏特加/野格) 純飲。 🌈 Mixed Flavor Shot，特調風味Shot，口感層次豐富，適合派對。 🎯 6 Shot，派對組合，任選六杯，分享歡樂。"
+      ],
+      "items": [
+        {
+          "name": "Hennessy VSOP",
+          "image": "drinks/Hennessy-VSOP.png",
+          "alt": "信義安和白蘭地推薦 - 軒尼詩 Hennessy VSOP",
+          "lines": [
+            "$350 杯 / $4500 瓶",
+            "🍇 (Hennessy V.S.O.P)",
+            "經典干邑，口感均衡，充滿成熟果香與橡木桶風味。",
+            "成熟果香｜香草甜｜橡木桶",
+            "Strong（40% ABV）",
+            "經典V.S.O.P等級，香氣是成熟水果如杏桃與蘋果，入口是香草、丁香的甜美辛香料，伴隨橡木桶的溫和丹寧，口感均衡滑順。"
+          ]
+        },
+        {
+          "name": "Hennessy XO",
+          "image": "drinks/Hennessy-XO.png",
+          "alt": "大安區頂級干邑白蘭地 - 軒尼詩 Hennessy XO",
+          "lines": [
+            "$16000 瓶",
+            "🍇 (Hennessy X.O)",
+            "傳奇X.O創始者，風味深邃，層次豐富，尾韻悠長。",
+            "醇厚果乾｜黑巧克力｜辛香料",
+            "Strong（40% ABV）",
+            "經典X.O的創始者。香氣是濃郁的黑巧克力、蜜餞與深色果乾，口感強勁而醇厚，層次極為豐富，帶有黑胡椒與橡木的辛香，尾韻悠長。"
+          ]
+        },
+        {
+          "name": "Belvedere",
+          "image": "drinks/Belvedere.png",
+          "alt": "台北頂級伏特加 - 雪樹 Belvedere Vodka",
+          "lines": [
+            "$350 杯 / $4500 瓶",
+            "❄️ (Belvedere Vodka)",
+            "波蘭頂級伏特加，口感純淨，帶有香草的微甜。",
+            "口感純淨｜香草微甜｜絲滑",
+            "Strong（40% ABV）",
+            "來自波蘭的頂級黑麥伏特加。口感極為純淨絲滑，入口帶有淡淡的香草甜感與白胡椒的辛香，尾韻乾淨，無雜味。"
+          ]
+        },
+        {
+          "name": "杜之藏 紫蘇梅酒",
+          "image": "drinks/Shiso-Umeshu.png",
+          "alt": "信義安和特色梅酒推薦 - 杜之藏 紫蘇梅酒",
+          "lines": [
+            "$280 杯 / $3000 瓶",
+            "🌸 (杜の蔵 紫蘇梅酒)",
+            "紫蘇清香，梅酸甜感，口感清爽獨特。",
+            "紫蘇清香｜酸甜平衡｜口感清爽",
+            "Light（12% ABV）",
+            "使用高品質梅子與新鮮紫蘇葉釀製。入口是梅子的酸甜，隨後浮現紫蘇獨特的清新香氣，口感清爽不甜膩，非常適合加冰或蘇打水。"
+          ]
+        },
+        {
+          "name": "山崎 焙煎梅酒",
+          "image": "drinks/Yamazaki-Umeshu.png",
+          "alt": "安區焙煎梅酒品酩 - 山崎 Yamazaki 梅酒",
+          "lines": [
+            "$280 杯 / $3000 瓶",
+            "🌸 (Yamazaki Casked Umeshu)",
+            "威士忌桶熟成，帶有煙燻與黑糖的深邃梅香。",
+            "威士忌桶｜煙燻梅香｜黑糖甜",
+            "Medium（17% ABV）",
+            "在山崎威士忌的焙煎木桶中熟成。除了梅酒的甜美，更增添了木桶的煙燻、香草與黑糖風味，口感濃郁，層次豐富，尾韻帶威士忌香氣。"
+          ]
+        },
+        {
+          "name": "梅乃宿 柚子酒",
+          "image": "drinks/Umenoyado-Yuzu.png",
+          "alt": "台北水果酒推薦 - 梅乃宿 柚子酒",
+          "lines": [
+            "$280 杯 / $3000 瓶",
+            "🍋 (Umenoyado Yuzushu)",
+            "奢侈使用新鮮柚汁，香氣奔放，酸甜可口。",
+            "新鮮柚香｜果汁感｜酸甜平衡",
+            "Light（8% ABV）",
+            "大量使用日本國產柚子原汁，香氣極為奔放。入口是新鮮柚子的酸甜與微苦，如同在喝新鮮果汁，口感清爽，深受歡迎。"
+          ]
+        },
+        {
+          "name": "梅乃宿 白桃酒",
+          "image": "drinks/Umenoyado-Momo.png",
+          "alt": "大安區人氣果實酒 - 梅乃宿 白桃酒",
+          "lines": [
+            "$280 杯 / $3000 瓶",
+            "🍑 (Umenoyado Arakoshi Momo)",
+            "滿滿白桃果肉，口感濃郁，如喝新鮮桃子。",
+            "白桃果肉｜口感濃郁｜香甜",
+            "Light（8% ABV）",
+            "奢侈地使用大量白桃果泥，口感極為濃郁。入口是滿滿的白桃香甜，如同在吃成熟的水蜜桃，甜而不膩，適合加冰飲用。"
+          ]
+        },
+        {
+          "name": "Jägermeister",
+          "image": "drinks/Jagermeister.png",
+          "alt": "信義安和派對野格 - Jägermeister",
+          "lines": [
+            "$280 杯 / $3000 瓶",
+            "🌿 (Jägermeister)",
+            "56種草本植物，風味獨特，冰鎮飲用(Ice Cold Shot)。",
+            "56種草本｜風味獨特｜冰鎮純飲",
+            "Strong（35% ABV）",
+            "來自德國，由56種草本植物、花朵、根莖與水果釀製而成。風味極為複雜，帶有甘草、茴香與柑橘皮的氣息，最適合冰凍至零下飲用 (Ice Cold Shot)。"
+          ]
+        },
+        {
+          "name": "Whisky/Gin/Rum/Tequila/Vodka/Jägermeister",
+          "image": "drinks/Single-Shot.png",
+          "alt": "台北大安區酒吧純飲 - 各式基酒 Single Shot",
+          "lines": [
+            "$200 杯",
+            "💥 (Single Shot)",
+            "各式基酒純飲，快速感受烈酒的純粹風味。",
+            "純飲｜基酒｜任選一款",
+            "Strong（35-40% ABV）",
+            "選擇一款您喜愛的基酒 (威士忌/琴酒/蘭姆酒/龍舌蘭/伏特加) 或野格，以純飲Shot杯呈現，感受最直接的風味。"
+          ]
+        },
+        {
+          "name": "Mixed Flavor",
+          "image": "drinks/Mixed-Shot.png",
+          "alt": "信義安和特調風味 Shot - 派對必備 Mixed Shot",
+          "lines": [
+            "$200 杯",
+            "🌈 (Mixed Flavor Shot)",
+            "特調風味Shot，口感層次豐富，適合派對。",
+            "特調風味｜派對｜多層次",
+            "Medium（約 15-25% ABV）",
+            "由調酒師特製的風味Shot，可能是分層、混合或帶有果汁甜感，口感比純基酒更容易入口，風味驚喜。"
+          ]
+        },
+        {
+          "name": "6 Shot",
+          "image": "drinks/6-Shots.png",
+          "alt": "大安區歡聚派對組合 - 6杯 Shot 特調",
+          "lines": [
+            "$1000 / 6杯",
+            "🎯 (A Set of 6 Shots)",
+            "派對組合，任選六杯，分享歡樂。",
+            "派對組合｜任選六杯｜分享",
+            "Varies",
+            "6杯Shot的組合。您可以自由搭配 (或由店家指定)，適合與朋友分享，開啟歡樂的夜晚。"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✦ White Wine ✦",
+      "intro": [
+        "回首頁",
+        "🥂 Lillypilly Tramillon，澳洲白酒，充滿花香、蜜餞與柑橘的甜美氣息。 🥂 Robindale Kerner，澳洲維多利亞，帶有活潑果香、油桃與清新的礦物感。 🥂 Louis Jadot Chablis，法國夏布利，經典的清新礦物、綠蘋果與柑橘風味。 🥂 Colmar Pfersigberg Gewurztraminer，法國阿爾薩斯特級園，充滿馥郁花香、荔枝。 🥂 Cloudy Bay Sauvignon Blanc，紐西蘭代表作，奔放的百香果與芭樂等熱帶水果香氣。"
+      ],
+      "items": [
+        {
+          "name": "Lillypilly Winery Tramillon",
+          "image": "drinks/Lillypilly-Tramillon.png",
+          "alt": "信義安和澳洲白酒推薦 - Lillypilly Tramillon",
+          "lines": [
+            "$350 杯 / $1500 瓶",
+            "🥂 (Australia, New South Wales)",
+            "澳洲白酒，充滿花香、蜜餞與柑橘的甜美氣息。",
+            "花香｜蜜餞｜柑橘",
+            "Light to Medium（約 12.5% ABV）",
+            "澳洲新南威爾斯的 Traminer 品種。香氣是奔放的玫瑰花香，伴隨蜜餞與柑橘的甜美，口感清爽，帶有荔枝風味，微甜。"
+          ]
+        },
+        {
+          "name": "Robinvale Winery Kerner",
+          "image": "drinks/Robinvale-Kerner.png",
+          "alt": "大安區清爽白酒推薦 - Robinvale Kerner",
+          "lines": [
+            "$2000 瓶",
+            "🥂 (Australia, Victoria)",
+            "帶有活潑果香、油桃與清新的礦物感。",
+            "果香｜油桃｜礦物感",
+            "Medium（約 13% ABV）",
+            "Kerner 是德國品種。這款澳洲酒展現了活潑的果香，如油桃、青蘋果，口感清脆，酸度明亮，尾韻帶有清晰的礦物感。"
+          ]
+        },
+        {
+          "name": "Louis Jadot Chablis",
+          "image": "drinks/Louis-Jadot-Chablis.png",
+          "alt": "台北法國夏布利白酒 - Louis Jadot Chablis",
+          "lines": [
+            "$2400 瓶",
+            "🥂 (France, Bourgogne, Chablis)",
+            "法國夏布利，經典的清新礦物、綠蘋果與柑橘風味。",
+            "清新礦物｜綠蘋果｜柑橘",
+            "Medium（約 12.5% ABV）",
+            "經典的法國夏布利白酒。未過橡木桶，保留了Chardonnay最純淨的風味。充滿清新的礦物（如燧石、牡蠣殼）氣息，伴隨綠蘋果與檸檬的酸度。"
+          ]
+        },
+        {
+          "name": "Domaine Viticole de La Ville de Colmar Grand Cru Pfersigberg Gewurztraminer",
+          "image": "drinks/Colmar-Gewurztraminer.png",
+          "alt": "信義安和阿爾薩斯特級園白酒 - Colmar Gewurztraminer",
+          "lines": [
+            "$2600 瓶",
+            "🥂 (France, Alsace, Pfersigberg Grand Cru)",
+            "法國阿爾薩斯特級園，充滿馥郁花香、荔枝與辛香料。",
+            "馥郁花香｜荔枝｜辛香料",
+            "Medium（約 13.5% ABV）",
+            "來自阿爾薩斯特級園 Pfersigberg。典型的 Gewurztraminer 風格，香氣極為馥郁，充滿玫瑰花瓣、荔枝甜香，並帶有薑與荳蔻的辛香料氣息，口感微甜。"
+          ]
+        },
+        {
+          "name": "Cloudy Bay Sauvignon Blanc",
+          "image": "drinks/Cloudy-Bay-SB.png",
+          "alt": "大安區紐西蘭白酒指標 - Cloudy Bay Sauvignon Blanc",
+          "lines": [
+            "$2800 瓶",
+            "🥂 (New Zealand, Marlborough)",
+            "紐西蘭代表作，奔放的百香果與芭樂等熱帶水果香氣。",
+            "奔放果香｜百香果｜芭樂",
+            "Medium（約 13.5% ABV）",
+            "紐西蘭白蘇維濃的標竿酒款。香氣極為奔放，充滿百香果、芭樂、葡萄柚的熱帶水果風味，口感清爽，酸度明亮，尾韻是青草與礦石感。"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✦ Red Wine ✦",
+      "intro": [
+        "回首頁",
+        "🍇 Mc William's MV Shiraz，澳洲希哈，帶有黑莓、胡椒與可可的經典風味。 🍇 Sileni Merlot，紐西蘭梅洛，口感柔順，充滿李子、巧克力與香料氣息。 🍇 San Pedro 1865 CS，智利單一園，展現黑醋栗、煙草與雪松的經典風味。 🍇 Nipozzano Riserva，義大利奇揚地，帶有櫻桃、皮革與紫羅蘭的優雅香氣。 🍇 Cloudy Bay Pinot Noir，紐西蘭黑皮諾，充滿櫻桃、覆盆子與草莓的紅色莓果香。"
+      ],
+      "items": [
+        {
+          "name": "Mc William's MV Shiraz",
+          "image": "drinks/Mc-Williams-Shiraz.png",
+          "alt": "信義安和澳洲紅酒推薦 - Mc William's Shiraz",
+          "lines": [
+            "$350 杯 / $1500 瓶",
+            "🍇 (Australia, New South Wales)",
+            "澳洲希哈，帶有黑莓、胡椒與可可的經典風味。",
+            "黑莓｜胡椒｜可可",
+            "Full-bodied（約 14% ABV）",
+            "澳洲新南威爾斯的經典 Shiraz。香氣是成熟的黑莓、李子果香，伴隨黑胡椒的辛香料感與淡淡的可可、橡木氣息，酒體飽滿。"
+          ]
+        },
+        {
+          "name": "Sileni Estate Cellar Selection The Triangle Merlot",
+          "image": "drinks/Sileni-Merlot.png",
+          "alt": "大安區柔順紐西蘭紅酒 - Sileni Merlot",
+          "lines": [
+            "$2000 瓶",
+            "🍇 (New Zealand, Hawke's Bay)",
+            "紐西蘭梅洛，口感柔順，充滿李子、巧克力與香料氣息。",
+            "李子｜巧克力｜香料",
+            "Medium-bodied（約 13.5% ABV）",
+            "來自紐西蘭霍克斯灣。口感柔順，充滿成熟的李子、黑櫻桃果香，並帶有巧克力與丁香等甜美香料的氣息，單寧細緻。"
+          ]
+        },
+        {
+          "name": "San Pedro 1865 Single Vineyard Cabernet Sauvignon",
+          "image": "drinks/San-Pedro-1865-CS.png",
+          "alt": "台北智利單一園紅酒 - San Pedro 1865 CS",
+          "lines": [
+            "$2600 瓶",
+            "🍇 (Chile, Central Valley)",
+            "智利單一園，展現黑醋栗、煙草與雪松的經典風味。",
+            "黑醋栗｜煙草｜雪松",
+            "Full-bodied（約 14.5% ABV）",
+            "智利 1865 單一園的卡本內蘇維濃。香氣是濃郁的黑醋栗、黑櫻桃，伴隨煙草、雪松與石墨的氣息，酒體紮實，單寧強勁。"
+          ]
+        },
+        {
+          "name": "Nipozzano Riserva",
+          "image": "drinks/Nipozzano-Riserva.png",
+          "alt": "信義安和義大利奇揚地紅酒 - Nipozzano Riserva",
+          "lines": [
+            "$2800 瓶",
+            "🍇 (Italy, ChiantiRufina, DOCG)",
+            "義大利奇揚地，帶有櫻桃、皮革與紫羅蘭的優雅香氣。",
+            "櫻桃｜皮革｜紫羅蘭",
+            "Medium-bodied（約 13.5% ABV）",
+            "來自義大利 Chianti Rufina 產區的經典酒款。以 Sangiovese 為主，香氣是新鮮的紅櫻桃，伴隨皮革、菸葉與紫羅蘭的花香，酸度漂亮，單寧優雅。"
+          ]
+        },
+        {
+          "name": "Cloudy Bay Pinot Noir",
+          "image": "drinks/Cloudy-Bay-PN.png",
+          "alt": "大安區紐西蘭黑皮諾紅酒 - Cloudy Bay Pinot Noir",
+          "lines": [
+            "$3600 瓶",
+            "🍇 (New Zealand, Marlborough)",
+            "紐西蘭黑皮諾，充滿櫻桃、覆盆子與草莓的紅色莓果香。",
+            "櫻桃｜覆盆子｜草莓",
+            "Medium-bodied（約 14% ABV）",
+            "Cloudy Bay 的黑皮諾極具水準。香氣是豐富的櫻桃、覆盆子與草莓等紅色莓果，口感絲滑，帶有淡淡的香料與森林地表氣息。"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✦ 90+Point Wines ✦",
+      "intro": [
+        "回首頁",
+        "🌟 Crossbarn Chardonnay，美國索諾瑪海岸，帶有柑橘、奶油糖與烘烤杏仁的馥郁口感。 🌟 Crossbarn Pinot Noir，美國索諾瑪海岸，充滿覆盆子、肉桂與優雅的土壤氣息。 🌟 Yalumba The Signature，澳洲巴羅莎，CS與Shiraz的經典混釀，充滿黑醋栗、黑胡椒與薄荷。 🌟 Crossbarn Cabernet Sauvignon，美國索諾瑪海岸，濃郁的黑櫻桃、黑醋栗與烘烤香草風味。"
+      ],
+      "items": [
+        {
+          "name": "Crossbarn Paul Hobbs Chardonnay Sonoma Coast",
+          "image": "drinks/Crossbarn-Chardonnay.png",
+          "alt": "台北高分夏多內白酒 - Crossbarn Chardonnay",
+          "lines": [
+            "$2600 瓶",
+            "🌟 (USA, Sonoma Coast)",
+            "美國索諾瑪海岸，帶有柑橘、奶油糖與烘烤杏仁的馥郁口感。",
+            "柑橘｜奶油糖｜烘烤杏仁",
+            "Full-bodied（約 14.1% ABV）",
+            "Paul Hobbs 旗下酒莊。經典的加州索諾瑪海岸夏多內，香氣是柑橘、梨子，伴隨奶油糖、香草與烘烤杏仁的橡木桶風味，口感圓潤飽滿。"
+          ]
+        },
+        {
+          "name": "Crossbarn Paul Hobbs Pinot Noir Sonoma Coast",
+          "image": "drinks/Crossbarn-Pinot-Noir.png",
+          "alt": "信義安和頂級黑皮諾紅酒 - Crossbarn Pinot Noir",
+          "lines": [
+            "$3500 瓶",
+            "🌟 (USA, Sonoma Coast)",
+            "美國索諾瑪海岸，充滿覆盆子、肉桂與優雅的土壤氣息。",
+            "覆盆子｜肉桂｜土壤氣息",
+            "Medium-bodied（約 14.1% ABV）",
+            "同樣來自索諾瑪海岸。香氣是成熟的覆盆子、黑櫻桃，伴隨肉桂、丁香等甜美香料，以及優雅的土壤、蕈菇氣息，口感絲滑。"
+          ]
+        },
+        {
+          "name": "Yalumba The Signature Cabernet Sauvignon Shizaz",
+          "image": "drinks/Yalumba-The-Signature.png",
+          "alt": "大安區澳洲經典混釀紅酒 - Yalumba The Signature",
+          "lines": [
+            "$3800 瓶",
+            "🌟 (Australia, Barossa Valley)",
+            "澳洲巴羅莎，CS與Shiraz的經典混釀，充滿黑醋栗、黑胡椒與薄荷。",
+            "黑醋栗｜黑胡椒｜薄荷",
+            "Full-bodied（約 14.5% ABV）",
+            "澳洲 Barossa 經典的 Cabernet-Shiraz 混釀。香氣濃郁，是黑醋栗、黑莓果醬，伴隨 Shiraz 帶來的黑胡椒、薄荷與巧克力的香氣，酒體強勁。"
+          ]
+        },
+        {
+          "name": "Crossbarn Paul Hobbs Cabernet Sauvignon Sonoma Coast",
+          "image": "drinks/Crossbarn-Cabernet-Sauvignon.png",
+          "alt": "信義安和高分卡本內紅酒 - Crossbarn Cabernet Sauvignon",
+          "lines": [
+            "$4800 瓶",
+            "🌟 (USA, Sonoma Coast)",
+            "美國索諾瑪海岸，濃郁的黑櫻桃、黑醋栗與烘烤香草風味。",
+            "黑櫻桃｜黑醋栗｜烘烤香草",
+            "Full-bodied（約 14.5% ABV）",
+            "來自 Paul Hobbs 的高分 CS。香氣是集中的黑櫻桃、黑醋栗果香，伴隨烘烤香草、摩卡與石墨的氣息，單寧紮實，結構宏大。"
+          ]
+        }
+      ]
+    }
+  ]
+}

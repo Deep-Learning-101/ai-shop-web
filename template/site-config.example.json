@@ -1,0 +1,33 @@
+{
+  "_說明": "新店套用：複製本檔改成自己店的資料，執行 python3 generate.py site-config.json，產出在 output/。",
+  "analytics": {
+    "adsConversion": "AW-00000000000/example",
+    "ga4Id": "G-EXAMPLE000"
+  },
+  "booking": {
+    "apiUrl": "https://script.google.com/macros/s/EXAMPLE/exec",
+    "liffId": "0000000000-example"
+  },
+  "shop": {
+    "address": "台北市大安區範例路一段100號",
+    "addressShort": "範例路一段100號",
+    "domain": "example-bistro.github.io",
+    "logo": "assets/logo.png",
+    "name": "範例餐酒館 EXAMPLE BISTRO",
+    "ogImage": "assets/og-image.jpg",
+    "phoneDisplay": "02-1234-5678",
+    "phoneIntl": "+886212345678",
+    "slug": "example-bistro"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/examplebistro/",
+    "instagram": "https://www.instagram.com/examplebistro",
+    "line": "https://lin.ee/example"
+  },
+  "theme": {
+    "darkBg": "#1a1a1a",
+    "textLight": "#f4f4f4",
+    "accent": "#FFD700",
+    "accentHover": "#ffc400"
+  }
+}

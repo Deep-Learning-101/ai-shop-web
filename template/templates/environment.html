@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={{analytics.ga4Id}}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  // 同時設定 GA4 與 Google Ads
+  gtag('config', '{{analytics.ga4Id}}');
+  gtag('config', 'AW-16814603179');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="website" />
+<meta property="og:title" content="環境介紹 — {{shop.name}}｜信義安和餐酒館" />
+<meta property="og:description" content="大安區酒吧，提供高質感調酒與義式餐點。立即線上訂位，享受微醺時光。" />
+<meta property="og:image" content="https://{{shop.domain}}/{{shop.ogImage}}" />
+<meta property="og:url" content="https://{{shop.domain}}/environment.html" />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-EXAMPLE"
+    crossorigin="anonymous"></script>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<title>環境介紹 — {{shop.name}}｜信義安和餐酒館</title>
+<meta name="description" content="{{shop.name}} 空間環境：一樓暖光玻璃吧檯、二樓慵懶 Lounge 沙發區。信義安和站步行三分鐘，約會聚會包場首選。">
+<link rel="canonical" href="https://{{shop.domain}}/environment.html" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["BarOrPub", "Restaurant", "LocalBusiness"],
+      "@id": "https://{{shop.domain}}/#{{shop.slug}}",
+      "name": "{{shop.name}}",
+      "alternateName": ["{{shop.name}} 台北", "範例餐酒館", "範例別名", "範例酒吧", "範例酒吧"],
+      "url": "https://{{shop.domain}}",
+      "image": [
+        "https://{{shop.domain}}/{{shop.ogImage}}"
+      ],
+      "description": "{{shop.name}} 是一間位於台北市大安區、鄰近信義區與信義安和捷運站的質感酒吧與餐酒館。提供一樓吧檯與二樓沙發區，適合情侶約會、朋友聚會與跨年派對。",
+      "priceRange": "$$",
+      "telephone": "+886-2-1234-5678",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "{{shop.addressShort}}",
+        "addressLocality": "大安區",
+        "addressRegion": "臺北市",
+        "postalCode": "106",
+        "addressCountry": "TW"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 25.03292,
+        "longitude": 121.55612
+      },
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "臺北市" },
+        { "@type": "AdministrativeArea", "name": "大安區" },
+        { "@type": "AdministrativeArea", "name": "信義區" }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+          "opens": "18:30",
+          "closes": "02:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Friday", "Saturday"],
+          "opens": "18:30",
+          "closes": "03:00"
+        }
+      ],
+      "servesCuisine": ["調酒", "餐酒館"],
+      "keywords": [
+        "台北酒吧", "大安區酒吧", "信義區酒吧", "台北餐酒館", "大安區餐酒館", "信義安和酒吧", "情侶約會酒吧", "跨年酒吧", "台北夜生活"
+      ],
+      "acceptsReservations": "True",
+      "sameAs": [
+        "{{social.instagram}}/",
+        "{{social.facebook}}"
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "公司派對或生日包場的低消如何計算？費用可以折抵餐酒嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "包場費用全額可折抵當晚的餐點與酒水飲料費用！平日半場低消 NT$20,000 起，全場 NT$50,000 起，並可協助開立報帳發票，詳情歡迎透過 LINE 或官方 IG 私訊預約洽詢。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <a href="./index.html" class="logo-trigger">
+                <img loading="lazy" src="{{shop.logo}}" alt="{{shop.name}} Logo" class="hero-logo">
+            </a>
+
+<div class="quick-anchors" style="display: flex; flex-direction: column; align-items: center; gap: 15px; width: 100%; max-width: 700px;">
+
+    <!-- <a href="./booking.html"
+       class="btn btn-warning shadow pulse-effect"
+       target="_top"
+       onclick="gtag('event', 'click_booking', {'event_category': 'Engagement', 'event_label': 'Booking Button Click'});"
+       style="background-color: #ffc107; color: #000; padding: 12px 35px; border-radius: 50px; font-weight: 700; font-size: 1.1rem; text-decoration: none; box-shadow: 0 4px 15px rgba(255, 193, 7, 0.4); letter-spacing: 1px; margin-bottom: 5px;">
+       📅 立即線上訂位 {{shop.name}}
+    </a> -->
+
+    <style>
+        .nav-pill {
+            display: inline-flex;
+            align-items: center;
+            color: #eee; /* 稍微偏灰白，不搶眼 */
+            border: 1px solid rgba(255,255,255,0.25); /* 淡淡的邊框 */
+            padding: 8px 18px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            background: rgba(255,255,255,0.05); /* 極淡的背景 */
+            backdrop-filter: blur(4px); /* 磨砂質感 */
+        }
+        .nav-pill:hover {
+            background: #fff;
+            color: #000;
+            border-color: #fff;
+            transform: translateY(-2px); /* 懸停時微微上浮 */
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+        .nav-pill i {
+            margin-right: 6px; /* 圖示與文字的距離 */
+        }
+    </style>
+
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+        <a href="./FAQ.html" target="_top" class="nav-pill"><i class="fas fa-question-circle"></i> FAQ</a>
+        <a href="./drinks.html" style="background-color: #ffc107; color: #000; padding: 10px 25px; border-radius: 50px; font-weight: bold; font-size: 1rem; text-decoration: none; display: inline-block; box-shadow: 0 4px 6px rgba(0,0,0,0.3);"> 微醺酒單</a>
+        <a href="./foods.html" style="background-color: #ffc107; color: #000; padding: 10px 25px; border-radius: 50px; font-weight: bold; font-size: 1rem; text-decoration: none; display: inline-block; box-shadow: 0 4px 6px rgba(0,0,0,0.3);"> 精緻餐點</a>
+        <a href="./environment.html" style="background-color: #ffc107; color: #000; padding: 10px 25px; border-radius: 50px; font-weight: bold; font-size: 1rem; text-decoration: none; display: inline-block; box-shadow: 0 4px 6px rgba(0,0,0,0.3);"> 環境介紹</a>
+        <a href="https://drive.google.com/drive/folders/EXAMPLE" target="_blank" class="nav-pill"><i class="fas fa-file-pdf"></i> 完整菜單</a>
+    </div>
+
+<div style="display: flex; justify-content: center; gap: 20px; margin-top: 12px;">
+        <a href="./AppsScripts-Booking.html" style="color: #e0e0e0; font-size: 0.85rem; text-decoration: none; border-bottom: 1px solid #888; padding-bottom: 2px; transition: all 0.3s;">
+            <i class="fas fa-code"></i> AppsScripts 轉型案例
+        </a>
+        <a href="./HuggingFace-Booking.html" style="color: #e0e0e0; font-size: 0.85rem; text-decoration: none; border-bottom: 1px solid #888; padding-bottom: 2px; transition: all 0.3s;">
+            <i class="fas fa-robot"></i> HuggingFace 轉型案例
+        </a>
+    </div>
+
+</div>
+
+            <div class="hero-social-links">
+                <a href="{{social.facebook}}" target="_blank" onclick="gtag('event', 'click_social', {'event_category': 'Outbound', 'event_label': 'Facebook'});"><i class="fab fa-facebook-f"></i></a>
+                <a href="{{social.line}}" target="_blank" onclick="gtag('event', 'click_social', {'event_category': 'Outbound', 'event_label': 'Line'});"><i class="fab fa-line"></i></a>
+                <a href="{{social.instagram}}" target="_blank" onclick="gtag('event', 'click_social', {'event_category': 'Outbound', 'event_label': 'Instagram'});"><i class="fab fa-instagram"></i></a>
+            </div>
+            <h1>
+                <a href="index.html" target="_top">{{shop.name}} <small>空間環境介紹</small></a>
+            </h1>
+                <p class="tagline">✦ 空間環境 ✦</p>
+<a href="https://maps.app.goo.gl/EXAMPLE" class="cta-button pulse-effect" target="_blank"><i class="fas fa-map-marker-alt"></i> {{shop.address}}</a>
+<a href="tel:{{shop.phoneIntl}}" class="cta-button pulse-effect"><i class="fas fa-phone"></i> {{shop.phoneDisplay}} 打電話訂位</a>
+                <h3>
+                <p>週日至週四:18:30–02:00；每位低消為一份餐點或飲品；本店均酌收10%服務費</p>
+                <p>週五至週六:18:30–03:00；每位低消為 NT$800；本店禁帶外⻝(生日蛋糕除外)</p>
+                </h3>
+    </header>
+
+<!-- <img loading="lazy" src="assets/hero_background.jpg" alt="主吧台區全景" data-video-src="drinks/Peach-Pear-Fizz.mp4"> -->
+
+<section style="max-width: 800px; margin: 30px auto; padding: 15px; background: #181818; border-radius: 8px; border: 1px solid #333;">
+    <h3 style="color: #d4af37; font-size: 1.1rem; margin-bottom: 12px; font-weight: bold;">🏛️ 聚會與活動包場 FAQ</h3>
+    <div style="margin-bottom: 12px;">
+        <strong style="color: #ffc107; display: block; font-size: 0.95rem; margin-bottom: 3px;">Q: 公司派對或生日包場的低消如何計算？費用可以折抵餐酒嗎？</strong>
+        <p style="color: #bbb; font-size: 0.88rem; line-height: 1.5; margin: 0;">包場費用全額可折抵當晚的餐點與酒水飲料費用！平日半場低消 NT$20,000 起，全場 NT$50,000 起，並可協助開立報帳發票，詳情歡迎透過 LINE 或官方 IG 私訊預約洽詢。</p>
+    </div>
+</section>
+
+<section class="section ambiance" id="ambiance">
+            <h2>✦ 浪漫愜意氛圍 ✦</h2>
+
+            <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 40px; margin-bottom: 40px; padding: 0 15px;">
+
+                <div style="flex: 1 1 300px; max-width: 550px;">
+                    <p class="ambiance-text" style="text-align: justify; margin-bottom: 0; line-height: 2;">
+                        夜幕降臨，推開光影的門扉，開啟今晚的微醺序曲。🍸跟著鏡頭，一步步探索位於台北的隱藏版質感酒吧 {{shop.slug}} TAIPEI。從一樓散發溫暖琥珀色光芒的背光酒牆，拾級而上穿過神秘的發光鏡面階梯，最後跌入二樓充滿水晶光斑折射的慵懶 Lounge 沙發區。在這裡，每一杯調酒都在等待訴說你的故事，找個角落，將台北的夜，慢慢沉澱。✨<br><br>
+
+                        夜幕降臨，推開光影的門扉，開啟今晚的微醺序曲。<br><br>
+                        琥珀色的流光中，每一杯調酒，都在等待訴說你的故事。<br><br>
+                        拾級而上，穿過交錯的階梯，探索更私密的神秘空間。<br><br>
+                        在水晶折射的溫柔裡，找個角落，將台北的夜，慢慢沉澱。<br><br>
+
+
+                   </p>
+                </div>
+
+                <div style="flex: 0 0 100%; max-width: 320px;">
+                    <div style="position: relative; width: 100%; aspect-ratio: 9 / 16; border-radius: 15px; overflow: hidden; box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);">
+                        <iframe
+                          src="https://www.youtube.com/embed/XhPjqpiQilA"
+                          style="position: absolute; width: 100%; height: 100%; left: 0; top: 0;"
+                          frameborder="0"
+                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                          allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img loading="lazy" src="{{shop.ogImage}}" alt="大安區質感酒吧推薦 - {{shop.name}} 吧檯與金色吊燈">
+                </div>
+                <div class="gallery-item">
+                    <img loading="lazy" src="assets/shop-image_1f-2.jpg" alt="信義安和約會餐酒館 - 吧檯設計與樓梯動線環境">
+                </div>
+            </div>
+            
+            <p class="ambiance-text">
+                長型吧檯檯面有柔和的暖色光帶勾勒線條，搭配高腳吧椅。後方是整面挑高且照明精緻的酒櫃，陳列著各式酒品，燈光將瓶身與玻璃器皿映襯得晶瑩剔透。懸掛在吧檯上方的數盞造型獨特的金色網狀吊燈，彷彿花朵般從天花板垂下，散發溫暖黃光。牆面紅色壁燈作為點綴，與金色燈光相互輝映，為整體空間定調出輕奢華的餐酒館氛圍。
+            </p>
+        </section>
+
+    <section class="section menu" id="menu">
+        <h2>✦ 1 樓 ✦</h2>
+        <p class="ambiance-text"><a href="index.html" target="_TOP" class="full-menu-link">回首頁</a><br></p>
+
+        <div class="menu-card">
+            <h3>1 樓 座位</h3>
+            <img loading="lazy" src="assets/shop-1F.jpg" alt="信義安和餐酒館 1 樓座位區 - 吧檯與卡座空間">
+        </div>
+
+        <p class="ambiance-text">
+        一樓以吧檯為視覺中心，金色吊燈、弧形酒櫃與燈帶光廊構成迎賓場景；靠牆卡座提供舒適座距，入席可近距離欣賞調酒，同時保有私語與拍照的光影層次。
+        </p>
+        <div class="menu-highlights">
+        <!-- 1F 全景 吧檯＋吊燈（{{shop.slug}}-image_1f-2.jpg） -->
+        <div class="menu-card">
+            <h3>吧檯與金色吊燈</h3>
+            <img loading="lazy" src="assets/shop-image_1f-2.jpg" alt="大安區酒吧 1 樓吧檯全景 - 金色網狀吊燈與暖光座席">
+            <p class="caption-short">金色吊燈照亮吧檯夜</p>
+            <p class="caption-long">金色網狀吊燈垂掛吧檯上方，暖光勾勒座席與動線，入座即感受儀式感。</p>
+        </div>
+
+        <!-- 1F 吧檯近門視角（{{shop.slug}}-image_1f-1.jpg） -->
+        <div class="menu-card">
+            <h3>門口望吧檯</h3>
+            <img loading="lazy" src="{{shop.ogImage}}" alt="台北餐酒館入口視角 - 金色吊燈與質感酒櫃倒映窗景">
+            <p class="caption-short">從門口一眼被吸引</p>
+            <p class="caption-long">推門即見金色吊燈與酒櫃，城市夜景映入室內，氛圍在第一眼到位。</p>
+        </div>
+
+        <!-- 1F 右側排座（{{shop.slug}}-image_3867e7.jpg） -->
+        <div class="menu-card">
+            <h3>右側卡座序列</h3>
+            <img loading="lazy" src="assets/shop-image_3867e7.jpg" alt="信義安和約會座位推薦 - 右側卡座序列與紅色壁燈光暈">
+            <p class="caption-short">卡座成列私語最宜</p>
+            <p class="caption-long">吧檯對側卡座成列延展，紅色壁燈灑落暖暈，談心與小聚都剛剛好。</p>
+        </div>
+
+        <!-- 1F 吧檯斜視（{{shop.slug}}-image_43db78.jpg） -->
+        <div class="menu-card">
+            <h3>吧檯光廊視角</h3>
+            <img loading="lazy" src="assets/shop-image_43db78.jpg" alt="大安區微醺酒吧空間 - 吧檯光廊視角與高腳椅">
+            <p class="caption-short">燈帶勾邊延展光廊</p>
+            <p class="caption-long">斜視吧檯與高腳椅列隊，燈帶勾邊成光廊，引導視線至調酒舞台。</p>
+        </div>
+
+        <!-- 1F 酒櫃特寫（contact_background.jpg） -->
+        <div class="menu-card">
+            <h3>精選酒藏</h3>
+            <img loading="lazy" src="assets/contact_background.jpg" alt="{{shop.name}} 豐富酒藏 - 弧形燈帶勾勒的烈酒與香檳牆">
+            <p class="caption-short">弧燈勾邊展酒之美</p>
+            <p class="caption-long">弧形燈帶細描酒櫃邊緣，烈酒與香檳層層堆疊，吧檯的門面記憶點。</p>
+        </div>
+
+        <!-- 1F 天花與吊燈（hero_background.jpg） -->
+        <div class="menu-card">
+            <h3>金燈簇擁</h3>
+            <img loading="lazy" src="assets/hero_background.jpg" alt="網美打卡酒吧設計 - 天花視角的金色網狀吊燈群">
+            <p class="caption-short">簇擁金燈如花綻放</p>
+            <p class="caption-long">抬頭是金燈簇擁的層次美感，流線網罩像花綻放，夜晚自帶濾鏡。</p>
+        </div>
+        </div>
+        <p class="ambiance-text">如果你正在搜尋大安區信義安和餐酒館，這裡以北歐調性的比例與光影，平衡了吧檯的律動與座位的舒適，將日常夜晚化為值得被記錄的風景。走進一樓，首先映入眼簾的是以長型吧檯為視覺中心的歐式輕奢空間，金色網狀吊燈灑下溫暖光影，勾勒整面挑高酒櫃與晶瑩酒器的層次感，讓夜色在柔和燈帶中慢慢展開。從入口便可見主吧台區的完整視野，高腳吧椅與親近的座距設計，讓賓客能近距離欣賞調酒師的節奏與細節，感受酒杯、冰塊與香氣交織的微醺片刻。面向年末節慶與倒數夜的聚會需求，這裡週五、週六營業至凌晨 03:00，讓歡聚時光無縫延伸。靠近捷運信義安和站 4 號出口、步行約三分鐘，一入座便被暖黃光暈與酒櫃弧線包圍。從微醺開場到深夜的從容收束，一樓以舒適座距與服務細節承接不同時段的心情，讓每一次來到這座城市的夜，都能找到屬於你的節拍與溫度。</p>
+    </section>
+
+    <section class="section menu" id="menu">
+        <h2>✦ 2樓 ✦</h2>
+        <p class="ambiance-text"><a href="index.html" target="_TOP" class="full-menu-link">回首頁</a><br></p>
+
+        <div class="menu-card">
+            <h3>2 樓 座位</h3>
+            <img loading="lazy" src="assets/shop-2F.jpg" alt="大安區包場餐廳推薦 - 2 樓沙發座位區">
+        </div>
+
+            <p class="ambiance-text">二樓以低飽和綠與木質紋理鋪陳，投影牆與桌邊小燈交織出層次光影；距捷運信義安和站步行約三分鐘，無論約會、生日或節慶倒數，都是大安區與信義安和一帶聚餐小酌的理想去處。</p>
+        <div class="menu-highlights">
+        <div class="menu-card">
+            <h3>晶燈映幻彩牆</h3>
+            <img loading="lazy" src="assets/shop-image_2f-6.jpg" alt="信義安和慶生派對場地 - 二樓星河投影牆與水晶檯燈光影">
+            <p class="caption-short">晶燈折光映幻彩牆影</p>
+            <p class="caption-long">水晶檯燈折射星河投影，靠牆坐最會出片，夢幻光影一秒定格。</p>
+        </div>
+
+        <!-- 2f-2 走道＋投影牆（遠景） -->
+        <div class="menu-card">
+            <h3>光影長廊微醺</h3>
+            <img loading="lazy" src="assets/shop-image_2f-2.jpg" alt="台北質感餐酒館 2 樓環境 - 投影牆與桌燈錯落的光影長廊">
+            <p class="caption-short">光影長廊微醺夜行</p>
+            <p class="caption-long">沿牆而坐望向投影牆，燈帶引路與桌燈錯落，步步皆是儀式感。</p>
+        </div>
+
+        <!-- 2f-1 長沙發（近景） -->
+        <div class="menu-card">
+            <h3>長沙發低語</h3>
+            <img loading="lazy" src="assets/shop-image_2f-1.jpg" alt="大安區酒吧多人座位 - 二樓沿牆延展的舒適長沙發">
+            <p class="caption-short">長沙發沿牆低語光暈</p>
+            <p class="caption-long">柔軟坐感與靠枕成排，光暈在布面流動，靜靜把談話音量放低。</p>
+        </div>
+
+        <!-- 1f-2f-stairs 向上階梯（上行） -->
+        <div class="menu-card">
+            <h3>階梯赴二樓</h3>
+            <img loading="lazy" src="assets/shop-image_1f-2f-stairs.jpg" alt="{{shop.name}} 空間動線 - 燈帶勾勒的唯美階梯">
+            <p class="caption-short">燈帶階梯通往微醺境</p>
+            <p class="caption-long">琥珀燈帶沿階而上，轉彎即抵二樓包覆感世界，儀式感滿點。</p>
+        </div>
+
+        <!-- 2f-5 檯燈＋圓桌（近景） -->
+        <div class="menu-card">
+            <h3>桌邊光雨</h3>
+            <img loading="lazy" src="assets/shop-image_2f-5.jpg" alt="信義安和拍照打卡餐廳 - 圓桌旁小燈灑下圈圈光影">
+            <p class="caption-short">桌邊晶燈撒下光雨</p>
+            <p class="caption-long">桌邊小燈投下圈圈光影，與牆上星空投影呼應，隨手拍都漂亮。</p>
+        </div>
+
+        <!-- 2f-4 長沙發（光紋） -->
+        <div class="menu-card">
+            <h3>沙發布光紋</h3>
+            <img loading="lazy" src="assets/shop-image_2f-4.jpg" alt="大安區沙發酒吧推薦 - 沙發布面上流動的光紋與質感靠枕">
+            <p class="caption-short">光紋在沙發布面流動</p>
+            <p class="caption-long">夕色光紋一路鋪展，與米色織料交錯，走過便想坐下多待一會。</p>
+        </div>
+
+        <!-- 2f-1f-stairs 回望樓梯（鏡面） -->
+        <div class="menu-card">
+            <h3>鏡中回望</h3>
+            <img loading="lazy" src="assets/shop-image_2f-1f-stairs.jpg" alt="台北餐酒館室內設計 - 鏡面勾勒出樓梯與燈光的回望視角">
+            <p class="caption-short">迴望樓梯鏡中光影流</p>
+            <p class="caption-long">轉身回望，鏡中樓梯被暖光勾勒，連返程都成一幕電影鏡頭。</p>
+        </div>
+
+        <!-- 2f-3 紅燈角落 L 型沙發 -->
+        <div class="menu-card">
+            <h3>紅燈角落</h3>
+            <img loading="lazy" src="assets/shop-image_2f-3.jpg" alt="閨蜜聚會私密包廂感 - 紅磚色燈暈包裹的 L 形沙發角落">
+            <p class="caption-short">紅燈角落最溫柔席</p>
+            <p class="caption-long">L 形沙發與紅磚色燈暈包裹彼此，節慶合照與悄悄話的理想座位。</p>
+        </div>
+        </div>
+        <p class="ambiance-text">許多人在尋找能久坐的去處時會來到這裡：低飽和色系與木質紋理堆疊出溫潤氛圍，既保留私密感，也保有對吧檯互動的視覺連結，適合約會與慶生。也有不少住在附近的賓客偏好與好友相聚，先在此暖身再前往倒數地標，舒適的桌距與走道寬度讓來回穿梭依然從容不擁擠。這裡靠近捷運信義安和站，步行即可抵達，一入座就能被暖黃光暈與酒櫃弧線圍繞，節慶氛圍自然而然到位。投影牆面與簡約的長椅切分出視覺節點，讓拍照與短影片更具層次，無論是紀錄今晚的相聚或分享社群，都能一秒定格屬於當晚記憶。無論平日小聚或節慶倒數，這個一樓空間都以光影、材質與服務細節串起從容與儀式感，成為你在大安與信義安和之間最具辨識度的夜晚據點。</p>
+    </section>
+
+        <section class="section contact" id="contact">
+            <h2>✦ 相關資訊 ✦</h2>
+            <div class="contact-info-grid">
+                <div class="info-block">
+                    <p class="small-text">若不慎造成器皿破損，將酌收費用 NT$300，如損壞店內物品將依店家價格賠償</p>
+                    <p class="small-text">為維護環境整潔，若非指定區域嘔吐，每次將酌收清潔費用 NT$2000</p>
+                    <p class="small-text">本店禁帶外⻝，室外吸菸請輕聲細語，禁止酒駕，未滿18歲禁止飲酒，請理性飲酒</p>
+                    <br>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<!-- <div id="video-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+
+        <video id="popup-video" controls autoplay>
+            <source src="assets/20251009.mp4" type="video/mp4">
+            您的瀏覽器不支援此影片格式。
+        </video>
+    </div>
+</div> -->
+
+    <footer>
+
+        <a href="https://blog.twman.org/p/{{shop.slug}}.html" target="_blank"><p>&copy; 2026 {{shop.name}}. All Rights Reserved.</p></a>
+        <p class="footer-note">未滿十八歲請勿飲酒。喝酒不開車，開車不喝酒。</p>
+        <p class="footer-note">📍店家地址：大安區{{shop.addressShort}} 📍訂位專線：{{shop.phoneDisplay}}</p>
+        <p class="footer-note">身為評價最高的信義安和餐酒館，範例餐酒館 不只有高質感調酒，我們的義式料理更是一絕，是許多人尋找台北信義酒吧推薦時的深夜食堂首選。</p>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+    <script>
+        // 如果 script.js 裡面沒有其他功能，可以保留空的或刪除此腳本區塊。
+        // 原本這裡有一行 JavaScript 設定背景圖的程式碼，我們將改用 CSS 來設定。
+        // document.querySelector('.hero').style.backgroundImage = 'url("assets/hero_background.jpg")';
+    </script>
+
+<!-- 新增這段到 index.html 的 </body> 標籤之前 -->
+<div id="post-modal" class="modal">
+  <div class="modal-content">
+    <span id="close-post" class="close-btn">&times;</span>
+    <div id="random-post-container"></div>
+  </div>
+</div>
+<script async src="https://www.instagram.com/embed.js"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={{analytics.ga4Id}}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '{{analytics.ga4Id}}');
+</script>
+
+<!-- 新增：雞尾酒影片彈出視窗 -->
+<div id="cocktail-video-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <video id="cocktail-popup-video" controls>
+            <source src="" type="video/mp4">
+            您的瀏覽器不支援此影片格式。
+        </video>
+    </div>
+</div>
+
+
+
+<style>
+    /* 桌機版預設尺寸 */
+    #ai-chat-btn {
+        position: fixed;
+        bottom: 100px; /* 電腦版稍微往上提一點 */
+        right: 20px;
+        width: 60px; height: 60px;
+        background-color: #1A1A1A; color: #D4AF37; border-radius: 50%;
+        display: flex; justify-content: center; align-items: center; cursor: pointer;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.6); 
+        z-index: 10000; /* 🚀 關鍵 1：層級設為 10000，比黃色按鈕的 9999 更高 */
+        font-size: 28px; 
+        transition: transform 0.2s; border: 2px solid #D4AF37;
+    }
+    #ai-chat-window {
+        display: none; position: fixed;
+        bottom: 170px; /* 聊天視窗跟著往上長 */
+        right: 20px; 
+        width: 400px; height: 600px;
+        max-width: calc(100vw - 40px); 
+        max-height: calc(100vh - 200px); 
+        background-color: #ffffff; border-radius: 12px; box-shadow: 0 5px 30px rgba(0,0,0,0.5); 
+        z-index: 10001; /* 🚀 關鍵 2：視窗層級最高，絕對不會被蓋住 */
+        overflow: hidden; border: 1px solid #D4AF37;
+    }
+
+    /* 🚀 手機版/平板版專屬微調 (螢幕小於 1023px 時，配合黃色按鈕閃躲) */
+    @media (max-width: 1023px) {
+        #ai-chat-btn {
+            bottom: 160px; /* 黃色按鈕在 90px，客服按鈕提昇到 160px，剛好完美坐在它上面 */
+            right: 15px; width: 50px; height: 50px; font-size: 24px;
+        }
+        #ai-chat-window {
+            bottom: 220px; /* 手機版聊天視窗也跟著提高 */
+            right: 15px;
+            width: calc(100vw - 30px);
+            max-height: calc(100vh - 240px); /* 確保手機打字時視窗不會爆出螢幕 */
+        }
+    }
+</style>
+
+<div id="ai-chat-btn" onclick="toggleChat()">🍸</div>
+
+<div id="ai-chat-window">
+    <div style="background-color: #1A1A1A; color: #D4AF37; padding: 10px 15px; display: flex; justify-content: space-between; align-items: center; font-family: 'Montserrat', sans-serif; font-weight: bold; border-bottom: 2px solid #D4AF37;">
+        <span style="font-size: 15px;">{{shop.name}} 客服</span>
+        <span onclick="toggleChat()" style="cursor: pointer; font-size: 20px; padding: 0 5px;">✖</span>
+    </div>
+
+    <iframe
+        src="https://deeplearning101-{{shop.slug}}-chatbot.hf.space"
+        style="width: 100%; height: calc(100% - 44px); border: none; display: block; background-color: #ffffff;">
+    </iframe>
+</div>
+
+<script>
+    function toggleChat() {
+        var chatWindow = document.getElementById("ai-chat-window");
+        var chatBtn = document.getElementById("ai-chat-btn");
+
+        if (chatWindow.style.display === "none") {
+            chatWindow.style.display = "block";
+            chatBtn.innerHTML = "✖";
+            chatBtn.style.transform = "scale(0.9)";
+        } else {
+            chatWindow.style.display = "none";
+            chatBtn.innerHTML = "🍸";
+            chatBtn.style.transform = "scale(1)";
+        }
+    }
+</script>
+
+
+
+<!-- 圖片放大彈出視窗 -->
+<div id="image-modal" class="modal">
+    <span class="close-btn" id="close-image-modal">&times;</span>
+    <div class="modal-content image-modal-content">
+        <img loading="lazy" id="modal-image" src="" alt="">
+    </div>
+</div>
+<div class="mobile-sticky-bar">
+    <a href="environment.html" target="_TOP" class="sticky-btn menu-btn">
+        <i class="fas fa-store"></i> 環境
+    </a>
+    <a href="foods.html" target="_TOP" class="sticky-btn menu-btn">
+        <i class="fas fa-utensils"></i> ✦餐✦
+    </a>
+    <a href="https://{{shop.domain}}/booking.html" class="sticky-btn booking-btn">
+        <i class="far fa-calendar-check"></i> 訂位
+    </a>
+    <a href="drinks.html" target="_TOP" class="sticky-btn menu-btn">
+        <i class="fas fa-wine-glass-alt"></i> ✦酒✦
+    </a>
+    <a href="FAQ.html" target="_TOP" class="sticky-btn menu-btn">
+        <i class="fas fa-question-circle"></i> FAQ
+    </a>
+</div>
+
+<div class="floating-booking-btn" style="position: fixed; left: 50%; transform: translateX(-50%); z-index: 9999; width: 100%; max-width: 380px; padding: 0 15px;">
+    <a href="./booking.html"
+       class="btn btn-warning shadow pulse-effect"
+       onclick="gtag('event', 'click_floating_booking', {'event_category': 'Engagement', 'event_label': 'Floating Booking Button'});"
+       style="background-color: #ffc107; color: #000; padding: 12px 20px; border-radius: 50px; font-weight: 700; text-decoration: none; box-shadow: 0 10px 25px rgba(0,0,0,0.8), 0 0 15px rgba(255,193,7,0.5); display: flex; align-items: center; justify-content: center; gap: 8px; white-space: nowrap;">
+       <span style="font-size: 1.2rem;">📅</span>
+       <span style="font-size: 1.05rem; letter-spacing: 1px;">立即預訂 {{shop.name}}</span>
+    </a>
+</div>
+
+    <div style="height: 100px;"></div>
+</body>
+</html>
